@@ -40,7 +40,7 @@ insert into public.pages (slug, title, parent, intro, coming_soon, soon_text, so
   ('partner', 'Partner with KASE', '', 'Industry, academic institutions, training providers, NGOs, government bodies and candidates can associate with KASE. Tell us about yourself and what you are looking for, and our team will get in touch.', false, '', 9),
   ('accredited-providers', 'Accredited Training Providers', 'Accredited Training Providers & Affiliated Courses', '', true, 'The list of KASE-accredited training providers will be published here.', 10),
   ('affiliated-courses', 'Affiliated Courses', 'Accredited Training Providers & Affiliated Courses', '', true, 'Details of courses affiliated with KASE will be published here.', 11),
-  ('skill-india-international-centre', 'Skill India International Centre', '', '', true, 'Information about the Skill India International Centre will be published here.', 12),
+  ('skill-india-international-centre', 'Skill India International Centre (SIIC), Keralam', '', 'A proposed international skilling hub at Inkel Towers, Angamaly, set up by KASE with the Ministry of Skill Development and Entrepreneurship, Government of India, to prepare Keralam’s youth for safe, ethical overseas employment.', false, '', 12),
   ('assessment-portal', 'Assessment Portal', '', '', true, 'The KASE Assessment Portal will be linked here.', 13),
   ('blog', 'Our Blog', '', '', true, 'Stories and updates from KASE will be published here.', 14),
   ('gallery', 'Gallery', '', '', true, 'Photos and videos from KASE events and programmes will be published here.', 15);
@@ -140,7 +140,7 @@ insert into public.activities (icon, logo_url, title, description, url, sort) va
   ('trophy', '/assets/indiaskills-logo.png', 'IndiaSkills Kerala', 'IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.', '', 4),
   ('book', '/assets/pmkvy-logo.png', 'Implementation of PMKVY', 'Facilitating the national flagship skilling scheme across Keralam.', '/pmkvy', 5),
   ('case', '/assets/pmis-logo.png', 'Implementation of PMIS', 'The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.', 'https://pminternship.mca.gov.in/', 6),
-  ('globe', '', 'Skill India International Centre', '', '/skill-india-international-centre', 7);
+  ('globe', '', 'Skill India International Centre', 'Proposed hub at Inkel Towers, Angamaly, preparing Keralam’s youth for safe, ethical overseas employment – first in the Gulf region and Germany.', '/skill-india-international-centre', 7);
 
 insert into public.centres (slug, name, tab_label, logo_url, location, card_summary, facts, body_html, cta_label, cta_url, sort) values
   ('iiic', 'Indian Institute of Infrastructure and Construction (IIIC), Chavara', 'IIIC', '/assets/iiic-logo.png', 'Chavara, Kollam', 'Infrastructure & construction and tourism & hospitality training · Chavara, Kollam · In collaboration with ULCCS', array['Centre of Excellence of KASE','In collaboration with ULCCS','Infrastructure & Construction','Tourism & Hospitality']::text[], '<p>The Indian Institute of Infrastructure and Construction (IIIC), Chavara, is a Centre of Excellence established by Kerala Academy for Skills Excellence (KASE) in collaboration with the Uralungal Labour Contract Co-operative Society Ltd. (ULCCS), with the objective of developing a skilled and industry-ready workforce through specialised, industry-oriented skill development programmes.</p>
@@ -262,7 +262,29 @@ insert into public.content_blocks (badge, is_open, title, page, section, kind, b
 <tr><td>Sectors</td><td class="n">20</td></tr>
 <tr><td>Job roles</td><td class="n">62</td></tr>
 </tbody>
-</table></div>', 22);
+</table></div>', 22),
+  ('', false, 'Proposed', 'siic', 'overview', 'status', 'In partnership with MSDE, Government of India', 1),
+  ('', false, 'Location', 'siic', 'facts', 'fact', 'Inkel Towers, Angamaly, Ernakulam', 2),
+  ('', false, 'Space', 'siic', 'facts', 'fact', 'About 20,000 sq. ft., owned by KASE', 3),
+  ('', false, 'Partner', 'siic', 'facts', 'fact', 'Ministry of Skill Development and Entrepreneurship (MSDE), Government of India', 4),
+  ('', false, 'Priority destinations', 'siic', 'facts', 'fact', 'Gulf region and Germany', 5),
+  ('', false, 'About the Centre', 'siic', 'about', 'text', '<p>The Government of Keralam, through the Kerala Academy for Skills Excellence (KASE), proposes to establish a Skill India International Centre (SIIC) in the State in partnership with the Ministry of Skill Development and Entrepreneurship (MSDE), Government of India. The Centre is proposed to be set up at Inkel Towers, Angamaly, Ernakulam, utilising approximately 20,000 sq. ft. of space owned by KASE, which has been allocated for this purpose.</p>
+<p>The initiative aims to enhance the global employability of Keralam’s skilled workforce by preparing candidates for international employment opportunities through structured, demand-driven and industry-aligned skill development programmes.</p>
+<p>The Centre will function as a facilitation and coordination hub for international mobility, focusing on identifying overseas employment opportunities, preparing candidates to meet destination-country skill requirements, and strengthening linkages with international employers and industry partners. Its activities will include domain-specific skill training, foreign language proficiency, soft skills, cultural orientation, pre-departure training and facilitation of ethical overseas employment pathways.</p>
+<p>The SIIC will operate in coordination with MSDE, international industry partners, employers, Sector Skill Councils and the State’s existing skilling institutions. It will leverage the existing training infrastructure and expertise of the State to develop a pool of internationally employable candidates, with training programmes aligned to verified overseas demand.</p>
+<p>The proposed SIIC in Keralam will initially focus on the Gulf region and Germany as priority international destinations, leveraging Keralam’s established overseas employment linkages and emerging opportunities for skilled workforce mobility to Germany. Special emphasis will be given to foreign language training, particularly German, and destination-specific skill and pre-departure preparation.</p>
+<p>Through this initiative, KASE aims to strengthen Keralam’s international skilling ecosystem and facilitate safe, ethical and sustainable overseas employment opportunities for the State’s youth.</p>', 6),
+  ('', false, 'Domain-specific skill training', 'siic', 'activities', 'item', '', 7),
+  ('', false, 'Foreign language proficiency, especially German', 'siic', 'activities', 'item', '', 8),
+  ('', false, 'Soft skills', 'siic', 'activities', 'item', '', 9),
+  ('', false, 'Cultural orientation', 'siic', 'activities', 'item', '', 10),
+  ('', false, 'Pre-departure training', 'siic', 'activities', 'item', '', 11),
+  ('', false, 'Facilitation of ethical overseas employment pathways', 'siic', 'activities', 'item', '', 12),
+  ('', false, 'MSDE, Government of India', 'siic', 'partners', 'item', '', 13),
+  ('', false, 'International industry partners', 'siic', 'partners', 'item', '', 14),
+  ('', false, 'Employers', 'siic', 'partners', 'item', '', 15),
+  ('', false, 'Sector Skill Councils', 'siic', 'partners', 'item', '', 16),
+  ('', false, 'Keralam’s existing skilling institutions', 'siic', 'partners', 'item', '', 17);
 
 insert into public.stat_items (page, section, value, suffix, label, note, sort) values
   ('pmkvy', 'glance', 29685, '*', 'Candidates trained in Keralam', '*Admissions to PMKVY 4.0 are still in progress, so this number will change.', 1),

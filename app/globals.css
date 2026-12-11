@@ -611,3 +611,17 @@ body{background:#F7FAFC}
 
 /* Hero panels reveal on load, one after another */
 .js .home>.panel[data-reveal]{transition-delay:calc(var(--i,0) * 110ms + .1s)}
+
+/* Skill India International Centre page */
+.siic-status{display:inline-flex;align-items:center;gap:10px;margin-top:18px!important;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.14);font-size:14.5px!important;font-weight:600;color:#fff!important}
+.siic-dot{width:8px;height:8px;border-radius:50%;background:#FBBF24;box-shadow:0 0 0 4px rgba(251,191,36,.25)}
+.siic-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.siic-fact{padding:20px 22px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--brand)}
+.siic-fact span{font-size:13.5px;font-weight:600;color:var(--muted)}
+.siic-fact strong{font-size:17px;line-height:1.35;color:var(--ink)}
+.siic-cols{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.siic-cols h2{margin:0 0 16px;font-size:clamp(22px,2.2vw,28px)}
+.siic-chips{gap:10px}.siic-chips .tag-soft{font-size:14px;padding:6px 12px}
+#v-siic .callout{margin-top:0}
+@media (max-width:1000px){.siic-facts{grid-template-columns:1fr 1fr}.siic-cols{grid-template-columns:1fr}}
+@media (max-width:600px){.siic-facts{grid-template-columns:1fr}}

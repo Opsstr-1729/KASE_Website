@@ -234,11 +234,11 @@
   },
   {
    "slug": "skill-india-international-centre",
-   "title": "Skill India International Centre",
+   "title": "Skill India International Centre (SIIC), Keralam",
    "parent": "",
-   "intro": "",
-   "coming_soon": true,
-   "soon_text": "Information about the Skill India International Centre will be published here.",
+   "intro": "A proposed international skilling hub at Inkel Towers, Angamaly, set up by KASE with the Ministry of Skill Development and Entrepreneurship, Government of India, to prepare Keralam’s youth for safe, ethical overseas employment.",
+   "coming_soon": false,
+   "soon_text": "",
    "sort": 12
   },
   {
@@ -855,7 +855,7 @@
    "icon": "globe",
    "logo_url": "",
    "title": "Skill India International Centre",
-   "description": "",
+   "description": "Proposed hub at Inkel Towers, Angamaly, preparing Keralam’s youth for safe, ethical overseas employment – first in the Gulf region and Germany.",
    "url": "/skill-india-international-centre",
    "sort": 7
   }
@@ -1163,6 +1163,176 @@
    "kind": "tab",
    "body_html": "<p class=\"lede\" style=\"margin-bottom:12px\">Data as per PMKVY 4.0 sanction orders, from the October 2025 allocation onwards.</p>\n<div class=\"scroll\"><table class=\"stack\" style=\"max-width:720px\">\n<thead><tr><th>Indicator</th><th class=\"n\">Sanctioned allocation</th></tr></thead>\n<tbody>\n<tr><td>Training targets</td><td class=\"n\">16,740</td></tr>\n<tr><td>Training batches</td><td class=\"n\">568</td></tr>\n<tr><td>Training Centres</td><td class=\"n\">135</td></tr>\n<tr><td>Sectors</td><td class=\"n\">20</td></tr>\n<tr><td>Job roles</td><td class=\"n\">62</td></tr>\n</tbody>\n</table></div>",
    "sort": 22
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Proposed",
+   "section": "overview",
+   "kind": "status",
+   "body_html": "In partnership with MSDE, Government of India",
+   "sort": 1
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Location",
+   "section": "facts",
+   "kind": "fact",
+   "body_html": "Inkel Towers, Angamaly, Ernakulam",
+   "sort": 2
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Space",
+   "section": "facts",
+   "kind": "fact",
+   "body_html": "About 20,000 sq. ft., owned by KASE",
+   "sort": 3
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Partner",
+   "section": "facts",
+   "kind": "fact",
+   "body_html": "Ministry of Skill Development and Entrepreneurship (MSDE), Government of India",
+   "sort": 4
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Priority destinations",
+   "section": "facts",
+   "kind": "fact",
+   "body_html": "Gulf region and Germany",
+   "sort": 5
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "About the Centre",
+   "section": "about",
+   "kind": "text",
+   "body_html": "<p>The Government of Keralam, through the Kerala Academy for Skills Excellence (KASE), proposes to establish a Skill India International Centre (SIIC) in the State in partnership with the Ministry of Skill Development and Entrepreneurship (MSDE), Government of India. The Centre is proposed to be set up at Inkel Towers, Angamaly, Ernakulam, utilising approximately 20,000 sq. ft. of space owned by KASE, which has been allocated for this purpose.</p>\n<p>The initiative aims to enhance the global employability of Keralam’s skilled workforce by preparing candidates for international employment opportunities through structured, demand-driven and industry-aligned skill development programmes.</p>\n<p>The Centre will function as a facilitation and coordination hub for international mobility, focusing on identifying overseas employment opportunities, preparing candidates to meet destination-country skill requirements, and strengthening linkages with international employers and industry partners. Its activities will include domain-specific skill training, foreign language proficiency, soft skills, cultural orientation, pre-departure training and facilitation of ethical overseas employment pathways.</p>\n<p>The SIIC will operate in coordination with MSDE, international industry partners, employers, Sector Skill Councils and the State’s existing skilling institutions. It will leverage the existing training infrastructure and expertise of the State to develop a pool of internationally employable candidates, with training programmes aligned to verified overseas demand.</p>\n<p>The proposed SIIC in Keralam will initially focus on the Gulf region and Germany as priority international destinations, leveraging Keralam’s established overseas employment linkages and emerging opportunities for skilled workforce mobility to Germany. Special emphasis will be given to foreign language training, particularly German, and destination-specific skill and pre-departure preparation.</p>\n<p>Through this initiative, KASE aims to strengthen Keralam’s international skilling ecosystem and facilitate safe, ethical and sustainable overseas employment opportunities for the State’s youth.</p>",
+   "sort": 6
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Domain-specific skill training",
+   "section": "activities",
+   "kind": "item",
+   "sort": 7,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Foreign language proficiency, especially German",
+   "section": "activities",
+   "kind": "item",
+   "sort": 8,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Soft skills",
+   "section": "activities",
+   "kind": "item",
+   "sort": 9,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Cultural orientation",
+   "section": "activities",
+   "kind": "item",
+   "sort": 10,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Pre-departure training",
+   "section": "activities",
+   "kind": "item",
+   "sort": 11,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Facilitation of ethical overseas employment pathways",
+   "section": "activities",
+   "kind": "item",
+   "sort": 12,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "MSDE, Government of India",
+   "section": "partners",
+   "kind": "item",
+   "sort": 13,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "International industry partners",
+   "section": "partners",
+   "kind": "item",
+   "sort": 14,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Employers",
+   "section": "partners",
+   "kind": "item",
+   "sort": 15,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Sector Skill Councils",
+   "section": "partners",
+   "kind": "item",
+   "sort": 16,
+   "body_html": ""
+  },
+  {
+   "page": "siic",
+   "badge": "",
+   "is_open": false,
+   "title": "Keralam’s existing skilling institutions",
+   "section": "partners",
+   "kind": "item",
+   "sort": 17,
+   "body_html": ""
   }
  ],
  "stat_items": [

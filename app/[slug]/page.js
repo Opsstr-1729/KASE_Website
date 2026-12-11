@@ -8,9 +8,12 @@ import Icon from '@/components/Icon';
 export const revalidate = 300;
 export const dynamicParams = true;
 
+// Addresses that have their own dedicated page – never handled here.
+const DEDICATED = new Set(['about', 'board', 'team', 'centres-of-excellence', 'pmkvy', 'notifications', 'newsletter', 'reports', 'partner', 'skill-india-international-centre']);
+
 export async function generateStaticParams() {
   const c = await getContent();
-  return Object.values(c.pages).filter((p) => p.coming_soon).map((p) => ({ slug: p.slug }));
+  return Object.values(c.pages).filter((p) => p.coming_soon && !DEDICATED.has(p.slug)).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }) {
@@ -23,7 +26,7 @@ export default async function SoonPage({ params }) {
   const { slug } = await params;
   const c = await getContent();
   const page = c.pages[slug];
-  if (!page || !page.coming_soon) notFound();
+  if (!page || !page.coming_soon || DEDICATED.has(slug)) notFound();
   return (
     <section className="view" id="v-soon">
       <PageHero title={page.title} parent={page.parent} intro={page.intro} />
