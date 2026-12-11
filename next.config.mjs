@@ -6,7 +6,8 @@ const nextConfig = {
     return [
       {
         source: '/assets/:path*',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=86400' }],
+        // Browsers keep images for a day; give a replaced image a new file name to update it at once.
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=3600' }],
       },
       {
         source: '/:path*',
