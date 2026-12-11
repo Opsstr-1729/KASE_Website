@@ -4,6 +4,7 @@ import Ticker from '@/components/Ticker';
 import Footer from '@/components/Footer';
 import ToastHost from '@/components/ToastHost';
 import RevealObserver from '@/components/RevealObserver';
+import SiteBackground from '@/components/SiteBackground';
 import { getContent, REVALIDATE_SECONDS } from '@/lib/content';
 
 export const revalidate = 300; // keep in step with REVALIDATE_SECONDS
@@ -48,6 +49,7 @@ export default async function RootLayout({ children }) {
           <div className="splash-bar" aria-hidden="true"><span /></div>
         </div>
         <script dangerouslySetInnerHTML={{ __html: SPLASH }} />
+        <SiteBackground />
         <a className="skip" href="#main">Skip to content</a>
         <Header contact={c.settings.contact} />
         <Ticker items={c.ticker} />

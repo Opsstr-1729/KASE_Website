@@ -18,15 +18,15 @@ export default async function Home() {
   return (
     <section className="view" id="v-home">
       <div className="wrap home">
-        <section className="card panel" aria-label="Messages from leadership">
+        <section className="card panel" aria-label="Messages from leadership" data-reveal="" style={{ '--i': 0 }}>
           <div className="panel-title"><h2>Leadership</h2></div>
           <LeaderSlides leaders={c.leaders} />
         </section>
-        <section className="card panel featured" aria-label="Highlights">
+        <section className="card panel featured" aria-label="Highlights" data-reveal="" style={{ '--i': 1 }}>
           <div className="panel-title"><h2>Highlights</h2><Link className="link-arrow" href="/gallery">View in gallery <Arrow /></Link></div>
           <HighlightSlides highlights={c.highlights} />
         </section>
-        <section className="card panel" aria-label="Login">
+        <section className="card panel" aria-label="Login" data-reveal="" style={{ '--i': 2 }}>
           <div className="panel-title"><h2>Login</h2></div>
           <div className="logins">
             {c.logins.map((l) => (

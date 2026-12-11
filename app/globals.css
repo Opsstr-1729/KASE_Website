@@ -572,3 +572,33 @@
 .fslide figcaption .fcap{display:block;font-weight:700;font-size:17px;line-height:1.35}
 .fslide figcaption .fdesc{display:block;margin-top:6px;font-weight:400;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.88)}
 @media (max-width:600px){.fslide figcaption .fcap{font-size:15px}.fslide figcaption .fdesc{font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
+
+/* =========================================================================
+   Animated site background – flowing lines + dot network (CSS/SVG only)
+   Animates transform/opacity only (GPU-composited); stills for reduced motion.
+   ========================================================================= */
+body{background:#F7FAFC}
+.site-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+  background:linear-gradient(180deg,#F8FBFD 0%,#F3F8FB 55%,#F6F9FC 100%)}
+.bg-dots{position:absolute;inset:0;opacity:.55;
+  background-image:radial-gradient(rgba(43,108,176,.16) 1px,transparent 1.3px);background-size:28px 28px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 85%);mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 85%)}
+.bg-waves{position:absolute;left:0;top:0;width:200%;height:100%;will-change:transform}
+.bg-waves-a{animation:bgDrift 70s linear infinite}
+.bg-waves-b{animation:bgDrift 95s linear infinite reverse}
+@keyframes bgDrift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.bg-glow{position:absolute;border-radius:50%;will-change:transform;opacity:.7}
+.bg-glow-a{width:60vw;height:60vw;left:-15vw;top:-20vw;background:radial-gradient(closest-side,rgba(43,108,176,.10),transparent);animation:bgFloat 26s ease-in-out infinite alternate}
+.bg-glow-b{width:55vw;height:55vw;right:-15vw;bottom:-25vw;background:radial-gradient(closest-side,rgba(14,87,116,.10),transparent);animation:bgFloat 32s ease-in-out infinite alternate-reverse}
+@keyframes bgFloat{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(4vw,3vw,0) scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.bg-waves,.bg-glow{animation:none!important}}
+@media (max-width:600px){.bg-waves{width:400%}.bg-dots{background-size:22px 22px}}
+
+/* Let the background show between cards; keep cards solid for crisp text */
+.band{background:transparent}
+.band.tint{background:rgba(232,242,247,.55);border-color:rgba(214,226,232,.7)}
+.card,.panel,.acc,.member,.marquee .mou,.empty{background-color:#fff}
+.page-body{position:relative}
+
+/* Hero panels reveal on load, one after another */
+.js .home>.panel[data-reveal]{transition-delay:calc(var(--i,0) * 110ms + .1s)}
