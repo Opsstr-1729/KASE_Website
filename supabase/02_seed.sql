@@ -78,7 +78,7 @@ insert into public.board_members (name, detail, position, grp, photo_url, sort) 
   ('Director', 'Industrial Training Department', 'Director', 'office', '', 6),
   ('Director', 'Industries & Commerce', 'Director', 'office', '', 7),
   ('Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', 'Director', 'lead', '', 8),
-  ('Shri. Dilip Chenoy', '20 Sunder Nagar, New Delhi – 110 003', 'Director', 'member', '', 9),
+  ('Shri. Dilip Chenoy', '20 Sunder Nagar, New Delhi – 110 003', 'Director', 'member', '/assets/leaders/dilip-chenoy.jpg', 9),
   ('Chief Executive Officer (CEO)', 'Kerala Startup Mission', 'Director', 'office', '', 10);
 
 insert into public.team_groups (id, name, sort) values
