@@ -574,42 +574,34 @@
 @media (max-width:600px){.fslide figcaption .fcap{font-size:15px}.fslide figcaption .fdesc{font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
 
 /* =========================================================================
-   Animated site background – flowing lines + dot network (CSS/SVG only)
-   Animates transform/opacity only (GPU-composited); stills for reduced motion.
+   Site background – kept deliberately light for smooth scrolling:
+   no scroll handlers, one drifting SVG, three stars, static dots/glows.
    ========================================================================= */
 body{background:#F7FAFC}
-.site-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
-  background:linear-gradient(180deg,#F8FBFD 0%,#F3F8FB 55%,#F6F9FC 100%)}
-.bg-layer{position:absolute;left:0;top:0;width:100%;height:200vh;will-change:transform}
-.bg-layer-slow{transform:translate3d(0,calc(var(--o1,0px) * -1),0)}
-.bg-layer-fast{transform:translate3d(0,calc(var(--o2,0px) * -1),0)}
-.bg-tile{position:relative;height:100vh;overflow:hidden}
-.bg-dots{position:absolute;inset:0;opacity:.85;
-  background-image:radial-gradient(rgba(43,108,176,.24) 1.1px,transparent 1.5px);background-size:28px 28px;
-  -webkit-mask-image:radial-gradient(ellipse 85% 75% at 50% 45%,#000 35%,transparent 90%);mask-image:radial-gradient(ellipse 85% 75% at 50% 45%,#000 35%,transparent 90%)}
-.bg-waves{position:absolute;left:0;top:0;width:200%;height:100%;will-change:transform}
-.bg-waves-a{animation:bgDrift 60s linear infinite}
-.bg-waves-b{animation:bgDrift 80s linear infinite reverse}
+.site-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;contain:strict;
+  background:
+    radial-gradient(60vw 60vw at 0% 0%,rgba(43,108,176,.09),transparent 70%),
+    radial-gradient(55vw 55vw at 100% 100%,rgba(14,87,116,.09),transparent 70%),
+    linear-gradient(180deg,#F8FBFD 0%,#F3F8FB 55%,#F6F9FC 100%)}
+.bg-dots{position:absolute;inset:0;opacity:.6;
+  background-image:radial-gradient(rgba(43,108,176,.2) 1px,transparent 1.4px);background-size:30px 30px}
+.bg-waves{position:absolute;left:0;top:0;width:200%;height:100%;animation:bgDrift 90s linear infinite;will-change:transform}
 @keyframes bgDrift{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
-.bg-glow{position:absolute;border-radius:50%;will-change:transform;opacity:.9}
-.bg-glow-a{width:60vw;height:60vw;left:-15vw;top:-20vw;background:radial-gradient(closest-side,rgba(43,108,176,.14),transparent);animation:bgFloat 26s ease-in-out infinite alternate}
-.bg-glow-b{width:55vw;height:55vw;right:-15vw;bottom:-25vw;background:radial-gradient(closest-side,rgba(14,87,116,.14),transparent);animation:bgFloat 32s ease-in-out infinite alternate-reverse}
-@keyframes bgFloat{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(4vw,3vw,0) scale(1.08)}}
 
-/* Shooting stars: a bright head with a fading tail, streaking down-left, then resting */
-.star{position:absolute;width:var(--len,140px);height:2px;border-radius:2px;opacity:0;transform-origin:0 50%;
-  background:linear-gradient(90deg,rgba(26,54,93,.9),rgba(43,108,176,.45) 40%,rgba(43,108,176,0));
-  animation-name:shoot;animation-timing-function:cubic-bezier(.25,.6,.3,1);animation-iteration-count:infinite;will-change:transform,opacity}
-.star::after{content:"";position:absolute;left:-2px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;
-  background:#2b6cb0;box-shadow:0 0 8px 3px rgba(43,108,176,.45),0 0 18px 6px rgba(14,87,116,.18)}
+/* Shooting stars: thin streak with a small bright head, long pauses between */
+.star{position:absolute;width:var(--len,120px);height:1.5px;border-radius:2px;opacity:0;transform-origin:0 50%;
+  background:linear-gradient(90deg,rgba(26,54,93,.75),rgba(43,108,176,.35) 40%,rgba(43,108,176,0));
+  animation-name:shoot;animation-timing-function:ease-out;animation-iteration-count:infinite}
+.star::after{content:"";position:absolute;left:-1px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:#2b6cb0}
 @keyframes shoot{
-  0%{opacity:0;transform:rotate(-35deg) translateX(0) scaleX(.2)}
-  3%{opacity:1}
-  14%{opacity:.9;transform:rotate(-35deg) translateX(-340px) scaleX(1)}
-  20%{opacity:0;transform:rotate(-35deg) translateX(-460px) scaleX(.6)}
-  100%{opacity:0;transform:rotate(-35deg) translateX(-460px) scaleX(.6)}}
-@media (prefers-reduced-motion:reduce){.bg-waves,.bg-glow,.star{animation:none!important}.star{display:none}.bg-layer{transform:none!important}}
-@media (max-width:600px){.bg-waves{width:400%}.bg-dots{background-size:22px 22px}.star{--len:90px}}
+  0%{opacity:0;transform:rotate(-35deg) translateX(0)}
+  2%{opacity:.9}
+  9%{opacity:0;transform:rotate(-35deg) translateX(-380px)}
+  100%{opacity:0;transform:rotate(-35deg) translateX(-380px)}}
+
+/* Phones/tablets and reduced motion: still background, no stars */
+@media (max-width:900px),(prefers-reduced-motion:reduce){.bg-waves{animation:none;will-change:auto}.star{display:none}}
+@media (max-width:600px){.bg-waves{width:400%}.bg-dots{background-size:24px 24px}}
 
 /* Let the background show between cards; keep cards solid for crisp text */
 .band{background:transparent}
