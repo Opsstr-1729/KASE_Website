@@ -401,6 +401,7 @@
   .about{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,4vw,64px);align-items:start}
   .about .desc p{margin:0 0 16px;font-size:17px;line-height:1.75;max-width:66ch}
   .about .desc p:first-child{font-size:19px;color:var(--ink)}
+  .about .desc p,#v-about .prose p,.coe-detail .prose p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
   .more-text{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
   .more-text>div{overflow:hidden}
   .more-text.open{grid-template-rows:1fr}
@@ -429,15 +430,15 @@
   .toggle-btn[aria-expanded=true] svg{transform:rotate(180deg)}
 
   .act-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-  .init{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px 22px;position:relative;overflow:hidden}
+  .init{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:26px 22px;position:relative;overflow:hidden}
   .init .ico{width:58px;height:58px;border-radius:16px;background:var(--tint);color:var(--brand);display:flex;align-items:center;justify-content:center;transition:background .3s,color .3s,transform .4s var(--ease)}
-  .init .act-logo{height:58px;display:flex;align-items:center}
+  .init .act-logo{height:58px;width:100%;display:flex;align-items:center;justify-content:center}
   .init .act-logo img{height:58px;width:auto;max-width:180px;object-fit:contain;transition:transform .4s var(--ease)}
   .init:hover .act-logo img{transform:scale(1.05)}
   a.init:hover .ico{background:var(--brand);color:#fff;transform:translateY(-2px) rotate(-4deg)}
   .init strong{font-size:16.5px;line-height:1.35}
   .init small{font-size:14px;color:var(--muted);line-height:1.5}
-  .init .go{margin-top:auto;font-size:14px;font-weight:600;color:var(--brand);display:flex;align-items:center;gap:6px}
+  .init .go{margin-top:auto;justify-content:center;font-size:14px;font-weight:600;color:var(--brand);display:flex;align-items:center;gap:6px}
   .init .go svg{transition:transform .25s var(--ease)} a.init:hover .go svg{transform:translateX(4px)}
 
   .coe-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -454,15 +455,21 @@
   .logo-wall img{max-height:64px;width:auto;filter:grayscale(1);opacity:.8;transition:filter .3s,opacity .3s}
   .logo-wall a:hover img{filter:none;opacity:1}
 
-  .mou-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-  .mou{padding:24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
-  .mou .ph{width:100%;height:96px}
-  .mou-logo{width:100%;height:100px;display:flex;align-items:center;justify-content:center;padding:6px 10px}
-  .mou-logo img{max-height:84px;max-width:100%;width:auto;object-fit:contain;transition:transform .4s var(--ease)}
-  .mou-logo img.framed{max-height:70px;border:1px solid var(--line);border-radius:4px}
-  .mou:hover .mou-logo img{transform:scale(1.04)}
-  .mou strong{font-size:18px;font-family:var(--serif);font-stretch:87.5%;color:var(--brand)}
-  .mou small{font-size:14px;color:var(--muted)}
+  /* MoU partners: continuous horizontal marquee */
+  .marquee{position:relative;overflow:hidden;padding:6px 0 10px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+  .marquee-track{display:flex;width:max-content;animation:marquee var(--mq-dur,40s) linear infinite}
+  .marquee:hover .marquee-track,.marquee:focus-within .marquee-track{animation-play-state:paused}
+  .marquee-group{display:flex;gap:18px;padding-right:18px}
+  @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .mou{flex:none;width:240px;padding:18px 16px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px}
+  .mou .ph{width:100%;height:72px;font-size:12.5px}
+  .mou-logo{width:100%;height:76px;display:flex;align-items:center;justify-content:center;padding:4px 8px}
+  .mou-logo img{max-height:68px;max-width:100%;width:auto;object-fit:contain;transition:transform .4s var(--ease)}
+  .mou-logo img.framed{max-height:52px;border:1px solid var(--line);border-radius:4px}
+  .mou:hover .mou-logo img{transform:scale(1.05)}
+  .mou strong{font-size:16px;font-family:var(--serif);font-stretch:87.5%;color:var(--brand);line-height:1.25}
+  .mou small{font-size:13px;color:var(--muted);line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  @media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.marquee-track{animation:none}.marquee-group[aria-hidden]{display:none}}
 
   @media (max-width:1100px){
     .home{grid-template-columns:1fr 1fr}
@@ -478,7 +485,6 @@
     .home{gap:16px;padding-top:16px}
     .feature{min-height:0;aspect-ratio:16 / 9}
     .act-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-    .mou-grid{grid-template-columns:1fr 1fr}
     .avatar{width:80px;height:80px;font-size:23px}
   }
   @media (max-width:600px){
@@ -507,7 +513,7 @@
     .coe{grid-template-columns:110px 1fr}
     .coe .logo{padding:12px}
     .logo-wall{grid-template-columns:repeat(3,minmax(0,1fr))}
-    .mou-grid{grid-template-columns:1fr}
+    .mou{width:200px}
     .about-actions .btn{width:100%}
   }
 </style>
@@ -592,11 +598,11 @@
     <div class="coe-grid" data-stagger>
       <a class="card coe" href="#centres-of-excellence" data-coe="iiic" data-reveal>
         <div class="logo"><img src="assets/iiic-logo.png" alt="IIIC logo" width="497" height="504"></div>
-        <div class="body"><strong>Indian Institute of Infrastructure &amp; Construction (IIIC)</strong><small>Infrastructure and construction skills · Managed by ULCCS · NSDC authorised training centre</small><span class="link-arrow" style="margin-top:auto;font-size:14.5px">Explore <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+        <div class="body"><strong>Indian Institute of Infrastructure &amp; Construction (IIIC), Chavara</strong><small>Infrastructure &amp; construction and tourism &amp; hospitality training · Chavara, Kollam · In collaboration with ULCCS</small><span class="link-arrow" style="margin-top:auto;font-size:14.5px">Explore <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
       </a>
       <a class="card coe" href="#centres-of-excellence" data-coe="espoir" data-reveal style="--i:1">
-        <div class="logo"><img src="assets/espoir-logo.png" alt="Espoir Academy logo" width="256" height="81"></div>
-        <div class="body"><strong>Espoir Academy</strong><small>Mechanical, instrumentation and electrical trades for the oil &amp; gas, rig, power plant and petrochemical industries</small><span class="link-arrow" style="margin-top:auto;font-size:14.5px">Explore <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+        <div class="logo"><img src="assets/espoir-logo.png" alt="ESPOiR logo" width="256" height="81"></div>
+        <div class="body"><strong>ESPOiR</strong><small>Oil &amp; gas skills, plus healthcare through the Certified Nursing Assistant course · INKEL Tower 1, Angamaly · Operated by M/s. ERAM Technologies Pvt. Ltd.</small><span class="link-arrow" style="margin-top:auto;font-size:14.5px">Explore <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
       </a>
     </div>
   </div>
@@ -612,7 +618,7 @@
 <section class="band" aria-labelledby="mou-h">
   <div class="wrap">
     <div class="sec-head" data-reveal><div><h2 id="mou-h">Our MoU Partners</h2></div></div>
-    <div class="mou-grid" id="mou" data-stagger></div>
+    <div class="marquee" id="mouMarquee" data-reveal aria-label="MoU partners"><div class="marquee-track" id="mou"></div></div>
   </div>
 </section>
 </section>
@@ -695,39 +701,41 @@
   .coe-detail .logo-box{position:sticky;top:calc(var(--top-h) + 20px);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;align-items:center;gap:14px;background:#fff}
   .coe-detail .logo-box img{max-height:170px;width:auto}
   .coe-detail h2{margin:0 0 12px;font-size:clamp(26px,2.6vw,34px)}
-  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+  .facts,.prose ul.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
   @media (max-width:760px){.coe-detail{grid-template-columns:1fr}.coe-detail .logo-box{position:static;flex-direction:row;justify-content:flex-start;max-width:none}.coe-detail .logo-box img{max-height:80px}}
 </style>
   <div class="page-hero"><div class="wrap"><div class="crumbs"><a href="#home">Home</a> › Our Centres of Excellence</div><h1>Our Centres of Excellence</h1><p>KASE provides the basic shell infrastructure; training, certification and placement – including overseas placement – are delivered by the industrial partner to KASE’s standards, with curriculum and certification supervised by an independent academic council.</p></div></div>
   <div class="wrap page-body" data-tabs id="coeTabs">
     <div class="tabs coe-tabs" role="tablist" aria-label="Centres of Excellence">
       <button role="tab" id="t-iiic" aria-controls="p-iiic" aria-selected="true">IIIC</button>
-      <button role="tab" id="t-espoir" aria-controls="p-espoir" aria-selected="false" tabindex="-1">Espoir Academy</button>
+      <button role="tab" id="t-espoir" aria-controls="p-espoir" aria-selected="false" tabindex="-1">ESPOiR</button>
     </div>
     <section role="tabpanel" id="p-iiic" aria-labelledby="t-iiic" class="card panel-box">
       <div class="coe-detail">
-        <div class="logo-box"><img src="assets/iiic-logo.png" alt="IIIC logo" width="497" height="504"><span class="tag-soft">Construction &amp; infrastructure</span></div>
+        <div class="logo-box"><img src="assets/iiic-logo.png" alt="IIIC logo" width="497" height="504"><span class="tag-soft">Chavara, Kollam</span></div>
         <div class="prose">
-          <h2>Indian Institute of Infrastructure &amp; Construction (IIIC)</h2>
-          <ul class="facts"><li class="tag-soft">NSDC authorised Training Centre</li><li class="tag-soft">NSQF-aligned</li><li class="tag-soft">CSDCI Centre of Excellence</li><li class="tag-soft">IESC accredited</li><li class="tag-soft">Managed by ULCCS</li></ul>
-          <p>The Indian Institute of Infrastructure and Construction (IIIC) serves as a distinguished centre for skill development training, bridging the gap for aspiring youth and empowering working professionals to advance their careers. Established as a ‘Centre of Excellence’ by the Kerala Academy for Skills Excellence (KASE) under the Department of Skill Development of the Government of Kerala, IIIC offers industry-aligned training programmes that equip individuals with the necessary skills for success.</p>
-          <p>As an authorised Training Centre of the National Skill Development Corporation (NSDC), IIIC ensures that its programmes align with the National Skill Qualification Framework (NSQF), guaranteeing nationally recognised and standardised training. The institute benefits from expert management by the Uralungal Labour Contract Co-operative Society Limited (ULCCS), a recognised NSDC Training Partner.</p>
-          <p>Additionally, IIIC is designated as a ‘Centre of Excellence’ by the Construction Skill Development Council of India (CSDCI) and holds accreditation from the Infrastructure Equipment Skill Council (IESC) to deliver construction equipment training and maintenance programmes.</p>
+          <h2>Indian Institute of Infrastructure and Construction (IIIC), Chavara</h2>
+          <ul class="facts"><li class="tag-soft">Centre of Excellence of KASE</li><li class="tag-soft">In collaboration with ULCCS</li><li class="tag-soft">Infrastructure &amp; Construction</li><li class="tag-soft">Tourism &amp; Hospitality</li></ul>
+          <p>The Indian Institute of Infrastructure and Construction (IIIC), Chavara, is a Centre of Excellence established by Kerala Academy for Skills Excellence (KASE) in collaboration with the Uralungal Labour Contract Co-operative Society Ltd. (ULCCS), with the objective of developing a skilled and industry-ready workforce through specialised, industry-oriented skill development programmes.</p>
+          <p>Located at Chavara in Kollam district, IIIC has been developed as a specialised institution for imparting skill-based training in various occupational domains. The institute provides an environment that integrates theoretical instruction with practical training, enabling candidates to acquire the technical knowledge and occupational competencies required by different industries.</p>
+          <p>In the Infrastructure and Construction sector, IIIC offers specialised training programmes covering various aspects of construction and infrastructure development. Its training approach emphasises practical exposure, the use of relevant equipment and technologies, and the development of competencies aligned with industry requirements. The institute also promotes exposure to emerging technologies and contemporary practices in the construction sector.</p>
+          <p>In addition to its activities in the construction sector, IIIC also undertakes skill development programmes in Tourism and Hospitality, addressing the growing demand for trained personnel in these sectors.</p>
+          <p>Through its training activities, specialised infrastructure and institutional collaboration with ULCCS, IIIC contributes to developing qualified manpower across diverse industry sectors. The institute plays an important role in bridging skill gaps, promoting industry-oriented training and enhancing employment opportunities for aspiring candidates.</p>
           <p><a class="btn" href="#pmkvy">PMKVY 4.0 admissions at IIIC <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
         </div>
       </div>
     </section>
     <section role="tabpanel" id="p-espoir" aria-labelledby="t-espoir" class="card panel-box" hidden>
       <div class="coe-detail">
-        <div class="logo-box"><img src="assets/espoir-logo.png" alt="Espoir Academy logo" width="256" height="81"><span class="tag-soft">Oil &amp; gas trades</span></div>
+        <div class="logo-box"><img src="assets/espoir-logo.png" alt="ESPOiR logo" width="256" height="81"><span class="tag-soft">INKEL Tower 1, Angamaly</span></div>
         <div class="prose">
-          <h2>Espoir Academy</h2>
-          <ul class="facts"><li class="tag-soft">Oil &amp; Gas</li><li class="tag-soft">Mechanical</li><li class="tag-soft">Instrumentation</li><li class="tag-soft">Electrical</li><li class="tag-soft">Eram Group venture</li></ul>
-          <p>Espoir Academy offers courses in mechanical, instrumentation and electrical trades. It focuses on teaching and fine-tuning the practical skills of students to help them gain employment in the oil and gas industries.</p>
-          <p>Espoir is a venture of the Eram Group in association with KASE, set up as part of Naipunyam 2014 (an international skill summit by the Government of Kerala) to implement the National Skills Development Programme, with a vision to train and develop the human resource of India for the ever-increasing demand of the international skilled job market and thereby reduce unemployment in the country.</p>
-          <p>Espoir strives to give a 100% placement offer to trainees who successfully complete the course. Its training is designed to give trainees up-to-date skills to work in today’s modern, diversified industries across the world, especially in the oil and gas, rig, power plant and petrochemical industries.</p>
-          <p>The academy is committed to continuous improvement in its training standards and practices through cooperation with industrial experts, and to achieving further accreditation by internationally qualified bodies. It designs and delivers quality training to meet the changing and growing needs of employers.</p>
-          <p><a class="btn" href="#pmkvy">PMKVY 4.0 admissions at Espoir <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
+          <h2>ESPOiR</h2>
+          <ul class="facts"><li class="tag-soft">Centre of Excellence of KASE</li><li class="tag-soft">Operated by M/s. ERAM Technologies Pvt. Ltd.</li><li class="tag-soft">Oil &amp; Gas</li><li class="tag-soft">Healthcare – Certified Nursing Assistant</li></ul>
+          <p>The Centre of Excellence operated by M/s. ERAM Technologies Pvt. Ltd. (ESPOiR) at INKEL Tower 1, Angamaly, focuses primarily on developing skilled human resources for the Oil and Gas sector through specialised and industry-oriented skill development programmes. The centre aims to address the technical skill requirements of the industry by providing structured training and practical exposure to candidates, enabling them to acquire the knowledge and occupational competencies required for employment in this sector.</p>
+          <p>The training activities are designed to familiarise candidates with relevant technical practices, equipment and operational requirements of the Oil and Gas industry. Through specialised training facilities and practical learning opportunities, the centre seeks to strengthen the technical capabilities of candidates and improve their preparedness for industry requirements.</p>
+          <p>In addition to its primary focus on the Oil and Gas sector, ESPOiR also undertakes skill development in the Healthcare sector through the Certified Nursing Assistant (CNA) course.</p>
+          <p>Through these initiatives, the centre contributes to KASE’s efforts to promote specialised, employment-oriented skill development and develop a workforce equipped with competencies relevant to industry requirements.</p>
+          <p><a class="btn" href="#pmkvy">PMKVY 4.0 admissions at ESPOiR <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></p>
         </div>
       </div>
     </section>
@@ -794,7 +802,7 @@
         <div class="card stat"><b data-count="21649" data-suffix="*">21,649*</b><span>Candidates certified in Kerala</span><small>*Trainings are ongoing, so certification numbers will also change.</small></div>
         <div class="card stat"><b data-count="281">281</b><span>PMKVY Training Centres in Kerala</span><small>146 + 135 centres that have conducted training under PMKVY 2.0, 3.0 and 4.0.</small></div>
       </div>
-      <div class="callout"><span class="dot" aria-hidden="true"></span><p><strong>Admissions open:</strong> ongoing PMKVY 4.0 batches at IIIC, Espoir Academy and in the caregiving sector.</p><a class="btn" href="#partner">Enquire now <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
+      <div class="callout"><span class="dot" aria-hidden="true"></span><p><strong>Admissions open:</strong> ongoing PMKVY 4.0 batches at IIIC, ESPOiR and in the caregiving sector.</p><a class="btn" href="#partner">Enquire now <svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
     </section>
 
     <section class="card panel-box" id="pm-about" aria-labelledby="pmabout-h" data-reveal>
@@ -859,10 +867,10 @@
       </div>
       <div class="alloc">
         <div><b data-count="540">540</b><span>targets through IIIC</span></div>
-        <div><b data-count="210">210</b><span>targets through Espoir Academy</span></div>
+        <div><b data-count="210">210</b><span>targets through ESPOiR</span></div>
         <div><b data-count="600">600</b><span>targets in the caregiving sector</span></div>
       </div>
-      <div class="prose"><p>IIIC and Espoir Academy are Centres of Excellence of KASE, and the approved courses will be delivered through these centres. The caregiving intervention has been prioritised in view of the growing demand for caregivers in Kerala, particularly to support the care needs of the state’s ageing population.</p></div>
+      <div class="prose"><p>IIIC and ESPOiR are Centres of Excellence of KASE, and the approved courses will be delivered through these centres. The caregiving intervention has been prioritised in view of the growing demand for caregivers in Kerala, particularly to support the care needs of the state’s ageing population.</p></div>
       <details class="acc"><summary><span class="title">Major activities undertaken by KASE</span><span class="count">9</span><span class="chev"><svg width="12" height="12" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5l4 4 4-4"/></svg></span></summary><div class="acc-body">
         <ul class="checks">
           <li>Identification and mapping of suitable Training Centres across the state.</li>
@@ -1159,7 +1167,7 @@ const CONTENT = {
   formEndpoint: '',
 
   ticker: [
-    { text: 'Admissions open for PMKVY 4.0 batches at IIIC, Espoir Academy and in the caregiving sector.', url: '#pmkvy' },
+    { text: 'Admissions open for PMKVY 4.0 batches at IIIC, ESPOiR and in the caregiving sector.', url: '#pmkvy' },
     { text: 'KASE invites sealed tenders for hiring of A/C cars.', url: '#notifications' }
   ],
 
@@ -1270,7 +1278,8 @@ const CONTENT = {
   providers: [],
 
   mou: [
-    { name: 'Eram Holdings', note: 'Partner behind Espoir Academy, a KASE Centre of Excellence', logo: 'assets/eram-holdings-logo.png', url: '' },
+    { name: 'ULCCS Ltd.', note: 'Partner behind the Indian Institute of Infrastructure and Construction (IIIC), a KASE Centre of Excellence', logo: 'assets/ulccs-logo.png', url: '' },
+    { name: 'Eram Holdings', note: 'Group behind ESPOiR, a KASE Centre of Excellence at Angamaly', logo: 'assets/eram-holdings-logo.png', url: '' },
     { name: 'Erfurt Chamber of Crafts', note: 'Germany', logo: 'assets/ihk-erfurt-logo.png', url: '' },
     { name: 'Hessen State', note: 'Germany', logo: 'assets/hesse-flag.png', logoFramed: true, url: '' }
   ],
@@ -1432,10 +1441,16 @@ $('#activities').innerHTML = CONTENT.activities.map((a,i) => {
 $('#providers').innerHTML = CONTENT.providers.length
   ? `<div class="logo-wall">${CONTENT.providers.map(p => `<a class="card" href="${esc(p.url||'#accredited-providers')}"${ext(p.url||'')} title="${esc(p.name)}"><img src="${esc(p.logo)}" alt="${esc(p.name)}"></a>`).join('')}</div>`
   : `<div class="empty">${svg('shield',36)}<strong>Accredited training providers will be listed here soon.</strong></div>`;
-$('#mou').innerHTML = CONTENT.mou.map((m,i) => {
-  const inner = `${m.logo ? `<div class="mou-logo"><img src="${esc(m.logo)}" alt="${esc(m.name)} ${m.logoFramed ? 'flag' : 'logo'}"${m.logoFramed ? ' class="framed"' : ''}></div>` : `<div class="ph">Partner logo to be added</div>`}<strong>${esc(m.name)}</strong><small>${esc(m.note)}</small>`;
-  return m.url ? `<a class="card mou" href="${esc(m.url)}"${ext(m.url)} data-reveal style="--i:${i}">${inner}</a>` : `<article class="card hover mou" data-reveal style="--i:${i}">${inner}</article>`;
-}).join('');
+const mouCard = (m, hidden) => {
+  const inner = `${m.logo ? `<div class="mou-logo"><img src="${esc(m.logo)}" alt="${hidden ? '' : esc(m.name) + (m.logoFramed ? ' flag' : ' logo')}"${m.logoFramed ? ' class="framed"' : ''}></div>` : `<div class="ph">Partner logo to be added</div>`}<strong>${esc(m.name)}</strong><small>${esc(m.note)}</small>`;
+  const ah = hidden ? ' aria-hidden="true"' : '';
+  return m.url ? `<a class="card mou" href="${esc(m.url)}"${ext(m.url)}${hidden ? ' tabindex="-1"' : ''}${ah}>${inner}</a>` : `<article class="card hover mou"${ah}>${inner}</article>`;
+};
+/* Repeat the partners so one group is always wider than the screen, then duplicate the group for a seamless loop */
+const mouReps = Math.max(1, Math.ceil(8 / Math.max(1, CONTENT.mou.length)));
+const mouGroup = hidden => `<div class="marquee-group"${hidden ? ' aria-hidden="true"' : ''}>${Array.from({length: mouReps}, (_, r) => CONTENT.mou.map(m => mouCard(m, hidden || r > 0)).join('')).join('')}</div>`;
+$('#mou').innerHTML = mouGroup(false) + mouGroup(true);
+$('#mouMarquee').style.setProperty('--mq-dur', (CONTENT.mou.length * mouReps * 4.5) + 's');
 
 /* ---------- Render: team accordions + search ---------- */
 const total = CONTENT.team.reduce((a,g)=>a+g.people.length,0);
