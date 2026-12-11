@@ -55,10 +55,10 @@ insert into public.leaders (name, role, photo_url, message, url, sort) values
   ('Shri. K. Biju IAS', 'Secretary (Skill Development) · Chairman, KASE', '/assets/leaders/k-biju-ias.jpg', '', '', 3),
   ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', '', '', 4);
 
-insert into public.highlights (image_url, alt, caption, url, sort) values
-  ('', '', 'Letter of Intent (LoI) exchanged between KASE and Deutsche [partner name to be confirmed]', '', 1),
-  ('', '', 'PMKVY 4.0 admissions open at KASE Centres of Excellence', '/pmkvy', 2),
-  ('', '', 'Indian Institute of Infrastructure & Construction – a KASE Centre of Excellence', '/centres-of-excellence', 3);
+insert into public.highlights (image_url, alt, caption, description, url, sort) values
+  ('/assets/highlights/kase-deutsche-bahn-loi.jpg', 'KASE and Deutsche Bahn AG representatives exchanging the signed Letter of Intent', 'Letter of Intent (LoI) Exchanged Between KASE and Deutsche Bahn AG', 'KASE and Deutsche Bahn AG formalized their collaboration through the exchange of a Letter of Intent (LoI) to strengthen international skill development initiatives.', '', 1),
+  ('', '', 'PMKVY 4.0 admissions open at KASE Centres of Excellence', '', '/pmkvy', 2),
+  ('', '', 'Indian Institute of Infrastructure & Construction – a KASE Centre of Excellence', '', '/centres-of-excellence', 3);
 
 insert into public.login_links (icon, title, note, url, sort) values
   ('house', 'Industry / Academia / NGO Connect', 'Industry partners, academic institutions and NGOs', '', 1),

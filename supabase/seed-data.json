@@ -317,9 +317,10 @@
  ],
  "highlights": [
   {
-   "image_url": "",
-   "alt": "",
-   "caption": "Letter of Intent (LoI) exchanged between KASE and Deutsche [partner name to be confirmed]",
+   "image_url": "/assets/highlights/kase-deutsche-bahn-loi.jpg",
+   "alt": "KASE and Deutsche Bahn AG representatives exchanging the signed Letter of Intent",
+   "caption": "Letter of Intent (LoI) Exchanged Between KASE and Deutsche Bahn AG",
+   "description": "KASE and Deutsche Bahn AG formalized their collaboration through the exchange of a Letter of Intent (LoI) to strengthen international skill development initiatives.",
    "url": "",
    "sort": 1
   },
@@ -327,6 +328,7 @@
    "image_url": "",
    "alt": "",
    "caption": "PMKVY 4.0 admissions open at KASE Centres of Excellence",
+   "description": "",
    "url": "/pmkvy",
    "sort": 2
   },
@@ -334,6 +336,7 @@
    "image_url": "",
    "alt": "",
    "caption": "Indian Institute of Infrastructure & Construction – a KASE Centre of Excellence",
+   "description": "",
    "url": "/centres-of-excellence",
    "sort": 3
   }

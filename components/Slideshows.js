@@ -85,7 +85,10 @@ export function HighlightSlides({ highlights }) {
         {highlights.map((h, i) => (
           <figure key={h.id} className={`fslide${i === s.idx ? ' active' : ''}`} aria-hidden={i !== s.idx}>
             {h.image_url ? <img src={h.image_url} alt={h.alt || h.caption} /> : <div className="ph"><Icon name="image" size={72} stroke={1.2} /><span>Event photo to be added</span></div>}
-            <figcaption>{h.url ? <SmartLink href={h.url}>{h.caption}</SmartLink> : h.caption}</figcaption>
+            <figcaption>
+              <strong className="fcap">{h.url ? <SmartLink href={h.url}>{h.caption}</SmartLink> : h.caption}</strong>
+              {h.description && <span className="fdesc">{h.description}</span>}
+            </figcaption>
           </figure>
         ))}
       </div>
