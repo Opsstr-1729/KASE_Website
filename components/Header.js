@@ -1,0 +1,137 @@
+'use client';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Arrow, Caret } from './Icon';
+import { toast } from './ToastHost';
+
+const NAV = [
+  { href: '/', label: 'Home' },
+  { label: 'KASE', id: 'kase', items: [
+    { href: '/about', label: 'About KASE' }, { href: '/board', label: 'Our Board of Directors' }, { href: '/team', label: 'Our Team' } ] },
+  { label: 'Accredited Training Providers & Affiliated Courses', id: 'atp', cls: 'wide', items: [
+    { href: '/accredited-providers', label: 'Accredited Training Providers' }, { href: '/affiliated-courses', label: 'Affiliated Courses' } ] },
+  { href: '/centres-of-excellence', label: 'Our Centres of Excellence', cls: 'two' },
+  { href: '/skill-india-international-centre', label: 'Skill India International Centre', cls: 'two' },
+  { href: '/pmkvy', label: 'PMKVY' },
+  { href: '/assessment-portal', label: 'Assessment Portal', cls: 'two' },
+  { href: '/notifications', label: 'Notifications' },
+  { label: 'Publications', id: 'pub', group: 'Newsletter & Reports', items: [
+    { href: '/newsletter', label: 'Newsletter' }, { href: '/reports', label: 'Reports' } ] },
+  { href: '/blog', label: 'Our Blog' },
+  { href: '/gallery', label: 'Gallery' },
+  { href: '/partner', label: 'Partner Us' },
+];
+
+export default function Header({ contact }) {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(null);         // open dropdown id
+  const [menu, setMenu] = useState(false);        // mobile menu
+  const [scrolled, setScrolled] = useState(false);
+  const [showTop, setShowTop] = useState(false);
+  const topbar = useRef(null), header = useRef(null), toggle = useRef(null), progress = useRef(null);
+  const hoverT = useRef();
+
+  const isMobile = () => toggle.current && toggle.current.offsetParent !== null;
+  const setTopH = useCallback(() => {
+    const h = isMobile() ? header.current?.offsetHeight : topbar.current?.offsetHeight;
+    if (h) document.documentElement.style.setProperty('--top-h', h + 'px');
+  }, []);
+
+  // Close menus on navigation
+  useEffect(() => { setOpen(null); setMenu(false); }, [pathname]);
+  useEffect(() => { document.body.style.overflow = menu ? 'hidden' : ''; setTopH(); }, [menu, setTopH]);
+  useEffect(() => { document.body.classList.toggle('scrolled', scrolled); const t = setTimeout(setTopH, 380); return () => clearTimeout(t); }, [scrolled, setTopH]);
+
+  useEffect(() => {
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        const y = window.scrollY, h = document.documentElement.scrollHeight - window.innerHeight;
+        setScrolled((was) => (was ? y > 40 : y > 90));
+        if (progress.current) progress.current.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+        setShowTop(y > 700);
+        ticking = false;
+      });
+    };
+    const onResize = () => { setTopH(); if (!isMobile()) setMenu(false); };
+    const onKey = (e) => { if (e.key === 'Escape') { setOpen(null); setMenu((m) => { if (m) toggle.current?.focus(); return false; }); } };
+    const onDoc = (e) => { if (!e.target.closest('.mainnav li')) setOpen(null); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onResize);
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('click', onDoc);
+    setTopH(); onScroll();
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onResize); document.removeEventListener('keydown', onKey); document.removeEventListener('click', onDoc); };
+  }, [setTopH]);
+
+  const isCurrent = (href) => (href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(href + '/'));
+  const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  return (
+    <>
+      <div className="progress" ref={progress} aria-hidden="true" />
+      <div className="topbar" id="topbar" ref={topbar}>
+        <header className="site-header" ref={header}>
+          <div className="wrap">
+            <Link className="brand" href="/" aria-label="Kerala Academy for Skills Excellence – Government of Kerala, home">
+              <img src="/assets/kase-gok-logo.png" width={575} height={190}
+                alt="Government of Kerala emblem and KASE logo – Kerala Academy for Skills Excellence, Skill Development Mission of Government of Kerala" />
+            </Link>
+            <div className="head-actions">
+              {contact && (
+                <div className="head-contact"><span>{contact.phone}</span><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
+              )}
+              <Link className="btn" href="/partner">Partner with us <Arrow size={16} className="arr" /></Link>
+            </div>
+            <button ref={toggle} className="menu-toggle" type="button" aria-label={menu ? 'Close menu' : 'Open menu'}
+              aria-expanded={menu} aria-controls="mainnav" onClick={() => { setTopH(); setMenu((m) => !m); }}><span /></button>
+          </div>
+        </header>
+        <nav className={`mainnav${menu ? ' open' : ''}`} id="mainnav" aria-label="Main">
+          <div className="wrap">
+            <ul>
+              {NAV.map((n, i) => {
+                if (!n.items) {
+                  const cur = isCurrent(n.href);
+                  return (
+                    <li key={n.label} style={{ '--n': i }}>
+                      <Link className={`top${n.cls ? ' ' + n.cls : ''}${cur ? ' current' : ''}`} href={n.href} aria-current={cur ? 'page' : undefined}>{n.label}</Link>
+                    </li>
+                  );
+                }
+                const groupCur = n.items.some((x) => isCurrent(x.href));
+                const isOpen = open === n.id;
+                return (
+                  <li key={n.id} style={{ '--n': i }}
+                    onPointerEnter={(e) => { if (e.pointerType !== 'mouse' || isMobile()) return; clearTimeout(hoverT.current); setOpen(n.id); }}
+                    onPointerLeave={(e) => { if (e.pointerType !== 'mouse' || isMobile()) return; hoverT.current = setTimeout(() => setOpen((o) => (o === n.id ? null : o)), 160); }}>
+                    <button className={`top${n.cls ? ' ' + n.cls : ''}${groupCur ? ' current' : ''}`} type="button" aria-expanded={isOpen}
+                      aria-controls={`dd-${n.id}`} onClick={(e) => { e.stopPropagation(); setOpen(isOpen ? null : n.id); }}>
+                      {n.label} <Caret />
+                    </button>
+                    <div className={`dropdown${isOpen ? ' open' : ''}`} id={`dd-${n.id}`}>
+                      {n.group && <div className="group">{n.group}</div>}
+                      {n.items.map((x) => {
+                        const cur = isCurrent(x.href);
+                        return <Link key={x.href} href={x.href} className={cur ? 'current' : undefined} aria-current={cur ? 'page' : undefined}>{x.label}</Link>;
+                      })}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+            <button className="lang" type="button" aria-describedby="langNote" onClick={() => toast('Malayalam version coming soon · മലയാളം പതിപ്പ് ഉടൻ')}>
+              <span className="ml" lang="ml">മലയാളം</span><small id="langNote">Coming soon</small>
+            </button>
+          </div>
+        </nav>
+      </div>
+      <button className={`to-top${showTop ? ' show' : ''}`} type="button" aria-label="Back to top"
+        onClick={() => window.scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' })}>
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2"><path d="M8 13V3M4 7l4-4 4 4" /></svg>
+      </button>
+    </>
+  );
+}

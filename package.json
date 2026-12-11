@@ -1,0 +1,22 @@
+{
+  "name": "kase-website",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kerala Academy for Skills Excellence – website (Next.js + Supabase)",
+  "scripts": {
+    "dev": "next dev",
+    "dev:local": "CONTENT_SOURCE=local next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed:sql": "python3 supabase/generate_seed.py"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

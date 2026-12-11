@@ -1,0 +1,1428 @@
+{
+ "settings": [
+  {
+   "key": "home_about",
+   "value": [
+    "With the objective of skilling the young workforce of Kerala and elevating their skills to global standards for employment in India and abroad, the Government of Kerala has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating the various skill development initiatives of the state.",
+    "KASE is designated as the State Skill Development Mission as per G.O.(Rt) No.1501/16/LBR dated 02.12.2016, to function as the nodal body for the convergence of all skill initiatives of the state, under the Department of Labour and Skills.",
+    "KASE promotes, establishes, monitors, governs and regulates institutions and academies for skills excellence, and accredits courses run by skill training institutions through a high-level committee of experts.",
+    "Considering Kerala’s distinct demographic profile, KASE has adopted unique skilling models with industry tie-ups and placement linkages – including Centres of Excellence, Kaushal Kendras, Employability Centres, Career Development Centres and the Pradhan Mantri Kaushal Vikas Yojana."
+   ]
+  },
+  {
+   "key": "vmg",
+   "value": {
+    "Vision": "Skilling the young workforce of Kerala and elevating their skills to global standards in order to make them employable and to provide a market-relevant skilled workforce.",
+    "Mission": "To promote, establish, set up, monitor, govern and regulate institutions and academies for skill excellence through the effective utilisation of resources in the skilling ecosystem, thereby ensuring skill convergence in the state.",
+    "Goal": "Effective utilisation of resources in the skilling ecosystem, thereby ensuring convergence of all skill training activities in the state."
+   }
+  },
+  {
+   "key": "home_section_ledes",
+   "value": {
+    "board": "KASE is governed by a ten-member Board chaired by the Secretary (Skill Development).",
+    "activities": "KASE coordinates and delivers skill development across Kerala as the State Skill Development Mission.",
+    "centres": "KASE builds the infrastructure; industry partners deliver training, certification and placement to KASE’s standards."
+   }
+  },
+  {
+   "key": "contact",
+   "value": {
+    "org": "Kerala Academy for Skills Excellence",
+    "address": [
+     "3rd Floor, Carmel Tower, Vazhuthacaud",
+     "Thiruvananthapuram, Kerala 695014"
+    ],
+    "phone": "+91 471 2735949",
+    "email": "kase.kerala@gmail.com",
+    "map_url": "https://www.google.com/maps/search/?api=1&query=Carmel+Tower+Vazhuthacaud+Thiruvananthapuram"
+   }
+  },
+  {
+   "key": "form_options",
+   "value": {
+    "user_types": [
+     "Industry / Employer",
+     "Academic institution",
+     "Training provider",
+     "NGO / Civil society organisation",
+     "Government department / agency",
+     "International organisation / Foreign partner",
+     "Student / Job seeker",
+     "Trainer / Assessor",
+     "Other"
+    ],
+    "requirements": [
+     "Partnership / MoU with KASE",
+     "Accreditation of training courses",
+     "Setting up a Centre of Excellence",
+     "Recruitment / Hiring of trained candidates",
+     "Internship / On-the-Job Training placement",
+     "PMKVY – Training Centre / implementation partnership",
+     "CSR / Funding support",
+     "International skilling / Overseas placement",
+     "Course or training enquiry (candidate)",
+     "Other"
+    ],
+    "districts": [
+     "Thiruvananthapuram",
+     "Kollam",
+     "Pathanamthitta",
+     "Alappuzha",
+     "Kottayam",
+     "Idukki",
+     "Ernakulam",
+     "Thrissur",
+     "Palakkad",
+     "Malappuram",
+     "Kozhikode",
+     "Wayanad",
+     "Kannur",
+     "Kasaragod"
+    ]
+   }
+  },
+  {
+   "key": "notification_categories",
+   "value": [
+    "Tenders",
+    "Circulars",
+    "Careers",
+    "Announcements"
+   ]
+  },
+  {
+   "key": "board_groups",
+   "value": {
+    "lead": "Chairman & KASE management",
+    "member": "Members",
+    "office": "Members by designation"
+   }
+  },
+  {
+   "key": "rti_link",
+   "value": ""
+  },
+  {
+   "key": "pmkvy_sector_list",
+   "value": [
+    "Agriculture",
+    "Banking, Financial Services and Insurance (BFSI)",
+    "Beauty and Wellness",
+    "Capital Goods",
+    "Construction",
+    "Electronics and Hardware",
+    "Food Processing",
+    "Green Jobs and Renewable Energy",
+    "Healthcare",
+    "Logistics",
+    "IT-ITeS",
+    "Retail",
+    "Tourism and Hospitality",
+    "Telecommunications",
+    "Domestic and Personal Services"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "slug": "about",
+   "title": "About KASE",
+   "parent": "KASE",
+   "intro": "Kerala Academy for Skills Excellence – the State Skill Development Mission of the Government of Kerala, under the Department of Labour and Skills.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 1
+  },
+  {
+   "slug": "board",
+   "title": "Our Board of Directors",
+   "parent": "KASE",
+   "intro": "KASE is governed by a ten-member Board of Directors chaired by the Secretary (Skill Development), Government of Kerala.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 2
+  },
+  {
+   "slug": "team",
+   "title": "Our Team",
+   "parent": "KASE",
+   "intro": "With its dynamic team, comprising young as well as highly experienced professionals from both the private sector and government organisations, KASE is fully equipped to bridge the skill gap in the state and realise the dream of a ‘Skilled Kerala’.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 3
+  },
+  {
+   "slug": "centres-of-excellence",
+   "title": "Our Centres of Excellence",
+   "parent": "",
+   "intro": "KASE provides the basic shell infrastructure; training, certification and placement – including overseas placement – are delivered by the industrial partner to KASE’s standards, with curriculum and certification supervised by an independent academic council.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 4
+  },
+  {
+   "slug": "pmkvy",
+   "title": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+   "parent": "",
+   "intro": "PMKVY is the flagship skill development scheme of the Ministry of Skill Development and Entrepreneurship, Government of India. In Kerala, KASE facilitates implementation through a network of eligible training institutions, with a focus on quality training, emerging skill requirements, industry engagement and digital monitoring.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 5
+  },
+  {
+   "slug": "notifications",
+   "title": "Notifications",
+   "parent": "",
+   "intro": "Tenders, circulars, recruitment and other announcements from KASE.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 6
+  },
+  {
+   "slug": "newsletter",
+   "title": "Newsletter",
+   "parent": "Publications",
+   "intro": "KASE newsletters, newest first.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 7
+  },
+  {
+   "slug": "reports",
+   "title": "Reports",
+   "parent": "Publications",
+   "intro": "Annual reports and other publications of KASE.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 8
+  },
+  {
+   "slug": "partner",
+   "title": "Partner with KASE",
+   "parent": "",
+   "intro": "Industry, academic institutions, training providers, NGOs, government bodies and candidates can associate with KASE. Tell us about yourself and what you are looking for, and our team will get in touch.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 9
+  },
+  {
+   "slug": "accredited-providers",
+   "title": "Accredited Training Providers",
+   "parent": "Accredited Training Providers & Affiliated Courses",
+   "intro": "",
+   "coming_soon": true,
+   "soon_text": "The list of KASE-accredited training providers will be published here.",
+   "sort": 10
+  },
+  {
+   "slug": "affiliated-courses",
+   "title": "Affiliated Courses",
+   "parent": "Accredited Training Providers & Affiliated Courses",
+   "intro": "",
+   "coming_soon": true,
+   "soon_text": "Details of courses affiliated with KASE will be published here.",
+   "sort": 11
+  },
+  {
+   "slug": "skill-india-international-centre",
+   "title": "Skill India International Centre",
+   "parent": "",
+   "intro": "",
+   "coming_soon": true,
+   "soon_text": "Information about the Skill India International Centre will be published here.",
+   "sort": 12
+  },
+  {
+   "slug": "assessment-portal",
+   "title": "Assessment Portal",
+   "parent": "",
+   "intro": "",
+   "coming_soon": true,
+   "soon_text": "The KASE Assessment Portal will be linked here.",
+   "sort": 13
+  },
+  {
+   "slug": "blog",
+   "title": "Our Blog",
+   "parent": "",
+   "intro": "",
+   "coming_soon": true,
+   "soon_text": "Stories and updates from KASE will be published here.",
+   "sort": 14
+  },
+  {
+   "slug": "gallery",
+   "title": "Gallery",
+   "parent": "",
+   "intro": "",
+   "coming_soon": true,
+   "soon_text": "Photos and videos from KASE events and programmes will be published here.",
+   "sort": 15
+  }
+ ],
+ "ticker_items": [
+  {
+   "text": "Admissions open for PMKVY 4.0 batches at IIIC, ESPOiR and in the caregiving sector.",
+   "url": "/pmkvy",
+   "sort": 1
+  },
+  {
+   "text": "KASE invites sealed tenders for hiring of A/C cars.",
+   "url": "/notifications",
+   "sort": 2
+  }
+ ],
+ "leaders": [
+  {
+   "name": "Shri. V. D. Satheesan",
+   "role": "Hon’ble Chief Minister of Kerala",
+   "photo_url": "/assets/leaders/v-d-satheesan.jpg",
+   "message": "",
+   "url": "",
+   "sort": 1
+  },
+  {
+   "name": "Shri. Shibu Baby John",
+   "role": "Hon’ble Minister for Skill Development",
+   "photo_url": "/assets/leaders/shibu-baby-john.jpg",
+   "message": "",
+   "url": "",
+   "sort": 2
+  },
+  {
+   "name": "Shri. K. Biju IAS",
+   "role": "Secretary (Skill Development) · Chairman, KASE",
+   "photo_url": "/assets/leaders/k-biju-ias.jpg",
+   "message": "",
+   "url": "",
+   "sort": 3
+  },
+  {
+   "name": "Dr. Sriram Venkitaraman IAS",
+   "role": "Managing Director, KASE",
+   "photo_url": "/assets/leaders/dr-sriram-venkitaraman-ias.jpg",
+   "message": "",
+   "url": "",
+   "sort": 4
+  }
+ ],
+ "highlights": [
+  {
+   "image_url": "",
+   "alt": "",
+   "caption": "Letter of Intent (LoI) exchanged between KASE and Deutsche [partner name to be confirmed]",
+   "url": "",
+   "sort": 1
+  },
+  {
+   "image_url": "",
+   "alt": "",
+   "caption": "PMKVY 4.0 admissions open at KASE Centres of Excellence",
+   "url": "/pmkvy",
+   "sort": 2
+  },
+  {
+   "image_url": "",
+   "alt": "",
+   "caption": "Indian Institute of Infrastructure & Construction – a KASE Centre of Excellence",
+   "url": "/centres-of-excellence",
+   "sort": 3
+  }
+ ],
+ "login_links": [
+  {
+   "icon": "house",
+   "title": "Industry / Academia / NGO Connect",
+   "note": "Industry partners, academic institutions and NGOs",
+   "url": "",
+   "sort": 1
+  },
+  {
+   "icon": "person",
+   "title": "KASE Employees",
+   "note": "Staff login",
+   "url": "",
+   "sort": 2
+  },
+  {
+   "icon": "shield",
+   "title": "Accredited Partners",
+   "note": "Training and assessment partners",
+   "url": "",
+   "sort": 3
+  },
+  {
+   "icon": "star",
+   "title": "Centres of Excellence",
+   "note": "CoE administrators",
+   "url": "",
+   "sort": 4
+  },
+  {
+   "icon": "bank",
+   "title": "Government Departments",
+   "note": "Login for government departments",
+   "url": "",
+   "sort": 5
+  },
+  {
+   "icon": "group",
+   "title": "PMKVY Implementation Partners",
+   "note": "Login for PMKVY implementation partners",
+   "url": "",
+   "sort": 6
+  },
+  {
+   "icon": "pin",
+   "title": "DSC / BDE",
+   "note": "District Skill Coordinators and Business Development Executives",
+   "url": "",
+   "sort": 7
+  }
+ ],
+ "board_members": [
+  {
+   "name": "Shri. K. Biju IAS",
+   "detail": "Secretary (Skill Development), Government of Kerala",
+   "position": "Chairman & Director",
+   "grp": "lead",
+   "photo_url": "/assets/leaders/k-biju-ias.jpg",
+   "sort": 1
+  },
+  {
+   "name": "Shri. V. T. Balram",
+   "detail": "MLA, Thrithala",
+   "position": "Director",
+   "grp": "member",
+   "photo_url": "",
+   "sort": 2
+  },
+  {
+   "name": "Secretary (Finance Expenditure)",
+   "detail": "Finance Department",
+   "position": "Director",
+   "grp": "office",
+   "photo_url": "",
+   "sort": 3
+  },
+  {
+   "name": "Special Secretary",
+   "detail": "Sports & Youth Affairs Department",
+   "position": "Director",
+   "grp": "office",
+   "photo_url": "",
+   "sort": 4
+  },
+  {
+   "name": "Dr. Sriram Venkitaraman IAS",
+   "detail": "Managing Director, KASE",
+   "position": "Director",
+   "grp": "lead",
+   "photo_url": "/assets/leaders/dr-sriram-venkitaraman-ias.jpg",
+   "sort": 5
+  },
+  {
+   "name": "Director",
+   "detail": "Industrial Training Department",
+   "position": "Director",
+   "grp": "office",
+   "photo_url": "",
+   "sort": 6
+  },
+  {
+   "name": "Director",
+   "detail": "Industries & Commerce",
+   "position": "Director",
+   "grp": "office",
+   "photo_url": "",
+   "sort": 7
+  },
+  {
+   "name": "Shri. G. Dinesh Kumar IFS",
+   "detail": "Chief Operating Officer, KASE",
+   "position": "Director",
+   "grp": "lead",
+   "photo_url": "",
+   "sort": 8
+  },
+  {
+   "name": "Shri. Dilip Chenoy",
+   "detail": "20 Sunder Nagar, New Delhi – 110 003",
+   "position": "Director",
+   "grp": "member",
+   "photo_url": "",
+   "sort": 9
+  },
+  {
+   "name": "Chief Executive Officer (CEO)",
+   "detail": "Kerala Startup Mission",
+   "position": "Director",
+   "grp": "office",
+   "photo_url": "",
+   "sort": 10
+  }
+ ],
+ "team_groups": [
+  {
+   "id": 1,
+   "name": "Leadership",
+   "sort": 1
+  },
+  {
+   "id": 2,
+   "name": "Managers & officers",
+   "sort": 2
+  },
+  {
+   "id": 3,
+   "name": "Projects & engineering",
+   "sort": 3
+  },
+  {
+   "id": 4,
+   "name": "Executives",
+   "sort": 4
+  },
+  {
+   "id": 5,
+   "name": "District teams",
+   "sort": 5
+  },
+  {
+   "id": 6,
+   "name": "Office support",
+   "sort": 6
+  }
+ ],
+ "team_members": [
+  {
+   "group_id": 1,
+   "name": "Dr. Sriram Venkitaraman IAS",
+   "role": "Managing Director",
+   "photo_url": "/assets/leaders/dr-sriram-venkitaraman-ias.jpg",
+   "sort": 1
+  },
+  {
+   "group_id": 1,
+   "name": "Shri. G. Dinesh Kumar IFS",
+   "role": "Chief Operating Officer",
+   "photo_url": "",
+   "sort": 2
+  },
+  {
+   "group_id": 2,
+   "name": "Smt. Sreeja G R",
+   "role": "Finance Officer & Nodal Officer (i/c)",
+   "photo_url": "",
+   "sort": 3
+  },
+  {
+   "group_id": 2,
+   "name": "Dr. Vinutha H M",
+   "role": "Senior Consultant (Documentation & Knowledge Sharing) & Manager (Curriculum Development)",
+   "photo_url": "",
+   "sort": 4
+  },
+  {
+   "group_id": 2,
+   "name": "Shri. Subin Das S",
+   "role": "Manager (Operations, Strategy, IT & Administration)",
+   "photo_url": "",
+   "sort": 5
+  },
+  {
+   "group_id": 2,
+   "name": "Smt. Reshmi M B",
+   "role": "Manager (HR and Placements)",
+   "photo_url": "",
+   "sort": 6
+  },
+  {
+   "group_id": 2,
+   "name": "Shri. Anoop P",
+   "role": "Manager (Skill Convergence)",
+   "photo_url": "",
+   "sort": 7
+  },
+  {
+   "group_id": 2,
+   "name": "Smt. Smitha C",
+   "role": "Manager in Charge (Projects)",
+   "photo_url": "",
+   "sort": 8
+  },
+  {
+   "group_id": 2,
+   "name": "Shri. Aneesh R",
+   "role": "Accounts Manager",
+   "photo_url": "",
+   "sort": 9
+  },
+  {
+   "group_id": 2,
+   "name": "Smt. R K Lakshmi Priya",
+   "role": "Assistant Manager (CSS)",
+   "photo_url": "",
+   "sort": 10
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. S S Namboodiri",
+   "role": "Project Director Civil (Consultant)",
+   "photo_url": "",
+   "sort": 11
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. P Vijayakumar",
+   "role": "Divisional Accountant (Retainer)",
+   "photo_url": "",
+   "sort": 12
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. Sivadutt S",
+   "role": "Project Manager (Civil)",
+   "photo_url": "",
+   "sort": 13
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. Jopaul P Vergil",
+   "role": "Project Engineer (Civil)",
+   "photo_url": "",
+   "sort": 14
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. Adityan A",
+   "role": "Project Engineer (Electrical)",
+   "photo_url": "",
+   "sort": 15
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. Hariprasad R",
+   "role": "Facilities Coordinator",
+   "photo_url": "",
+   "sort": 16
+  },
+  {
+   "group_id": 3,
+   "name": "Shri. Ahmed Surjith",
+   "role": "Executive (Projects – CoE)",
+   "photo_url": "",
+   "sort": 17
+  },
+  {
+   "group_id": 4,
+   "name": "Shri. Midhun M",
+   "role": "Senior Executive (Accounts)",
+   "photo_url": "",
+   "sort": 18
+  },
+  {
+   "group_id": 4,
+   "name": "Shri. Anandhu Krishnan K S",
+   "role": "Executive (Accreditation)",
+   "photo_url": "",
+   "sort": 19
+  },
+  {
+   "group_id": 4,
+   "name": "Shri. Abhilash A J",
+   "role": "Executive (HR & Placements)",
+   "photo_url": "",
+   "sort": 20
+  },
+  {
+   "group_id": 4,
+   "name": "Shri. Amaljith A R",
+   "role": "Executive (Placements)",
+   "photo_url": "",
+   "sort": 21
+  },
+  {
+   "group_id": 4,
+   "name": "Shri. Sidharth Sajan",
+   "role": "Executive (Administration)",
+   "photo_url": "",
+   "sort": 22
+  },
+  {
+   "group_id": 4,
+   "name": "Shri. Harikrishnan M",
+   "role": "Executive (Operations, Strategy & IT)",
+   "photo_url": "",
+   "sort": 23
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Malavika S",
+   "role": "Executive (Curriculum Development)",
+   "photo_url": "",
+   "sort": 24
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Nandana M",
+   "role": "Executive (CSS)",
+   "photo_url": "",
+   "sort": 25
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Sneha R K",
+   "role": "Executive (DSDP & Accreditation (i/c))",
+   "photo_url": "",
+   "sort": 26
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Lekshmi M C",
+   "role": "Executive (Accounts)",
+   "photo_url": "",
+   "sort": 27
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Kavya J Mohan",
+   "role": "Executive (Skill Convergence)",
+   "photo_url": "",
+   "sort": 28
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Dhanya Mohan S",
+   "role": "Executive Assistant to MD",
+   "photo_url": "",
+   "sort": 29
+  },
+  {
+   "group_id": 4,
+   "name": "Smt. Praveena Sankar P",
+   "role": "Executive Assistant to COO & Executive (Documentation – i/c)",
+   "photo_url": "",
+   "sort": 30
+  },
+  {
+   "group_id": 5,
+   "name": "Shri. Sarath S",
+   "role": "Business Development Executive, Kollam",
+   "photo_url": "",
+   "sort": 31
+  },
+  {
+   "group_id": 5,
+   "name": "Smt. Soorya K R",
+   "role": "Business Development Executive, Kozhikode",
+   "photo_url": "",
+   "sort": 32
+  },
+  {
+   "group_id": 5,
+   "name": "Smt. Sethulakshmi M",
+   "role": "Business Development Executive, Palakkad",
+   "photo_url": "",
+   "sort": 33
+  },
+  {
+   "group_id": 5,
+   "name": "Shri. Moses Thikko R",
+   "role": "District Skill Coordinator, Thiruvananthapuram",
+   "photo_url": "",
+   "sort": 34
+  },
+  {
+   "group_id": 5,
+   "name": "Smt. Abhi R Aravind",
+   "role": "District Skill Coordinator, Kollam",
+   "photo_url": "",
+   "sort": 35
+  },
+  {
+   "group_id": 5,
+   "name": "Shri. Noble M George",
+   "role": "District Skill Coordinator, Kottayam",
+   "photo_url": "",
+   "sort": 36
+  },
+  {
+   "group_id": 5,
+   "name": "Kum. Binu Simon",
+   "role": "District Skill Coordinator, Ernakulam",
+   "photo_url": "",
+   "sort": 37
+  },
+  {
+   "group_id": 5,
+   "name": "Shri. Nidhin M G",
+   "role": "District Skill Coordinator, Pathanamthitta",
+   "photo_url": "",
+   "sort": 38
+  },
+  {
+   "group_id": 6,
+   "name": "Smt. Yasoda N",
+   "role": "Junior Executive (Reception & Operations)",
+   "photo_url": "",
+   "sort": 39
+  },
+  {
+   "group_id": 6,
+   "name": "Smt. Priya K",
+   "role": "Data Entry Operator cum Telecaller",
+   "photo_url": "",
+   "sort": 40
+  },
+  {
+   "group_id": 6,
+   "name": "Shri. Sreekanth V",
+   "role": "Office Assistant",
+   "photo_url": "",
+   "sort": 41
+  },
+  {
+   "group_id": 6,
+   "name": "Shri. Ratheesh Kumar V",
+   "role": "Driver",
+   "photo_url": "",
+   "sort": 42
+  }
+ ],
+ "activities": [
+  {
+   "icon": "bank",
+   "logo_url": "/assets/kase-logo.png",
+   "title": "State Skill Development Mission & State Skill Secretariat",
+   "description": "Nodal body for the convergence of all skill initiatives of the state.",
+   "url": "/about",
+   "sort": 1
+  },
+  {
+   "icon": "shield",
+   "logo_url": "",
+   "title": "Accreditation of Training Providers",
+   "description": "Courses of reputed institutions accredited through a high-level expert committee.",
+   "url": "/accredited-providers",
+   "sort": 2
+  },
+  {
+   "icon": "star",
+   "logo_url": "",
+   "title": "Establishment of Centres of Excellence",
+   "description": "KASE builds the infrastructure; industry partners train, certify and place.",
+   "url": "/centres-of-excellence",
+   "sort": 3
+  },
+  {
+   "icon": "trophy",
+   "logo_url": "/assets/indiaskills-logo.png",
+   "title": "IndiaSkills Kerala",
+   "description": "",
+   "url": "",
+   "sort": 4
+  },
+  {
+   "icon": "book",
+   "logo_url": "/assets/pmkvy-logo.png",
+   "title": "Implementation of PMKVY",
+   "description": "Facilitating the national flagship skilling scheme across Kerala.",
+   "url": "/pmkvy",
+   "sort": 5
+  },
+  {
+   "icon": "case",
+   "logo_url": "/assets/pmis-logo.png",
+   "title": "Implementation of PMIS",
+   "description": "",
+   "url": "",
+   "sort": 6
+  },
+  {
+   "icon": "globe",
+   "logo_url": "",
+   "title": "Skill India International Centre",
+   "description": "",
+   "url": "/skill-india-international-centre",
+   "sort": 7
+  }
+ ],
+ "centres": [
+  {
+   "slug": "iiic",
+   "name": "Indian Institute of Infrastructure and Construction (IIIC), Chavara",
+   "tab_label": "IIIC",
+   "logo_url": "/assets/iiic-logo.png",
+   "location": "Chavara, Kollam",
+   "card_summary": "Infrastructure & construction and tourism & hospitality training · Chavara, Kollam · In collaboration with ULCCS",
+   "facts": [
+    "Centre of Excellence of KASE",
+    "In collaboration with ULCCS",
+    "Infrastructure & Construction",
+    "Tourism & Hospitality"
+   ],
+   "body_html": "<p>The Indian Institute of Infrastructure and Construction (IIIC), Chavara, is a Centre of Excellence established by Kerala Academy for Skills Excellence (KASE) in collaboration with the Uralungal Labour Contract Co-operative Society Ltd. (ULCCS), with the objective of developing a skilled and industry-ready workforce through specialised, industry-oriented skill development programmes.</p>\n<p>Located at Chavara in Kollam district, IIIC has been developed as a specialised institution for imparting skill-based training in various occupational domains. The institute provides an environment that integrates theoretical instruction with practical training, enabling candidates to acquire the technical knowledge and occupational competencies required by different industries.</p>\n<p>In the Infrastructure and Construction sector, IIIC offers specialised training programmes covering various aspects of construction and infrastructure development. Its training approach emphasises practical exposure, the use of relevant equipment and technologies, and the development of competencies aligned with industry requirements. The institute also promotes exposure to emerging technologies and contemporary practices in the construction sector.</p>\n<p>In addition to its activities in the construction sector, IIIC also undertakes skill development programmes in Tourism and Hospitality, addressing the growing demand for trained personnel in these sectors.</p>\n<p>Through its training activities, specialised infrastructure and institutional collaboration with ULCCS, IIIC contributes to developing qualified manpower across diverse industry sectors. The institute plays an important role in bridging skill gaps, promoting industry-oriented training and enhancing employment opportunities for aspiring candidates.</p>",
+   "cta_label": "PMKVY 4.0 admissions at IIIC",
+   "cta_url": "/pmkvy",
+   "sort": 1
+  },
+  {
+   "slug": "espoir",
+   "name": "ESPOiR",
+   "tab_label": "ESPOiR",
+   "logo_url": "/assets/espoir-logo.png",
+   "location": "INKEL Tower 1, Angamaly",
+   "card_summary": "Oil & gas skills, plus healthcare through the Certified Nursing Assistant course · INKEL Tower 1, Angamaly · Operated by M/s. ERAM Technologies Pvt. Ltd.",
+   "facts": [
+    "Centre of Excellence of KASE",
+    "Operated by M/s. ERAM Technologies Pvt. Ltd.",
+    "Oil & Gas",
+    "Healthcare – Certified Nursing Assistant"
+   ],
+   "body_html": "<p>The Centre of Excellence operated by M/s. ERAM Technologies Pvt. Ltd. (ESPOiR) at INKEL Tower 1, Angamaly, focuses primarily on developing skilled human resources for the Oil and Gas sector through specialised and industry-oriented skill development programmes. The centre aims to address the technical skill requirements of the industry by providing structured training and practical exposure to candidates, enabling them to acquire the knowledge and occupational competencies required for employment in this sector.</p>\n<p>The training activities are designed to familiarise candidates with relevant technical practices, equipment and operational requirements of the Oil and Gas industry. Through specialised training facilities and practical learning opportunities, the centre seeks to strengthen the technical capabilities of candidates and improve their preparedness for industry requirements.</p>\n<p>In addition to its primary focus on the Oil and Gas sector, ESPOiR also undertakes skill development in the Healthcare sector through the Certified Nursing Assistant (CNA) course.</p>\n<p>Through these initiatives, the centre contributes to KASE’s efforts to promote specialised, employment-oriented skill development and develop a workforce equipped with competencies relevant to industry requirements.</p>",
+   "cta_label": "PMKVY 4.0 admissions at ESPOiR",
+   "cta_url": "/pmkvy",
+   "sort": 2
+  }
+ ],
+ "partners": [
+  {
+   "name": "ULCCS Ltd.",
+   "note": "Partner behind the Indian Institute of Infrastructure and Construction (IIIC), a KASE Centre of Excellence",
+   "logo_url": "/assets/ulccs-logo.png",
+   "logo_framed": false,
+   "url": "",
+   "sort": 1
+  },
+  {
+   "name": "Eram Holdings",
+   "note": "Group behind ESPOiR, a KASE Centre of Excellence at Angamaly",
+   "logo_url": "/assets/eram-holdings-logo.png",
+   "logo_framed": false,
+   "url": "",
+   "sort": 2
+  },
+  {
+   "name": "Erfurt Chamber of Crafts",
+   "note": "Germany",
+   "logo_url": "/assets/ihk-erfurt-logo.png",
+   "logo_framed": false,
+   "url": "",
+   "sort": 3
+  },
+  {
+   "name": "Hessen State",
+   "note": "Germany",
+   "logo_url": "/assets/hesse-flag.png",
+   "logo_framed": true,
+   "url": "",
+   "sort": 4
+  }
+ ],
+ "providers": [],
+ "notifications": [
+  {
+   "title": "KASE invites sealed tenders for hiring of A/C cars",
+   "category": "Tenders",
+   "published_on": null,
+   "url": "",
+   "sort": 1
+  }
+ ],
+ "publications": [],
+ "content_blocks": [
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Why KASE",
+   "page": "about",
+   "section": "why",
+   "kind": "text",
+   "body_html": "<p>With the objective of skilling the young workforce of Kerala and elevating their skills to global standards for employment in India and abroad, the Government of Kerala has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating various skill development initiatives of the state.</p>\n<p>It is incorporated to pursue its main objectives to promote, establish, set up, monitor, govern and regulate institutions and academies for skills excellence for the development of core employability skills, competency standards, and for promoting technology that meets the demands of various industries globally. KASE is designated as the State Skill Development Mission as per G.O.(Rt) No.1501/16/LBR dated 02.12.2016, to function as the nodal body for the convergence of all skill initiatives of the state.</p>\n<p>Considering the peculiar demographic characteristics of the state of Kerala, unique skilling models have been adopted by KASE with industry tie-ups and placement linkages, and various such skill development programmes initiated by KASE are under implementation. These programmes stand out from the skill development initiatives in other states in India.</p>\n<p>Kerala Academy for Skills Excellence (KASE), the State Skill Development Mission of Government of Kerala, under the Department of Labour and Skills, is implementing various skill development initiatives in Kerala to help develop an industry-ready workforce.</p>",
+   "sort": 1
+  },
+  {
+   "badge": "",
+   "is_open": true,
+   "title": "Skills excellence and accreditation",
+   "page": "about",
+   "section": "what",
+   "kind": "accordion",
+   "body_html": "<p>We promote, establish, set up, monitor, govern and regulate institutions and academies for skills excellence for the development of core employability skills, competency standards and for promoting technology that meets the demands of various industries, globally. KASE also provides accreditation to the courses conducted by various skill training institutions, subject to adherence to accreditation conditions, through a high-level committee of experts constituted for the purpose.</p>",
+   "sort": 2
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Centres of Excellence (CoE)",
+   "page": "about",
+   "section": "what",
+   "kind": "accordion",
+   "body_html": "<p>KASE sets up Centres of Excellence in various sectors. In all such models, KASE provides the basic shell infrastructure, whereas the training, certification and placement – including overseas placement – is the mandate of the industrial partner, as per the standards laid out by KASE. The course curriculum and certification is supervised by an independent academic council. Other skill development initiatives from KASE include Kaushal Kendras, Employability Centres, Career Development Centres, Pradhan Mantri Kaushal Vikas Yojana, etc.</p><p><a class=\"link-arrow\" href=\"/centres-of-excellence\">See our Centres of Excellence <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+   "sort": 3
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Accreditation for training institutions",
+   "page": "about",
+   "section": "what",
+   "kind": "accordion",
+   "body_html": "<p>Reputed skill training institutions can associate with KASE in getting their specific courses accredited, so as to enhance reach and acceptance in gaining the finest candidates. The public gains more confidence in the services of accredited institutions when they know standards are monitored and enforced. The KASE symbol is a means of identifying institutions that uphold and sustain high standards.</p><p><a class=\"link-arrow\" href=\"/partner\">Enquire about accreditation <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+   "sort": 4
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Admissions open",
+   "page": "pmkvy",
+   "section": "glance",
+   "kind": "callout",
+   "body_html": "ongoing PMKVY 4.0 batches at IIIC, ESPOiR and in the caregiving sector.",
+   "sort": 5
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "About the scheme",
+   "page": "pmkvy",
+   "section": "about",
+   "kind": "text",
+   "body_html": "<p>Launched in 2015 by the Ministry of Skill Development and Entrepreneurship (MSDE), PMKVY aims to empower Indian youth with industry-relevant skill training, enhancing their employability and access to better livelihoods. It bridges the gap between the skills of the workforce and the requirements of industry through structured training, assessment and certification – for fresh entrants acquiring new skills, and for experienced workers upgrading and formally recognising their competencies. Through PMKVY, the Government of India seeks to create a skilled, productive and industry-ready workforce for domestic and global labour markets.</p>",
+   "sort": 6
+  },
+  {
+   "badge": "4 phases",
+   "is_open": true,
+   "title": "Evolution of PMKVY",
+   "page": "pmkvy",
+   "section": "about",
+   "kind": "accordion",
+   "body_html": "<div class=\"timeline\">\n<div><b>PMKVY 1.0</b><em>2015–2016</em><p>Initial rollout of skill training and certification, including Short-Term Training and Recognition of Prior Learning (RPL).</p></div>\n<div><b>PMKVY 2.0</b><em>2016–2020</em><p>Expansion of geographical and sectoral coverage, with greater emphasis on industry engagement, training quality and employability.</p></div>\n<div><b>PMKVY 3.0</b><em>2020–2021</em><p>A more demand-driven, district-oriented approach, with attention to local skill requirements and decentralised implementation.</p></div>\n<div><b>PMKVY 4.0</b><em>FY 2022–23 onwards</em><p>New-age and futuristic skills, technology-enabled implementation, industry partnerships, practical exposure and improved employment outcomes.</p></div>\n</div>",
+   "sort": 7
+  },
+  {
+   "badge": "2",
+   "is_open": false,
+   "title": "Key components: STT and RPL",
+   "page": "pmkvy",
+   "section": "about",
+   "kind": "accordion",
+   "body_html": "<div class=\"cols2 prose\">\n<div><p><strong>Short-Term Training (STT)</strong> is designed for individuals, including school or college dropouts and unemployed persons, who seek to acquire skills for employment. Training is delivered through approved Training Centres in accordance with industry-relevant qualifications aligned with the National Skills Qualifications Framework (NSQF). Depending on the qualification and applicable guidelines, it may include theory, practical sessions, soft skills, employability modules and On-the-Job Training (OJT).</p></div>\n<div><p><strong>Recognition of Prior Learning (RPL)</strong> formally recognises the existing skills, knowledge and competencies of individuals acquired through informal, non-formal or experiential learning. Through assessment and certification, RPL provides formal recognition of competencies and can help workers identify opportunities for upskilling and reskilling.</p></div>\n</div>",
+   "sort": 8
+  },
+  {
+   "badge": "7 focus areas",
+   "is_open": false,
+   "title": "PMKVY 4.0 – a focus on future-ready skills",
+   "page": "pmkvy",
+   "section": "about",
+   "kind": "accordion",
+   "body_html": "<p class=\"lede\" style=\"margin-bottom:14px\">Implemented from Financial Year 2022–23 onwards, PMKVY 4.0 adopts a demand-driven, technology-enabled and candidate-centric approach, with emphasis on skills for emerging technologies, evolving industry requirements and future employment.</p>\n<ul class=\"feature-list\">\n<li><strong>New-age and futuristic skills</strong>AI, Machine Learning, Robotics, Drone Technology, IoT, Cybersecurity, 5G and other emerging technologies.</li>\n<li><strong>Green and sustainable skills</strong>Renewable energy, solar technology, electric vehicles and other green-economy occupations.</li>\n<li><strong>Industry-oriented training</strong>Alignment with Sector Skill Councils, employers and recognised Awarding Bodies.</li>\n<li><strong>On-the-Job Training</strong>Practical workplace exposure in applicable courses to strengthen job readiness.</li>\n<li><strong>Digital implementation</strong>Skill India Digital Hub (SIDH) for registration, onboarding, batches and attendance.</li>\n<li><strong>Quality assurance</strong>Training, assessment and certification to NSQF-aligned qualifications and QA requirements.</li>\n<li><strong>Diverse career pathways</strong>Wage employment, self-employment, entrepreneurship, apprenticeship and other livelihoods.</li>\n</ul>\n<p class=\"foot-note\">MSDE has indicated that more than 600 new-age and futuristic courses have been introduced under PMKVY 4.0 nationally. This is a national figure, not the number of courses available in Kerala.</p>",
+   "sort": 9
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Skill India Digital Hub (SIDH)",
+   "page": "pmkvy",
+   "section": "about",
+   "kind": "accordion",
+   "body_html": "<p>The Skill India Digital Hub is the unified digital platform developed by MSDE to integrate the skilling, education, employment and entrepreneurship ecosystem. Under PMKVY 4.0, SIDH is the principal platform for candidate registration, Training Centre onboarding, course and batch management, attendance monitoring and assessment and certification processes.</p>\n<p>The platform also connects trained candidates with employment and apprenticeship opportunities and prospective employers, strengthening the link between skill training and livelihood outcomes.</p>",
+   "sort": 10
+  },
+  {
+   "badge": "7",
+   "is_open": false,
+   "title": "Objectives and expected outcomes",
+   "page": "pmkvy",
+   "section": "about",
+   "kind": "accordion",
+   "body_html": "<ul class=\"checks\">\n<li>Enhance the employability of youth through industry-relevant skill training.</li>\n<li>Bridge the gap between industry requirements and the skills available in the workforce.</li>\n<li>Promote recognition, upskilling and reskilling of existing workers.</li>\n<li>Improve access to employment, apprenticeship and livelihood opportunities.</li>\n<li>Encourage greater participation of industry in skill development.</li>\n<li>Strengthen the availability of skilled manpower across emerging and traditional sectors.</li>\n<li>Support the development of a skilled, productive and future-ready workforce.</li>\n</ul>",
+   "sort": 11
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Implementation in Kerala",
+   "page": "pmkvy",
+   "section": "kerala",
+   "kind": "text",
+   "body_html": "<p>KASE – the State Skill Development Mission (SSDM) and State Skill Secretariat under the Department of Labour and Skills – coordinates and facilitates the implementation of centrally sponsored skill development initiatives in Kerala. Through PMKVY, it delivers structured skill training with government institutions, Industrial Training Institutes (ITIs), educational institutions, approved training partners and other eligible organisations.</p>\n<p>The approach focuses on identifying sector-specific skill requirements, mobilising eligible candidates, onboarding and accrediting Training Centres, ensuring qualified trainers, monitoring training delivery and coordinating assessment and certification – aligned with employment opportunities in Kerala and elsewhere.</p>\n<h3 style=\"font-size:22px;margin:24px 0 6px\">PMKVY 4.0 – implementation by KASE</h3>\n<p>MSDE sanctioned training targets to KASE under PMKVY 4.0 vide Order No. SCH-11/8/2023-O/o PMKVY dated 31 October 2025. The current phase focuses on selected priority interventions, including training through KASE’s Centres of Excellence and specialised caregiving programmes.</p>",
+   "sort": 12
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "",
+   "page": "pmkvy",
+   "section": "kerala",
+   "kind": "text_after",
+   "body_html": "<p>IIIC and ESPOiR are Centres of Excellence of KASE, and the approved courses will be delivered through these centres. The caregiving intervention has been prioritised in view of the growing demand for caregivers in Kerala, particularly to support the care needs of the state’s ageing population.</p>",
+   "sort": 13
+  },
+  {
+   "badge": "9",
+   "is_open": false,
+   "title": "Major activities undertaken by KASE",
+   "page": "pmkvy",
+   "section": "kerala",
+   "kind": "accordion",
+   "body_html": "<ul class=\"checks\">\n<li>Identification and mapping of suitable Training Centres across the state.</li>\n<li>Coordination with government institutions, ITIs, educational institutions and other eligible organisations.</li>\n<li>Facilitation of Training Centre registration, accreditation and affiliation through SIDH.</li>\n<li>Identification and nomination of eligible trainers for Training of Trainers (ToT) programmes.</li>\n<li>Mobilisation, counselling and registration of eligible candidates.</li>\n<li>Facilitation of batch creation and commencement of training.</li>\n<li>Monitoring of training delivery and attendance through prescribed digital systems, including the Aadhaar Enabled Biometric Attendance System (AEBAS), wherever applicable.</li>\n<li>Coordination with Sector Skill Councils and Awarding Bodies for training, assessment and certification.</li>\n<li>Facilitation of On-the-Job Training and industry linkages to improve practical exposure and employment prospects.</li>\n</ul>",
+   "sort": 14
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Training sectors and job roles",
+   "page": "pmkvy",
+   "section": "sectors",
+   "kind": "text",
+   "body_html": "<p>PMKVY 4.0 offers opportunities across traditional as well as emerging and futuristic domains. The specific sectors and job roles available in Kerala depend on the courses approved and affiliated at the respective Training Centres.</p>",
+   "sort": 15
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "",
+   "page": "pmkvy",
+   "section": "sectors",
+   "kind": "note",
+   "body_html": "Courses are aligned with applicable NSQF requirements and impart occupational competencies in accordance with prescribed qualification standards.",
+   "sort": 16
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Implementation statistics – Kerala",
+   "page": "pmkvy",
+   "section": "stats",
+   "kind": "text",
+   "body_html": "<p>These figures have different scopes – overall PMKVY performance reported by MSDE for Kerala, and KASE’s own PMKVY 4.0 allocation – and should not be combined.</p>",
+   "sort": 17
+  },
+  {
+   "badge": "",
+   "is_open": true,
+   "title": "PMKVY 2.0 & 3.0",
+   "page": "pmkvy",
+   "section": "stats",
+   "kind": "tab",
+   "body_html": "<div class=\"scroll\"><table class=\"stack\">\n<thead><tr><th>Scheme</th><th class=\"n\">Enrolled</th><th class=\"n\">Trained</th><th class=\"n\">Assessed</th><th class=\"n\">Certified</th><th class=\"n\">Reported placements</th></tr></thead>\n<tbody>\n<tr><td>PMKVY 2.0 (STT)</td><td class=\"n\">25,159</td><td class=\"n\">24,362</td><td class=\"n\">20,111</td><td class=\"n\">17,836</td><td class=\"n\">4,860</td></tr>\n<tr><td>PMKVY 3.0 (STT)</td><td class=\"n\">2,330</td><td class=\"n\">2,319</td><td class=\"n\">1,940</td><td class=\"n\">1,765</td><td class=\"n\">610</td></tr>\n<tr><td>PMKVY 3.0 (RPL)</td><td class=\"n\">2,788</td><td class=\"n\">2,655</td><td class=\"n\">1,943</td><td class=\"n\">1,754</td><td class=\"n\">NA</td></tr>\n<tr class=\"total\"><td>Total</td><td class=\"n\">30,277</td><td class=\"n\">29,336</td><td class=\"n\">23,994</td><td class=\"n\">21,355</td><td class=\"n\">5,470</td></tr>\n</tbody>\n</table></div>",
+   "sort": 18
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "By sector",
+   "page": "pmkvy",
+   "section": "stats",
+   "kind": "tab",
+   "body_html": "{{sector_table}}",
+   "sort": 19
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Highlights",
+   "page": "pmkvy",
+   "section": "stats",
+   "kind": "tab",
+   "body_html": "<div class=\"scroll\"><table class=\"stack\">\n<tbody>\n<tr><th scope=\"row\" data-l=\"\">Top 5 sectors</th><td data-l=\"Details\">Apparel, Electronics &amp; Hardware, Logistics, IT-ITeS, Retail</td></tr>\n<tr><th scope=\"row\" data-l=\"\">Highest training coverage</th><td data-l=\"Details\">Apparel and Electronics &amp; Hardware together account for more than a third of candidates across all sectors</td></tr>\n<tr><th scope=\"row\" data-l=\"\">Districts with multi-sector coverage</th><td data-l=\"Details\">Thiruvananthapuram, Ernakulam, Kollam, Kozhikode, Palakkad, Thrissur, Kannur and Alappuzha</td></tr>\n<tr><th scope=\"row\" data-l=\"\">Major employment-oriented sectors</th><td data-l=\"Details\">Apparel, Electronics, Logistics, Retail, Hospitality, Telecom, Healthcare and BFSI</td></tr>\n<tr><th scope=\"row\" data-l=\"\">Traditional &amp; livelihood sectors</th><td data-l=\"Details\">Agriculture, Handicrafts, Textile &amp; Handloom, Rubber and Food Processing</td></tr>\n<tr><th scope=\"row\" data-l=\"\">Industrial trades</th><td data-l=\"Details\">Capital Goods, Automotive, Construction, Infrastructure Equipment, Iron &amp; Steel and Plumbing</td></tr>\n</tbody>\n</table></div>",
+   "sort": 20
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "Year-wise",
+   "page": "pmkvy",
+   "section": "stats",
+   "kind": "tab",
+   "body_html": "<div class=\"scroll\"><table class=\"stack\" style=\"max-width:720px\">\n<thead><tr><th>Financial year</th><th class=\"n\">Trained</th><th class=\"n\">Certified</th></tr></thead>\n<tbody>\n<tr><td>2021 to 2025</td><td class=\"n\">29,336</td><td class=\"n\">21,355</td></tr>\n<tr><td>2026–27*</td><td class=\"n\">349*</td><td class=\"n\">294*</td></tr>\n<tr class=\"total\"><td>Total</td><td class=\"n\">29,685</td><td class=\"n\">21,649</td></tr>\n</tbody>\n</table></div>\n<p class=\"foot-note\">*Trainings are still ongoing and admissions to the newly allocated targets are in progress.</p>",
+   "sort": 21
+  },
+  {
+   "badge": "",
+   "is_open": false,
+   "title": "KASE 4.0 sanction",
+   "page": "pmkvy",
+   "section": "stats",
+   "kind": "tab",
+   "body_html": "<p class=\"lede\" style=\"margin-bottom:12px\">Data as per PMKVY 4.0 sanction orders, from the October 2025 allocation onwards.</p>\n<div class=\"scroll\"><table class=\"stack\" style=\"max-width:720px\">\n<thead><tr><th>Indicator</th><th class=\"n\">Sanctioned allocation</th></tr></thead>\n<tbody>\n<tr><td>Training targets</td><td class=\"n\">16,740</td></tr>\n<tr><td>Training batches</td><td class=\"n\">568</td></tr>\n<tr><td>Training Centres</td><td class=\"n\">135</td></tr>\n<tr><td>Sectors</td><td class=\"n\">20</td></tr>\n<tr><td>Job roles</td><td class=\"n\">62</td></tr>\n</tbody>\n</table></div>",
+   "sort": 22
+  }
+ ],
+ "stat_items": [
+  {
+   "page": "pmkvy",
+   "section": "glance",
+   "value": 29685,
+   "suffix": "*",
+   "label": "Candidates trained in Kerala",
+   "note": "*Admissions to PMKVY 4.0 are still in progress, so this number will change.",
+   "sort": 1
+  },
+  {
+   "page": "pmkvy",
+   "section": "glance",
+   "value": 21649,
+   "suffix": "*",
+   "label": "Candidates certified in Kerala",
+   "note": "*Trainings are ongoing, so certification numbers will also change.",
+   "sort": 2
+  },
+  {
+   "page": "pmkvy",
+   "section": "glance",
+   "value": 281,
+   "suffix": "",
+   "label": "PMKVY Training Centres in Kerala",
+   "note": "146 + 135 centres that have conducted training under PMKVY 2.0, 3.0 and 4.0.",
+   "sort": 3
+  },
+  {
+   "page": "pmkvy",
+   "section": "allocation",
+   "value": 540,
+   "suffix": "",
+   "label": "targets through IIIC",
+   "note": "",
+   "sort": 4
+  },
+  {
+   "page": "pmkvy",
+   "section": "allocation",
+   "value": 210,
+   "suffix": "",
+   "label": "targets through ESPOiR",
+   "note": "",
+   "sort": 5
+  },
+  {
+   "page": "pmkvy",
+   "section": "allocation",
+   "value": 600,
+   "suffix": "",
+   "label": "targets in the caregiving sector",
+   "note": "",
+   "sort": 6
+  }
+ ],
+ "sector_stats": [
+  {
+   "sector": "Apparel",
+   "candidates": 5406,
+   "districts": "All districts",
+   "job_roles": "Tailoring, embroidery, sewing machine operation, garment production, quality checking",
+   "sort": 1
+  },
+  {
+   "sector": "Electronics & Hardware",
+   "candidates": 5305,
+   "districts": "All districts",
+   "job_roles": "Computer hardware, networking, mobile repair, DTH installation, electronic servicing",
+   "sort": 2
+  },
+  {
+   "sector": "Logistics",
+   "candidates": 2792,
+   "districts": "All districts",
+   "job_roles": "Warehouse operations, inventory management, documentation, booking and logistics support",
+   "sort": 3
+  },
+  {
+   "sector": "Tourism & Hospitality",
+   "candidates": 2529,
+   "districts": "Alappuzha, Ernakulam, Idukki, Kollam, Kottayam, Palakkad, Thiruvananthapuram, Thrissur",
+   "job_roles": "Front office operations, room attendant services, hospitality and tourism support roles",
+   "sort": 4
+  },
+  {
+   "sector": "Telecom",
+   "candidates": 2100,
+   "districts": "Alappuzha, Ernakulam, Kollam, Thiruvananthapuram",
+   "job_roles": "Customer care, telecom support, handset repair, in-store promotion",
+   "sort": 5
+  },
+  {
+   "sector": "IT-ITeS",
+   "candidates": 2043,
+   "districts": "Alappuzha, Ernakulam, Idukki, Kollam, Kottayam, Kozhikode, Palakkad, Pathanamthitta, Thiruvananthapuram, Thrissur",
+   "job_roles": "Data entry operations, CRM services, voice and non-voice process support",
+   "sort": 6
+  },
+  {
+   "sector": "Retail",
+   "candidates": 1710,
+   "districts": "Alappuzha, Ernakulam, Kannur, Kollam, Kozhikode, Malappuram, Palakkad, Pathanamthitta, Thiruvananthapuram, Thrissur",
+   "job_roles": "Retail sales, distributor sales, customer service, store operations",
+   "sort": 7
+  },
+  {
+   "sector": "BFSI",
+   "candidates": 1565,
+   "districts": "Alappuzha, Kannur, Kasaragod, Kollam, Kottayam, Kozhikode, Malappuram, Palakkad, Pathanamthitta, Thiruvananthapuram, Thrissur",
+   "job_roles": "Accounts, GST assistance, mutual fund services, debt recovery and financial services",
+   "sort": 8
+  },
+  {
+   "sector": "Healthcare",
+   "candidates": 1259,
+   "districts": "Ernakulam, Kannur, Kollam, Kozhikode, Thiruvananthapuram",
+   "job_roles": "General duty assistance, home healthcare, emergency medical support",
+   "sort": 9
+  },
+  {
+   "sector": "Capital Goods",
+   "candidates": 1189,
+   "districts": "Ernakulam, Kottayam, Kozhikode, Palakkad, Thrissur",
+   "job_roles": "Welding, fabrication, fitting, industrial assembly and manufacturing trades",
+   "sort": 10
+  },
+  {
+   "sector": "Agriculture",
+   "candidates": 842,
+   "districts": "Kannur, Kollam, Thiruvananthapuram, Thrissur",
+   "job_roles": "Organic farming, dairy entrepreneurship and agricultural support services",
+   "sort": 11
+  },
+  {
+   "sector": "Automotive",
+   "candidates": 568,
+   "districts": "Alappuzha, Ernakulam, Idukki, Kannur, Kasaragod, Kollam, Kozhikode, Thiruvananthapuram",
+   "job_roles": "Driving, automobile servicing, dealership support and customer relations",
+   "sort": 12
+  },
+  {
+   "sector": "Handicrafts & Carpet",
+   "candidates": 333,
+   "districts": "Pathanamthitta, Thrissur",
+   "job_roles": "Agarbatti manufacturing and packaging, handicraft production",
+   "sort": 13
+  },
+  {
+   "sector": "Infrastructure Equipment",
+   "candidates": 263,
+   "districts": "Ernakulam",
+   "job_roles": "Backhoe operation, crane operation, hydraulic and engine maintenance",
+   "sort": 14
+  },
+  {
+   "sector": "Plumbing",
+   "candidates": 237,
+   "districts": "Ernakulam, Kottayam",
+   "job_roles": "Plumbing installation and maintenance services",
+   "sort": 15
+  },
+  {
+   "sector": "Construction",
+   "candidates": 233,
+   "districts": "Kannur, Kollam, Palakkad",
+   "job_roles": "Masonry, construction support and building-related trades",
+   "sort": 16
+  },
+  {
+   "sector": "Iron & Steel",
+   "candidates": 188,
+   "districts": "Palakkad",
+   "job_roles": "Steel fabrication and allied industrial trades",
+   "sort": 17
+  },
+  {
+   "sector": "Gems & Jewellery",
+   "candidates": 179,
+   "districts": "Alappuzha, Pathanamthitta",
+   "job_roles": "Jewellery retail, CAD-based jewellery design and manufacturing",
+   "sort": 18
+  },
+  {
+   "sector": "Beauty & Wellness",
+   "candidates": 179,
+   "districts": "Thiruvananthapuram",
+   "job_roles": "Beauty therapy and wellness services",
+   "sort": 19
+  },
+  {
+   "sector": "Persons with Disability (PwD)",
+   "candidates": 150,
+   "districts": "Ernakulam",
+   "job_roles": "Inclusive skill training and employability-oriented job roles",
+   "sort": 20
+  },
+  {
+   "sector": "Food Processing",
+   "candidates": 120,
+   "districts": "Palakkad",
+   "job_roles": "Food production and processing operations",
+   "sort": 21
+  },
+  {
+   "sector": "Green Jobs",
+   "candidates": 102,
+   "districts": "Palakkad",
+   "job_roles": "Environment-friendly and sustainability-oriented occupations",
+   "sort": 22
+  },
+  {
+   "sector": "Rubber",
+   "candidates": 44,
+   "districts": "Kottayam",
+   "job_roles": "Rubber plantation and processing activities",
+   "sort": 23
+  }
+ ],
+ "rti_officers": [
+  {
+   "role": "State Public Information Officer",
+   "name": "",
+   "designation": "",
+   "phone": "",
+   "email": "",
+   "sort": 1
+  },
+  {
+   "role": "Assistant Public Information Officer",
+   "name": "",
+   "designation": "",
+   "phone": "",
+   "email": "",
+   "sort": 2
+  },
+  {
+   "role": "Appellate Authority",
+   "name": "",
+   "designation": "",
+   "phone": "",
+   "email": "",
+   "sort": 3
+  }
+ ],
+ "social_links": [
+  {
+   "label": "Facebook",
+   "badge": "f",
+   "url": "",
+   "sort": 1
+  },
+  {
+   "label": "X (Twitter)",
+   "badge": "X",
+   "url": "",
+   "sort": 2
+  },
+  {
+   "label": "YouTube",
+   "badge": "▶",
+   "url": "",
+   "sort": 3
+  },
+  {
+   "label": "Pinterest",
+   "badge": "P",
+   "url": "",
+   "sort": 4
+  }
+ ]
+}

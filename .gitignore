@@ -1,5 +1,11 @@
 .DS_Store
 Thumbs.db
-.vercel
 node_modules/
+.next/
+out/
+.vercel
 *.log
+.env
+.env.local
+.env.*.local
+__pycache__/
