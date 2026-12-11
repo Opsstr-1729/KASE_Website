@@ -291,6 +291,13 @@ begin
   end loop;
 end $$;
 
+-- Table permissions for the website's public (publishable) key.
+-- Newer Supabase projects do not always grant these automatically.
+grant usage on schema public to anon, authenticated;
+grant select on all tables in schema public to anon, authenticated;
+revoke select on public.enquiries from anon, authenticated;   -- submissions stay private
+grant insert on public.enquiries to anon, authenticated;
+
 alter table public.enquiries enable row level security;
 drop policy if exists "Anyone can submit an enquiry" on public.enquiries;
 create policy "Anyone can submit an enquiry" on public.enquiries
