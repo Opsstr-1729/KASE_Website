@@ -3,16 +3,16 @@
   {
    "key": "home_about",
    "value": [
-    "With the objective of skilling the young workforce of Kerala and elevating their skills to global standards for employment in India and abroad, the Government of Kerala has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating the various skill development initiatives of the state.",
+    "With the objective of skilling the young workforce of Keralam and elevating their skills to global standards for employment in India and abroad, the Government of Keralam has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating the various skill development initiatives of the state.",
     "KASE is designated as the State Skill Development Mission as per G.O.(Rt) No.1501/16/LBR dated 02.12.2016, to function as the nodal body for the convergence of all skill initiatives of the state, under the Department of Labour and Skills.",
     "KASE promotes, establishes, monitors, governs and regulates institutions and academies for skills excellence, and accredits courses run by skill training institutions through a high-level committee of experts.",
-    "Considering Kerala’s distinct demographic profile, KASE has adopted unique skilling models with industry tie-ups and placement linkages – including Centres of Excellence, Kaushal Kendras, Employability Centres, Career Development Centres and the Pradhan Mantri Kaushal Vikas Yojana."
+    "Considering Keralam’s distinct demographic profile, KASE has adopted unique skilling models with industry tie-ups and placement linkages – including Centres of Excellence, Kaushal Kendras, Employability Centres, Career Development Centres and the Pradhan Mantri Kaushal Vikas Yojana."
    ]
   },
   {
    "key": "vmg",
    "value": {
-    "Vision": "Skilling the young workforce of Kerala and elevating their skills to global standards in order to make them employable and to provide a market-relevant skilled workforce.",
+    "Vision": "Skilling the young workforce of Keralam and elevating their skills to global standards in order to make them employable and to provide a market-relevant skilled workforce.",
     "Mission": "To promote, establish, set up, monitor, govern and regulate institutions and academies for skill excellence through the effective utilisation of resources in the skilling ecosystem, thereby ensuring skill convergence in the state.",
     "Goal": "Effective utilisation of resources in the skilling ecosystem, thereby ensuring convergence of all skill training activities in the state."
    }
@@ -21,7 +21,7 @@
    "key": "home_section_ledes",
    "value": {
     "board": "KASE is governed by a ten-member Board chaired by the Secretary (Skill Development).",
-    "activities": "KASE coordinates and delivers skill development across Kerala as the State Skill Development Mission.",
+    "activities": "KASE coordinates and delivers skill development across Keralam as the State Skill Development Mission.",
     "centres": "KASE builds the infrastructure; industry partners deliver training, certification and placement to KASE’s standards."
    }
   },
@@ -31,7 +31,7 @@
     "org": "Kerala Academy for Skills Excellence",
     "address": [
      "3rd Floor, Carmel Tower, Vazhuthacaud",
-     "Thiruvananthapuram, Kerala 695014"
+     "Thiruvananthapuram, Keralam 695014"
     ],
     "phone": "+91 471 2735949",
     "email": "kase.kerala@gmail.com",
@@ -137,7 +137,7 @@
    "slug": "about",
    "title": "About KASE",
    "parent": "KASE",
-   "intro": "Kerala Academy for Skills Excellence – the State Skill Development Mission of the Government of Kerala, under the Department of Labour and Skills.",
+   "intro": "Kerala Academy for Skills Excellence – the State Skill Development Mission of the Government of Keralam, under the Department of Labour and Skills.",
    "coming_soon": false,
    "soon_text": "",
    "sort": 1
@@ -146,7 +146,7 @@
    "slug": "board",
    "title": "Our Board of Directors",
    "parent": "KASE",
-   "intro": "KASE is governed by a ten-member Board of Directors chaired by the Secretary (Skill Development), Government of Kerala.",
+   "intro": "KASE is governed by a ten-member Board of Directors chaired by the Secretary (Skill Development), Government of Keralam.",
    "coming_soon": false,
    "soon_text": "",
    "sort": 2
@@ -155,7 +155,7 @@
    "slug": "team",
    "title": "Our Team",
    "parent": "KASE",
-   "intro": "With its dynamic team, comprising young as well as highly experienced professionals from both the private sector and government organisations, KASE is fully equipped to bridge the skill gap in the state and realise the dream of a ‘Skilled Kerala’.",
+   "intro": "With its dynamic team, comprising young as well as highly experienced professionals from both the private sector and government organisations, KASE is fully equipped to bridge the skill gap in the state and realise the dream of a ‘Skilled Keralam’.",
    "coming_soon": false,
    "soon_text": "",
    "sort": 3
@@ -173,7 +173,7 @@
    "slug": "pmkvy",
    "title": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
    "parent": "",
-   "intro": "PMKVY is the flagship skill development scheme of the Ministry of Skill Development and Entrepreneurship, Government of India. In Kerala, KASE facilitates implementation through a network of eligible training institutions, with a focus on quality training, emerging skill requirements, industry engagement and digital monitoring.",
+   "intro": "PMKVY is the flagship skill development scheme of the Ministry of Skill Development and Entrepreneurship, Government of India. In Keralam, KASE facilitates implementation through a network of eligible training institutions, with a focus on quality training, emerging skill requirements, industry engagement and digital monitoring.",
    "coming_soon": false,
    "soon_text": "",
    "sort": 5
@@ -284,7 +284,7 @@
  "leaders": [
   {
    "name": "Shri. V. D. Satheesan",
-   "role": "Hon’ble Chief Minister of Kerala",
+   "role": "Hon’ble Chief Minister of Keralam",
    "photo_url": "/assets/leaders/v-d-satheesan.jpg",
    "message": "",
    "url": "",
@@ -395,7 +395,7 @@
  "board_members": [
   {
    "name": "Shri. K. Biju IAS",
-   "detail": "Secretary (Skill Development), Government of Kerala",
+   "detail": "Secretary (Skill Development), Government of Keralam",
    "position": "Chairman & Director",
    "grp": "lead",
    "photo_url": "/assets/leaders/k-biju-ias.jpg",
@@ -839,7 +839,7 @@
    "icon": "book",
    "logo_url": "/assets/pmkvy-logo.png",
    "title": "Implementation of PMKVY",
-   "description": "Facilitating the national flagship skilling scheme across Kerala.",
+   "description": "Facilitating the national flagship skilling scheme across Keralam.",
    "url": "/pmkvy",
    "sort": 5
   },
@@ -951,7 +951,7 @@
    "page": "about",
    "section": "why",
    "kind": "text",
-   "body_html": "<p>With the objective of skilling the young workforce of Kerala and elevating their skills to global standards for employment in India and abroad, the Government of Kerala has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating various skill development initiatives of the state.</p>\n<p>It is incorporated to pursue its main objectives to promote, establish, set up, monitor, govern and regulate institutions and academies for skills excellence for the development of core employability skills, competency standards, and for promoting technology that meets the demands of various industries globally. KASE is designated as the State Skill Development Mission as per G.O.(Rt) No.1501/16/LBR dated 02.12.2016, to function as the nodal body for the convergence of all skill initiatives of the state.</p>\n<p>Considering the peculiar demographic characteristics of the state of Kerala, unique skilling models have been adopted by KASE with industry tie-ups and placement linkages, and various such skill development programmes initiated by KASE are under implementation. These programmes stand out from the skill development initiatives in other states in India.</p>\n<p>Kerala Academy for Skills Excellence (KASE), the State Skill Development Mission of Government of Kerala, under the Department of Labour and Skills, is implementing various skill development initiatives in Kerala to help develop an industry-ready workforce.</p>",
+   "body_html": "<p>With the objective of skilling the young workforce of Keralam and elevating their skills to global standards for employment in India and abroad, the Government of Keralam has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating various skill development initiatives of the state.</p>\n<p>It is incorporated to pursue its main objectives to promote, establish, set up, monitor, govern and regulate institutions and academies for skills excellence for the development of core employability skills, competency standards, and for promoting technology that meets the demands of various industries globally. KASE is designated as the State Skill Development Mission as per G.O.(Rt) No.1501/16/LBR dated 02.12.2016, to function as the nodal body for the convergence of all skill initiatives of the state.</p>\n<p>Considering the peculiar demographic characteristics of the state of Keralam, unique skilling models have been adopted by KASE with industry tie-ups and placement linkages, and various such skill development programmes initiated by KASE are under implementation. These programmes stand out from the skill development initiatives in other states in India.</p>\n<p>Kerala Academy for Skills Excellence (KASE), the State Skill Development Mission of Government of Keralam, under the Department of Labour and Skills, is implementing various skill development initiatives in Keralam to help develop an industry-ready workforce.</p>",
    "sort": 1
   },
   {
@@ -1031,7 +1031,7 @@
    "page": "pmkvy",
    "section": "about",
    "kind": "accordion",
-   "body_html": "<p class=\"lede\" style=\"margin-bottom:14px\">Implemented from Financial Year 2022–23 onwards, PMKVY 4.0 adopts a demand-driven, technology-enabled and candidate-centric approach, with emphasis on skills for emerging technologies, evolving industry requirements and future employment.</p>\n<ul class=\"feature-list\">\n<li><strong>New-age and futuristic skills</strong>AI, Machine Learning, Robotics, Drone Technology, IoT, Cybersecurity, 5G and other emerging technologies.</li>\n<li><strong>Green and sustainable skills</strong>Renewable energy, solar technology, electric vehicles and other green-economy occupations.</li>\n<li><strong>Industry-oriented training</strong>Alignment with Sector Skill Councils, employers and recognised Awarding Bodies.</li>\n<li><strong>On-the-Job Training</strong>Practical workplace exposure in applicable courses to strengthen job readiness.</li>\n<li><strong>Digital implementation</strong>Skill India Digital Hub (SIDH) for registration, onboarding, batches and attendance.</li>\n<li><strong>Quality assurance</strong>Training, assessment and certification to NSQF-aligned qualifications and QA requirements.</li>\n<li><strong>Diverse career pathways</strong>Wage employment, self-employment, entrepreneurship, apprenticeship and other livelihoods.</li>\n</ul>\n<p class=\"foot-note\">MSDE has indicated that more than 600 new-age and futuristic courses have been introduced under PMKVY 4.0 nationally. This is a national figure, not the number of courses available in Kerala.</p>",
+   "body_html": "<p class=\"lede\" style=\"margin-bottom:14px\">Implemented from Financial Year 2022–23 onwards, PMKVY 4.0 adopts a demand-driven, technology-enabled and candidate-centric approach, with emphasis on skills for emerging technologies, evolving industry requirements and future employment.</p>\n<ul class=\"feature-list\">\n<li><strong>New-age and futuristic skills</strong>AI, Machine Learning, Robotics, Drone Technology, IoT, Cybersecurity, 5G and other emerging technologies.</li>\n<li><strong>Green and sustainable skills</strong>Renewable energy, solar technology, electric vehicles and other green-economy occupations.</li>\n<li><strong>Industry-oriented training</strong>Alignment with Sector Skill Councils, employers and recognised Awarding Bodies.</li>\n<li><strong>On-the-Job Training</strong>Practical workplace exposure in applicable courses to strengthen job readiness.</li>\n<li><strong>Digital implementation</strong>Skill India Digital Hub (SIDH) for registration, onboarding, batches and attendance.</li>\n<li><strong>Quality assurance</strong>Training, assessment and certification to NSQF-aligned qualifications and QA requirements.</li>\n<li><strong>Diverse career pathways</strong>Wage employment, self-employment, entrepreneurship, apprenticeship and other livelihoods.</li>\n</ul>\n<p class=\"foot-note\">MSDE has indicated that more than 600 new-age and futuristic courses have been introduced under PMKVY 4.0 nationally. This is a national figure, not the number of courses available in Keralam.</p>",
    "sort": 9
   },
   {
@@ -1057,11 +1057,11 @@
   {
    "badge": "",
    "is_open": false,
-   "title": "Implementation in Kerala",
+   "title": "Implementation in Keralam",
    "page": "pmkvy",
    "section": "kerala",
    "kind": "text",
-   "body_html": "<p>KASE – the State Skill Development Mission (SSDM) and State Skill Secretariat under the Department of Labour and Skills – coordinates and facilitates the implementation of centrally sponsored skill development initiatives in Kerala. Through PMKVY, it delivers structured skill training with government institutions, Industrial Training Institutes (ITIs), educational institutions, approved training partners and other eligible organisations.</p>\n<p>The approach focuses on identifying sector-specific skill requirements, mobilising eligible candidates, onboarding and accrediting Training Centres, ensuring qualified trainers, monitoring training delivery and coordinating assessment and certification – aligned with employment opportunities in Kerala and elsewhere.</p>\n<h3 style=\"font-size:22px;margin:24px 0 6px\">PMKVY 4.0 – implementation by KASE</h3>\n<p>MSDE sanctioned training targets to KASE under PMKVY 4.0 vide Order No. SCH-11/8/2023-O/o PMKVY dated 31 October 2025. The current phase focuses on selected priority interventions, including training through KASE’s Centres of Excellence and specialised caregiving programmes.</p>",
+   "body_html": "<p>KASE – the State Skill Development Mission (SSDM) and State Skill Secretariat under the Department of Labour and Skills – coordinates and facilitates the implementation of centrally sponsored skill development initiatives in Keralam. Through PMKVY, it delivers structured skill training with government institutions, Industrial Training Institutes (ITIs), educational institutions, approved training partners and other eligible organisations.</p>\n<p>The approach focuses on identifying sector-specific skill requirements, mobilising eligible candidates, onboarding and accrediting Training Centres, ensuring qualified trainers, monitoring training delivery and coordinating assessment and certification – aligned with employment opportunities in Keralam and elsewhere.</p>\n<h3 style=\"font-size:22px;margin:24px 0 6px\">PMKVY 4.0 – implementation by KASE</h3>\n<p>MSDE sanctioned training targets to KASE under PMKVY 4.0 vide Order No. SCH-11/8/2023-O/o PMKVY dated 31 October 2025. The current phase focuses on selected priority interventions, including training through KASE’s Centres of Excellence and specialised caregiving programmes.</p>",
    "sort": 12
   },
   {
@@ -1071,7 +1071,7 @@
    "page": "pmkvy",
    "section": "kerala",
    "kind": "text_after",
-   "body_html": "<p>IIIC and ESPOiR are Centres of Excellence of KASE, and the approved courses will be delivered through these centres. The caregiving intervention has been prioritised in view of the growing demand for caregivers in Kerala, particularly to support the care needs of the state’s ageing population.</p>",
+   "body_html": "<p>IIIC and ESPOiR are Centres of Excellence of KASE, and the approved courses will be delivered through these centres. The caregiving intervention has been prioritised in view of the growing demand for caregivers in Keralam, particularly to support the care needs of the state’s ageing population.</p>",
    "sort": 13
   },
   {
@@ -1091,7 +1091,7 @@
    "page": "pmkvy",
    "section": "sectors",
    "kind": "text",
-   "body_html": "<p>PMKVY 4.0 offers opportunities across traditional as well as emerging and futuristic domains. The specific sectors and job roles available in Kerala depend on the courses approved and affiliated at the respective Training Centres.</p>",
+   "body_html": "<p>PMKVY 4.0 offers opportunities across traditional as well as emerging and futuristic domains. The specific sectors and job roles available in Keralam depend on the courses approved and affiliated at the respective Training Centres.</p>",
    "sort": 15
   },
   {
@@ -1107,11 +1107,11 @@
   {
    "badge": "",
    "is_open": false,
-   "title": "Implementation statistics – Kerala",
+   "title": "Implementation statistics – Keralam",
    "page": "pmkvy",
    "section": "stats",
    "kind": "text",
-   "body_html": "<p>These figures have different scopes – overall PMKVY performance reported by MSDE for Kerala, and KASE’s own PMKVY 4.0 allocation – and should not be combined.</p>",
+   "body_html": "<p>These figures have different scopes – overall PMKVY performance reported by MSDE for Keralam, and KASE’s own PMKVY 4.0 allocation – and should not be combined.</p>",
    "sort": 17
   },
   {
@@ -1171,7 +1171,7 @@
    "section": "glance",
    "value": 29685,
    "suffix": "*",
-   "label": "Candidates trained in Kerala",
+   "label": "Candidates trained in Keralam",
    "note": "*Admissions to PMKVY 4.0 are still in progress, so this number will change.",
    "sort": 1
   },
@@ -1180,7 +1180,7 @@
    "section": "glance",
    "value": 21649,
    "suffix": "*",
-   "label": "Candidates certified in Kerala",
+   "label": "Candidates certified in Keralam",
    "note": "*Trainings are ongoing, so certification numbers will also change.",
    "sort": 2
   },
@@ -1189,7 +1189,7 @@
    "section": "glance",
    "value": 281,
    "suffix": "",
-   "label": "PMKVY Training Centres in Kerala",
+   "label": "PMKVY Training Centres in Keralam",
    "note": "146 + 135 centres that have conducted training under PMKVY 2.0, 3.0 and 4.0.",
    "sort": 3
   },

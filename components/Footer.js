@@ -47,7 +47,7 @@ export default function Footer({ contact, rti = [], rtiLink, social = [] }) {
           </ul>
         </section>
       </div>
-      <div className="bottom-bar"><div className="wrap"><span>© Kerala Academy for Skills Excellence</span><span>Skill Development Mission of Government of Kerala, Department of Labour and Skills</span></div></div>
+      <div className="bottom-bar"><div className="wrap"><span>© Kerala Academy for Skills Excellence</span><span>Skill Development Mission of Government of Keralam, Department of Labour and Skills</span></div></div>
     </footer>
   );
 }

@@ -11,7 +11,7 @@ export const revalidate = 300; // keep in step with REVALIDATE_SECONDS
 
 export const metadata = {
   title: { default: 'KASE – Kerala Academy for Skills Excellence', template: '%s – KASE' },
-  description: 'Kerala Academy for Skills Excellence (KASE) – the State Skill Development Mission of the Government of Kerala, under the Department of Labour and Skills.',
+  description: 'Kerala Academy for Skills Excellence (KASE) – the State Skill Development Mission of the Government of Keralam, under the Department of Labour and Skills.',
   metadataBase: process.env.NEXT_PUBLIC_SITE_URL ? new URL(process.env.NEXT_PUBLIC_SITE_URL) : undefined,
 };
 

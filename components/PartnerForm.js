@@ -13,7 +13,7 @@ const CHECKS = {
   message: (v) => v.trim().length > 9,
   consent: (v) => v === true,
 };
-const EMPTY = { name: '', userType: '', organisation: '', designation: '', requirement: '', email: '', phone: '', district: '', country: 'Kerala, India', message: '', consent: false };
+const EMPTY = { name: '', userType: '', organisation: '', designation: '', requirement: '', email: '', phone: '', district: '', country: 'Keralam, India', message: '', consent: false };
 
 export default function PartnerForm({ options, canSubmit }) {
   const [f, setF] = useState(EMPTY);

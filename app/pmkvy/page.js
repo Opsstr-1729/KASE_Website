@@ -13,7 +13,7 @@ export async function generateMetadata() {
   return { title: 'PMKVY', description: pageMeta(c, 'pmkvy', 'PMKVY').intro };
 }
 
-const SECTIONS = [['pm-glance', 'At a glance'], ['pm-about', 'About the scheme'], ['pm-kerala', 'Implementation in Kerala'], ['pm-sectors', 'Sectors'], ['pm-stats', 'Statistics']];
+const SECTIONS = [['pm-glance', 'At a glance'], ['pm-about', 'About the scheme'], ['pm-kerala', 'Implementation in Keralam'], ['pm-sectors', 'Sectors'], ['pm-stats', 'Statistics']];
 
 function Accordion({ b }) {
   return (
@@ -53,7 +53,7 @@ export default async function PmkvyPage() {
       <PmkvySubnav sections={SECTIONS} />
       <div className="wrap page-body stack-gap">
         <section id="pm-glance" aria-labelledby="glance-h" data-reveal="">
-          <h2 id="glance-h" style={{ margin: '0 0 18px', fontSize: 'clamp(26px,2.6vw,34px)' }}>PMKVY in Kerala at a glance</h2>
+          <h2 id="glance-h" style={{ margin: '0 0 18px', fontSize: 'clamp(26px,2.6vw,34px)' }}>PMKVY in Keralam at a glance</h2>
           <div className="glance">
             {glance.map((s) => (
               <div key={s.id} className="card stat">
@@ -78,7 +78,7 @@ export default async function PmkvyPage() {
         </section>
 
         <section className="card panel-box" id="pm-kerala" aria-labelledby="pmk-h" data-reveal="">
-          <h2 id="pmk-h">{keralaText?.title || 'Implementation in Kerala'}</h2>
+          <h2 id="pmk-h">{keralaText?.title || 'Implementation in Keralam'}</h2>
           {keralaText && <Html className="prose" html={keralaText.body_html} />}
           {alloc.length > 0 && (
             <div className="alloc">
@@ -97,7 +97,7 @@ export default async function PmkvyPage() {
         </section>
 
         <section className="card panel-box" id="pm-stats" aria-labelledby="stats-h" data-reveal="">
-          <h2 id="stats-h">{statText?.title || 'Implementation statistics – Kerala'}</h2>
+          <h2 id="stats-h">{statText?.title || 'Implementation statistics – Keralam'}</h2>
           {statText && <Html className="lede" style={{ marginBottom: 18 }} html={statText.body_html} />}
           {tabs.length > 0 && <Tabs items={tabs} label="Statistics" />}
         </section>
