@@ -1386,28 +1386,20 @@
  ],
  "rti_officers": [
   {
-   "role": "State Public Information Officer",
-   "name": "",
-   "designation": "",
-   "phone": "",
-   "email": "",
+   "role": "Public Information Officer",
+   "name": "Shri. G. Dinesh Kumar IFS",
+   "designation": "Chief Operating Officer, KASE",
+   "phone": "+91 471 2735949",
+   "email": "coo@kase.in",
    "sort": 1
   },
   {
-   "role": "Assistant Public Information Officer",
-   "name": "",
-   "designation": "",
-   "phone": "",
-   "email": "",
-   "sort": 2
-  },
-  {
    "role": "Appellate Authority",
-   "name": "",
-   "designation": "",
+   "name": "Dr. Sriram Venkitaraman IAS",
+   "designation": "Managing Director, KASE",
    "phone": "",
-   "email": "",
-   "sort": 3
+   "email": "md@kase.in",
+   "sort": 2
   }
  ],
  "social_links": [

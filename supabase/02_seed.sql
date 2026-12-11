@@ -298,9 +298,8 @@ insert into public.sector_stats (sector, candidates, districts, job_roles, sort)
   ('Rubber', 44, 'Kottayam', 'Rubber plantation and processing activities', 23);
 
 insert into public.rti_officers (role, name, designation, phone, email, sort) values
-  ('State Public Information Officer', '', '', '', '', 1),
-  ('Assistant Public Information Officer', '', '', '', '', 2),
-  ('Appellate Authority', '', '', '', '', 3);
+  ('Public Information Officer', 'Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', '+91 471 2735949', 'coo@kase.in', 1),
+  ('Appellate Authority', 'Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '', 'md@kase.in', 2);
 
 insert into public.social_links (label, badge, url, sort) values
   ('Facebook', 'f', '', 1),
