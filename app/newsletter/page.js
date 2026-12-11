@@ -1,6 +1,7 @@
 import { getContent, pageMeta } from '@/lib/content';
 import PageHero from '@/components/PageHero';
 import DocList from '@/components/DocList';
+import DriveFolder from '@/components/DriveFolder';
 import { byDateDesc } from '@/lib/util';
 
 export const revalidate = 300;
@@ -13,7 +14,12 @@ export default async function NewsletterPage() {
   return (
     <section className="view" id="v-newsletter">
       <PageHero title={meta.title} parent={meta.parent} intro={meta.intro} />
-      <div className="wrap page-body"><DocList items={items} pendingLabel="Newsletter file" emptyText="Newsletter issues will be listed here once they are uploaded." /></div>
+      <div className="wrap page-body stack-gap">
+        {c.settings.newsletter_drive_folder && <DriveFolder link={c.settings.newsletter_drive_folder} title="Newsletter archive" />}
+        {(items.length > 0 || !c.settings.newsletter_drive_folder) && (
+          <DocList items={items} pendingLabel="Newsletter file" emptyText="Newsletter issues will be listed here once they are uploaded." />
+        )}
+      </div>
     </section>
   );
 }

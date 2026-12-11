@@ -24,6 +24,8 @@ insert into public.settings (key, value) values ('rti_link', '""'::jsonb);
 
 insert into public.settings (key, value) values ('pmkvy_sector_list', '["Agriculture", "Banking, Financial Services and Insurance (BFSI)", "Beauty and Wellness", "Capital Goods", "Construction", "Electronics and Hardware", "Food Processing", "Green Jobs and Renewable Energy", "Healthcare", "Logistics", "IT-ITeS", "Retail", "Tourism and Hospitality", "Telecommunications", "Domestic and Personal Services"]'::jsonb);
 
+insert into public.settings (key, value) values ('newsletter_drive_folder', '"https://drive.google.com/drive/folders/1gD4_lBK0d0b3xxRZZ5HcZjvUaAILLJ2d"'::jsonb);
+
 insert into public.pages (slug, title, parent, intro, coming_soon, soon_text, sort) values
   ('about', 'About KASE', 'KASE', 'Kerala Academy for Skills Excellence – the State Skill Development Mission of the Government of Kerala, under the Department of Labour and Skills.', false, '', 1),
   ('board', 'Our Board of Directors', 'KASE', 'KASE is governed by a ten-member Board of Directors chaired by the Secretary (Skill Development), Government of Kerala.', false, '', 2),
