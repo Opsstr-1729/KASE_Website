@@ -831,7 +831,7 @@
    "icon": "trophy",
    "logo_url": "/assets/indiaskills-logo.png",
    "title": "IndiaSkills Kerala",
-   "description": "",
+   "description": "IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.",
    "url": "",
    "sort": 4
   },
@@ -847,8 +847,8 @@
    "icon": "case",
    "logo_url": "/assets/pmis-logo.png",
    "title": "Implementation of PMIS",
-   "description": "",
-   "url": "",
+   "description": "The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.",
+   "url": "https://pminternship.mca.gov.in/",
    "sort": 6
   },
   {

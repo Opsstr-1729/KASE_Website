@@ -137,9 +137,9 @@ insert into public.activities (icon, logo_url, title, description, url, sort) va
   ('bank', '/assets/kase-logo.png', 'State Skill Development Mission & State Skill Secretariat', 'Nodal body for the convergence of all skill initiatives of the state.', '/about', 1),
   ('shield', '', 'Accreditation of Training Providers', 'Courses of reputed institutions accredited through a high-level expert committee.', '/accredited-providers', 2),
   ('star', '', 'Establishment of Centres of Excellence', 'KASE builds the infrastructure; industry partners train, certify and place.', '/centres-of-excellence', 3),
-  ('trophy', '/assets/indiaskills-logo.png', 'IndiaSkills Kerala', '', '', 4),
+  ('trophy', '/assets/indiaskills-logo.png', 'IndiaSkills Kerala', 'IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.', '', 4),
   ('book', '/assets/pmkvy-logo.png', 'Implementation of PMKVY', 'Facilitating the national flagship skilling scheme across Kerala.', '/pmkvy', 5),
-  ('case', '/assets/pmis-logo.png', 'Implementation of PMIS', '', '', 6),
+  ('case', '/assets/pmis-logo.png', 'Implementation of PMIS', 'The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.', 'https://pminternship.mca.gov.in/', 6),
   ('globe', '', 'Skill India International Centre', '', '/skill-india-international-centre', 7);
 
 insert into public.centres (slug, name, tab_label, logo_url, location, card_summary, facts, body_html, cta_label, cta_url, sort) values
