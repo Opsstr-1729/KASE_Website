@@ -543,3 +543,9 @@
 /* Page transition wrapper */
 .page-enter{animation:viewIn .5s var(--ease)}
 @media (prefers-reduced-motion:reduce){.page-enter{animation:none}}
+
+/* Text inside content cards uses the full card width */
+.panel-box .prose p,.panel-box .prose ul,.panel-box .prose ol,.panel-box .lede,
+.panel-box.prose p,.panel-box.prose ul,.panel-box .acc-body.prose p,.panel-box .acc-body.prose ul,
+.coe-detail .prose p,.coe-detail .prose ul{max-width:none}
+.panel-box .prose p,.panel-box.prose p,.panel-box .acc-body.prose p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
