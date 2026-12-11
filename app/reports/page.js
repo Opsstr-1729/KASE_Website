@@ -16,8 +16,8 @@ export default async function ReportsPage() {
       <PageHero title={meta.title} parent={meta.parent} intro={meta.intro} />
       <div className="wrap page-body stack-gap">
         {c.settings.reports_drive_folder && (
-          <DriveFolder link={c.settings.reports_drive_folder} title="Annual reports"
-            lede="Click any report to open or download it. New reports appear here as soon as they are added to the folder." />
+          <DriveFolder link={c.settings.reports_drive_folder} title="Annual reports" includeFolders
+            lede="Click any report to open or download it." />
         )}
         {(items.length > 0 || !c.settings.reports_drive_folder) && (
           <DocList items={items} pendingLabel="Report file" emptyText="Reports will be listed here once they are uploaded." />
