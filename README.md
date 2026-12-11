@@ -64,7 +64,7 @@ Edit in Supabase → **Table Editor**. Each row has `sort` (display order) and u
 | MoU partners strip | `partners` |
 | Accredited training providers logo wall | `providers` |
 | Notifications | `notifications` (category: Tenders, Circulars, Careers, Announcements) |
-| Newsletters and reports | `publications` (`kind`: newsletter or report); the Newsletter page also shows the Google Drive folder in `settings` → `newsletter_drive_folder` |
+| Newsletters and reports | `publications` (`kind`: newsletter or report); the Newsletter and Reports pages also show the Google Drive folders in `settings` → `newsletter_drive_folder` / `reports_drive_folder` |
 | About page, PMKVY text, accordions and statistics tabs | `content_blocks` |
 | PMKVY headline figures and allocations | `stat_items` |
 | PMKVY sector table | `sector_stats` |
