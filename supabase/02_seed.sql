@@ -71,7 +71,7 @@ insert into public.login_links (icon, title, note, url, sort) values
 
 insert into public.board_members (name, detail, position, grp, photo_url, sort) values
   ('Shri. K. Biju IAS', 'Secretary (Skill Development), Government of Kerala', 'Chairman & Director', 'lead', '/assets/leaders/k-biju-ias.jpg', 1),
-  ('Shri. V. T. Balram', 'MLA, Thrithala', 'Director', 'member', '', 2),
+  ('Shri. V. T. Balram', 'MLA, Thrithala', 'Director', 'member', '/assets/leaders/v-t-balram.jpg', 2),
   ('Secretary (Finance Expenditure)', 'Finance Department', 'Director', 'office', '', 3),
   ('Special Secretary', 'Sports & Youth Affairs Department', 'Director', 'office', '', 4),
   ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', 'Director', 'lead', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', 5),
