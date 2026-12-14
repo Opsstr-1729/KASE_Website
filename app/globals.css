@@ -698,7 +698,7 @@ body{background:#F7FAFC}
 @media (prefers-reduced-motion:reduce){.ksid-hero-img{animation:none}}
 
 /* Menu with KSID added: keep "Our Centres of Excellence" on two lines and everything on one row */
-.mainnav .top.two.coe{max-width:150px}
+@media (min-width:1241px){.mainnav .top.two.coe{max-width:150px}}
 @media (min-width:1440px){.mainnav .top{padding:0 9px}.mainnav .wrap{gap:10px}}
 @media (min-width:1241px) and (max-width:1439px){.mainnav .top.two.coe{max-width:138px}.mainnav .top{padding:0 6px}.mainnav .top.wide{max-width:168px}}
 @media (max-width:700px){.ksid-hero-shade{background:linear-gradient(180deg,rgba(6,47,64,.55) 0%,rgba(6,47,64,.88) 55%,rgba(6,47,64,.94) 100%)}}
