@@ -95,10 +95,9 @@ export default function Header({ contact, centres = [] }) {
           <div className="wrap">
             <ul>
               {NAV.map((n0, i) => {
-                const n = n0.centres ? { ...n0, items: [
-                  { href: '/centres-of-excellence', label: 'All Centres of Excellence', exact: true },
-                  ...centres.map((ce) => ({ href: `/centres-of-excellence/${ce.slug}`, label: ce.location ? `${ce.tab_label} – ${ce.location}` : ce.tab_label })),
-                ] } : n0;
+                const n = n0.centres ? { ...n0, match: '/centres-of-excellence', items:
+                  centres.map((ce) => ({ href: `/centres-of-excellence/${ce.slug}`, label: ce.location ? `${ce.tab_label} – ${ce.location}` : ce.tab_label })),
+                } : n0;
                 if (!n.items) {
                   const cur = isCurrent(n.href);
                   return (
@@ -108,7 +107,7 @@ export default function Header({ contact, centres = [] }) {
                   );
                 }
                 const isCur = (x) => (x.exact ? pathname === x.href : isCurrent(x.href));
-                const groupCur = n.items.some(isCur);
+                const groupCur = n.items.some(isCur) || (n.match ? isCurrent(n.match) : false);
                 const isOpen = open === n.id;
                 return (
                   <li key={n.id} style={{ '--n': i }}
