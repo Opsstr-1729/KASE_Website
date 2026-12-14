@@ -92,13 +92,13 @@ export function HighlightSlides({ highlights }) {
           </figure>
         ))}
       </div>
-      <div className="meta">
+      {highlights.length > 1 && <div className="meta">
         <Dots count={highlights.length} idx={s.idx} go={s.go} labels={highlights.map((_, i) => `Photo ${i + 1}`)} running={s.running} interval={INTERVAL} cycle={s.cycle} />
         <div className="navs">
           <Prev aria-label="Previous photo" onClick={() => s.go(s.idx - 1)} />
           <Next aria-label="Next photo" onClick={() => s.go(s.idx + 1)} />
         </div>
-      </div>
+      </div>}
     </>
   );
 }
