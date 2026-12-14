@@ -702,3 +702,17 @@ body{background:#F7FAFC}
 @media (min-width:1440px){.mainnav .top{padding:0 9px}.mainnav .wrap{gap:10px}}
 @media (min-width:1241px) and (max-width:1439px){.mainnav .top.two.coe{max-width:138px}.mainnav .top{padding:0 6px}.mainnav .top.wide{max-width:168px}}
 @media (max-width:700px){.ksid-hero-shade{background:linear-gradient(180deg,rgba(6,47,64,.55) 0%,rgba(6,47,64,.88) 55%,rgba(6,47,64,.94) 100%)}}
+
+/* Footer social links: brand icons, smooth hover */
+.social{gap:6px}
+.social a{--soc-bg:#0A4458;border-radius:999px;padding:2px 14px 2px 2px;margin-left:-2px;transition:background .3s var(--ease)}
+.social .badge{color:#fff;--soc-bg:#0A4458}
+.social .badge svg{display:block;transition:transform .35s var(--ease)}
+.social a:hover,.social a:focus-visible{background:rgba(255,255,255,.08)}
+.social a:hover .badge,.social a:focus-visible .badge{--soc-bg:#fff;background:#fff;color:var(--brand,#0E5774);border-color:#fff;transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.social a:hover .badge svg,.social a:focus-visible .badge svg{transform:scale(1.08)}
+.social a:hover .badge path[fill^="var"],.social a:focus-visible .badge path[fill^="var"]{fill:#fff}
+.social .soc-arrow{font-size:13px;opacity:0;transform:translate(-4px,2px);transition:opacity .25s,transform .3s var(--ease)}
+.social a:hover .soc-arrow,.social a:focus-visible .soc-arrow{opacity:.85;transform:translate(0,0)}
+.social a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.social a .badge,.social .badge svg,.social .soc-arrow{transition:none}}

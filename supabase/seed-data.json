@@ -2191,27 +2191,33 @@
   "social_links": [
     {
       "label": "Facebook",
-      "badge": "f",
-      "url": "",
+      "badge": "facebook",
+      "url": "https://www.facebook.com/share/1FGtr6LtLk/",
       "sort": 1
     },
     {
-      "label": "X (Twitter)",
-      "badge": "X",
-      "url": "",
+      "label": "Instagram",
+      "badge": "instagram",
+      "url": "https://www.instagram.com/kase.ssdm",
       "sort": 2
     },
     {
-      "label": "YouTube",
-      "badge": "▶",
-      "url": "",
+      "label": "X",
+      "badge": "x",
+      "url": "https://x.com/KASESSDM",
       "sort": 3
     },
     {
-      "label": "Pinterest",
-      "badge": "P",
-      "url": "",
+      "label": "YouTube",
+      "badge": "youtube",
+      "url": "https://youtube.com/@kase_ssdmkerala",
       "sort": 4
+    },
+    {
+      "label": "LinkedIn",
+      "badge": "linkedin",
+      "url": "https://www.linkedin.com/company/kerala-academy-for-skills-excellence-kase/",
+      "sort": 5
     }
   ]
 }

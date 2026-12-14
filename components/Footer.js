@@ -1,5 +1,6 @@
 import Icon from './Icon';
 import SmartLink from './SmartLink';
+import SocialIcon from './SocialIcon';
 
 export default function Footer({ contact, rti = [], rtiLink, social = [] }) {
   return (
@@ -41,7 +42,11 @@ export default function Footer({ contact, rti = [], rtiLink, social = [] }) {
           <ul className="social">
             {social.map((s) => (
               <li key={s.id}>
-                <SmartLink href={s.url} pending={`${s.label} link`}><span className="badge" aria-hidden="true">{s.badge}</span>{s.label}</SmartLink>
+                <SmartLink href={s.url} pending={`${s.label} link`} aria-label={s.url ? `KASE on ${s.label} (opens in a new tab)` : undefined}>
+                  <span className="badge" aria-hidden="true"><SocialIcon name={s.badge} fallback={s.badge} /></span>
+                  <span className="soc-label">{s.label}</span>
+                  {s.url && <span className="soc-arrow" aria-hidden="true">↗</span>}
+                </SmartLink>
               </li>
             ))}
           </ul>

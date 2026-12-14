@@ -388,10 +388,11 @@ insert into public.rti_officers (role, name, designation, phone, email, sort) va
   ('Appellate Authority', 'Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '', 'md@kase.in', 2);
 
 insert into public.social_links (label, badge, url, sort) values
-  ('Facebook', 'f', '', 1),
-  ('X (Twitter)', 'X', '', 2),
-  ('YouTube', '▶', '', 3),
-  ('Pinterest', 'P', '', 4);
+  ('Facebook', 'facebook', 'https://www.facebook.com/share/1FGtr6LtLk/', 1),
+  ('Instagram', 'instagram', 'https://www.instagram.com/kase.ssdm', 2),
+  ('X', 'x', 'https://x.com/KASESSDM', 3),
+  ('YouTube', 'youtube', 'https://youtube.com/@kase_ssdmkerala', 4),
+  ('LinkedIn', 'linkedin', 'https://www.linkedin.com/company/kerala-academy-for-skills-excellence-kase/', 5);
 
 select setval(pg_get_serial_sequence('public.team_groups','id'), (select max(id) from public.team_groups));
 
