@@ -20,7 +20,8 @@ const NAV = [
     { href: '/newsletter', label: 'Newsletter' }, { href: '/reports', label: 'Reports' } ] },
   { href: '/blog', label: 'Our Blog' },
   { href: '/gallery', label: 'Gallery' },
-  { href: '/partner', label: 'Partner Us' },
+  // Shown only in the phone/tablet menu – on larger screens the "Partner with us" button covers it.
+  { href: '/partner', label: 'Partner Us', mobileOnly: true },
 ];
 
 export default function Header({ contact }) {
@@ -83,7 +84,7 @@ export default function Header({ contact }) {
               {contact && (
                 <div className="head-contact"><span>{contact.phone}</span><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
               )}
-              <Link className="btn" href="/partner">Partner with us <Arrow size={16} className="arr" /></Link>
+              <Link className={`btn${isCurrent('/partner') ? ' is-current' : ''}`} href="/partner" aria-current={isCurrent('/partner') ? 'page' : undefined}>Partner with us <Arrow size={16} className="arr" /></Link>
             </div>
             <button ref={toggle} className="menu-toggle" type="button" aria-label={menu ? 'Close menu' : 'Open menu'}
               aria-expanded={menu} aria-controls="mainnav" onClick={() => { setTopH(); setMenu((m) => !m); }}><span /></button>
@@ -96,7 +97,7 @@ export default function Header({ contact }) {
                 if (!n.items) {
                   const cur = isCurrent(n.href);
                   return (
-                    <li key={n.label} style={{ '--n': i }}>
+                    <li key={n.label} style={{ '--n': i }} className={n.mobileOnly ? 'mobile-only' : undefined}>
                       <Link className={`top${n.cls ? ' ' + n.cls : ''}${cur ? ' current' : ''}`} href={n.href} aria-current={cur ? 'page' : undefined}>{n.label}</Link>
                     </li>
                   );

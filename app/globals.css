@@ -625,3 +625,8 @@ body{background:#F7FAFC}
 #v-siic .callout{margin-top:0}
 @media (max-width:1000px){.siic-facts{grid-template-columns:1fr 1fr}.siic-cols{grid-template-columns:1fr}}
 @media (max-width:600px){.siic-facts{grid-template-columns:1fr}}
+
+/* "Partner Us" menu item: phone/tablet menu only (the header button covers larger screens) */
+.mainnav li.mobile-only{display:none}
+@media (max-width:1240px){.mainnav li.mobile-only{display:flex}}
+.head-actions .btn.is-current{background:var(--brand-dark);box-shadow:0 0 0 3px rgba(14,87,116,.18)}
