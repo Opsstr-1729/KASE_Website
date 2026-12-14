@@ -763,3 +763,17 @@ body{background:#F7FAFC}
 @media (min-width:1241px){.mainnav .lang small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.mainnav .lang{padding-left:12px;padding-right:12px}}
 .is-result strong{display:inline}.is-result > div > strong{display:block}
 .medal-groups + .tier-medallion{margin-top:22px}
+
+/* Centres of Excellence hero: campus photo of the selected centre */
+.coe-hero-photos{position:absolute;inset:0;z-index:0}
+.coe-hero-photos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 70%;opacity:0;transition:opacity .7s var(--ease)}
+.coe-hero-photos img.on{opacity:1;animation:kenburns 14s ease-out both}
+.coe-hero-photos::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,47,64,.86) 0%,rgba(6,47,64,.5) 45%,rgba(6,47,64,.02) 85%),linear-gradient(0deg,rgba(6,47,64,.4),transparent 45%);opacity:0;transition:opacity .7s var(--ease)}
+.coe-photo-hero.has-photo .coe-hero-photos::after{opacity:1}
+.coe-photo-hero{transition:min-height .5s var(--ease)}
+.coe-photo-hero.has-photo{min-height:clamp(380px,46vw,560px);display:flex;align-items:flex-end}
+.coe-photo-hero.has-photo::before,.coe-photo-hero.has-photo::after{opacity:0}
+.coe-photo-hero .wrap{width:100%}
+@media (max-width:700px){.coe-hero-photos::after{background:linear-gradient(180deg,rgba(6,47,64,.45) 0%,rgba(6,47,64,.85) 50%,rgba(6,47,64,.94) 100%)}}
+@media (prefers-reduced-motion:reduce){.coe-hero-photos img,.coe-hero-photos img.on{animation:none;transition:none}}
+.coe-photo-hero.has-photo h1,.coe-photo-hero.has-photo p,.coe-photo-hero.has-photo .crumbs{text-shadow:0 2px 14px rgba(0,0,0,.4)}

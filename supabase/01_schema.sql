@@ -126,6 +126,7 @@ create table if not exists public.centres (
   name text not null,
   tab_label text not null,
   logo_url text default '',
+  hero_url text default '',                 -- wide photo shown at the top of the centre's tab
   location text default '',
   card_summary text default '',             -- short line on the homepage card
   facts text[] default '{}',                -- tags shown above the description
@@ -314,3 +315,6 @@ create policy "Anyone can submit an enquiry" on public.enquiries
 insert into storage.buckets (id, name, public)
 values ('media', 'media', true)
 on conflict (id) do update set public = true;
+
+-- Added later: hero photo per centre (safe on existing databases).
+alter table public.centres add column if not exists hero_url text default '';

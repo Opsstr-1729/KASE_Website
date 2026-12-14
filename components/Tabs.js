@@ -10,6 +10,9 @@ export default function Tabs({ items, initial, label, className = '', panelClass
   const [anim, setAnim] = useState(0);
   const refs = useRef({});
 
+  // Let other parts of the page (e.g. a hero photo) follow the selected tab.
+  useEffect(() => { if (queryParam) window.dispatchEvent(new CustomEvent('kase:tab', { detail: { group: queryParam, id: sel } })); }, [sel, queryParam]);
+
   useEffect(() => {
     if (!queryParam) return;
     const v = new URLSearchParams(window.location.search).get(queryParam);

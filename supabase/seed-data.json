@@ -896,7 +896,8 @@
       "body_html": "<p>The Indian Institute of Infrastructure and Construction (IIIC), Chavara, is a Centre of Excellence established by Kerala Academy for Skills Excellence (KASE) in collaboration with the Uralungal Labour Contract Co-operative Society Ltd. (ULCCS), with the objective of developing a skilled and industry-ready workforce through specialised, industry-oriented skill development programmes.</p>\n<p>Located at Chavara in Kollam district, IIIC has been developed as a specialised institution for imparting skill-based training in various occupational domains. The institute provides an environment that integrates theoretical instruction with practical training, enabling candidates to acquire the technical knowledge and occupational competencies required by different industries.</p>\n<p>In the Infrastructure and Construction sector, IIIC offers specialised training programmes covering various aspects of construction and infrastructure development. Its training approach emphasises practical exposure, the use of relevant equipment and technologies, and the development of competencies aligned with industry requirements. The institute also promotes exposure to emerging technologies and contemporary practices in the construction sector.</p>\n<p>In addition to its activities in the construction sector, IIIC also undertakes skill development programmes in Tourism and Hospitality, addressing the growing demand for trained personnel in these sectors.</p>\n<p>Through its training activities, specialised infrastructure and institutional collaboration with ULCCS, IIIC contributes to developing qualified manpower across diverse industry sectors. The institute plays an important role in bridging skill gaps, promoting industry-oriented training and enhancing employment opportunities for aspiring candidates.</p>",
       "cta_label": "PMKVY 4.0 admissions at IIIC",
       "cta_url": "/pmkvy",
-      "sort": 1
+      "sort": 1,
+      "hero_url": "/assets/centres/iiic-campus.jpg"
     },
     {
       "slug": "espoir",
@@ -914,7 +915,8 @@
       "body_html": "<p>The Centre of Excellence operated by M/s. ERAM Technologies Pvt. Ltd. (ESPOiR) at INKEL Tower 1, Angamaly, focuses primarily on developing skilled human resources for the Oil and Gas sector through specialised and industry-oriented skill development programmes. The centre aims to address the technical skill requirements of the industry by providing structured training and practical exposure to candidates, enabling them to acquire the knowledge and occupational competencies required for employment in this sector.</p>\n<p>The training activities are designed to familiarise candidates with relevant technical practices, equipment and operational requirements of the Oil and Gas industry. Through specialised training facilities and practical learning opportunities, the centre seeks to strengthen the technical capabilities of candidates and improve their preparedness for industry requirements.</p>\n<p>In addition to its primary focus on the Oil and Gas sector, ESPOiR also undertakes skill development in the Healthcare sector through the Certified Nursing Assistant (CNA) course.</p>\n<p>Through these initiatives, the centre contributes to KASE’s efforts to promote specialised, employment-oriented skill development and develop a workforce equipped with competencies relevant to industry requirements.</p>",
       "cta_label": "PMKVY 4.0 admissions at ESPOiR",
       "cta_url": "/pmkvy",
-      "sort": 2
+      "sort": 2,
+      "hero_url": ""
     }
   ],
   "partners": [

@@ -1,6 +1,8 @@
 import { pageMeta } from '@/lib/content';
-import PageHero, { Html } from '@/components/PageHero';
+import { Html } from '@/components/PageHero';
 import Tabs from '@/components/Tabs';
+import CoeHeroPhoto from '@/components/CoeHeroPhoto';
+import Link from 'next/link';
 import SmartLink from '@/components/SmartLink';
 import Icon, { Arrow } from '@/components/Icon';
 
@@ -27,7 +29,15 @@ export default function CentresView({ c, initial }) {
   }));
   return (
     <section className="view" id="v-centres-of-excellence">
-      <PageHero title={meta.title} parent={meta.parent} intro={meta.intro} />
+      <div className="page-hero coe-photo-hero">
+        <CoeHeroPhoto initial={initial || c.centres[0]?.slug}
+          photos={c.centres.filter((ce) => ce.hero_url).map((ce) => ({ slug: ce.slug, url: ce.hero_url, alt: `${ce.name} campus${ce.location ? `, ${ce.location}` : ''}` }))} />
+        <div className="wrap">
+          <div className="crumbs"><Link href="/">Home</Link>{' › '}{meta.parent || meta.title}</div>
+          <h1>{meta.title}</h1>
+          {meta.intro && <p>{meta.intro}</p>}
+        </div>
+      </div>
       <div className="wrap page-body">
         {items.length
           ? <Tabs key={initial || 'all'} items={items} initial={initial} label="Centres of Excellence" queryParam="centre" basePath="/centres-of-excellence" panelClassName="card panel-box" />
