@@ -43,7 +43,8 @@ insert into public.pages (slug, title, parent, intro, coming_soon, soon_text, so
   ('skill-india-international-centre', 'Skill India International Centre (SIIC), Keralam', '', 'A proposed international skilling hub at Inkel Towers, Angamaly, set up by KASE with the Ministry of Skill Development and Entrepreneurship, Government of India, to prepare Keralam’s youth for safe, ethical overseas employment.', false, '', 12),
   ('assessment-portal', 'Assessment Portal', '', '', true, 'The KASE Assessment Portal will be linked here.', 13),
   ('blog', 'Our Blog', '', '', true, 'Stories and updates from KASE will be published here.', 14),
-  ('gallery', 'Gallery', '', '', true, 'Photos and videos from KASE events and programmes will be published here.', 15);
+  ('gallery', 'Gallery', '', '', true, 'Photos and videos from KASE events and programmes will be published here.', 15),
+  ('pmis', 'Prime Minister Internship Scheme (PMIS)', '', 'Paid, real-world internships at top Indian companies for youth aged 18 to 25 – a Government of India scheme coordinated in Keralam by KASE.', false, '', 16);
 
 insert into public.ticker_items (text, url, sort) values
   ('Admissions open for PMKVY 4.0 batches at IIIC, ESPOiR and in the caregiving sector.', '/pmkvy', 1),
@@ -139,7 +140,7 @@ insert into public.activities (icon, logo_url, title, description, url, sort) va
   ('star', '/assets/coe-logo.png', 'Establishment of Centres of Excellence', 'KASE builds the infrastructure; industry partners train, certify and place.', '/centres-of-excellence', 3),
   ('trophy', '/assets/indiaskills-logo.png', 'IndiaSkills Kerala', 'IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.', '', 4),
   ('book', '/assets/pmkvy-logo.png', 'Implementation of PMKVY', 'Facilitating the national flagship skilling scheme across Keralam.', '/pmkvy', 5),
-  ('case', '/assets/pm-internship-logo.png', 'Implementation of PMIS', 'The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.', 'https://pminternship.mca.gov.in/', 6),
+  ('case', '/assets/pm-internship-logo.png', 'Implementation of PMIS', 'The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.', '/pmis', 6),
   ('globe', '', 'Skill India International Centre', 'Established by KASE and MSDE in Angamaly, the Skill India International Centre (SIIC) equips Keralam’s youth with industry and language skills for ethical overseas employment, initially focusing on Germany and the Gulf.', '/skill-india-international-centre', 7);
 
 insert into public.centres (slug, name, tab_label, logo_url, location, card_summary, facts, body_html, cta_label, cta_url, sort) values
@@ -284,7 +285,34 @@ insert into public.content_blocks (badge, is_open, title, page, section, kind, b
   ('', false, 'International industry partners', 'siic', 'partners', 'item', '', 14),
   ('', false, 'Employers', 'siic', 'partners', 'item', '', 15),
   ('', false, 'Sector Skill Councils', 'siic', 'partners', 'item', '', 16),
-  ('', false, 'Keralam’s existing skilling institutions', 'siic', 'partners', 'item', '', 17);
+  ('', false, 'Keralam’s existing skilling institutions', 'siic', 'partners', 'item', '', 17),
+  ('Pilot Project Extension, FY 2025–26 & 2026–27', false, '1.10 lakh', 'pmis', 'glance', 'stat', 'Internship opportunities', 1),
+  ('Paid every month via Direct Benefit Transfer', false, '₹9,000', 'pmis', 'glance', 'stat', 'Monthly financial assistance', 2),
+  ('Paid in two instalments of ₹3,000', false, '₹6,000', 'pmis', 'glance', 'stat', 'One-time incidental grant', 3),
+  ('At least half in a real working environment', false, '6–9 months', 'pmis', 'glance', 'stat', 'Internship duration', 4),
+  ('', false, 'Overview', 'pmis', 'overview', 'text', '<p>The Prime Minister Internship Scheme (PMIS) is a flagship initiative of the Ministry of Corporate Affairs (MCA), Government of India, aimed at bridging the gap between academic learning and industry requirements. Under the Pilot Project Extension (FY 2025–26 &amp; 2026–27, extended through December 2026), the scheme offers 1.10 lakh structured internship opportunities across top companies in India, enabling youth to gain practical workplace exposure and enhance their employability.</p>
+<p>In Keralam, the Kerala Academy for Skills Excellence (KASE) – the State Skill Development Mission – coordinates state-level outreach, industry alignment and facilitation alongside MCA and District Nodal Officers.</p>', 5),
+  ('', false, 'Internship duration', 'pmis', 'benefits', 'feature', '6 or 9 months, depending on sector and company requirements, with at least 50% of the tenure spent in an actual, real-life working environment rather than classroom instruction.', 6),
+  ('', false, 'Monthly financial assistance', 'pmis', 'benefits', 'feature', '₹9,000 per month via Direct Benefit Transfer (DBT): ₹8,100 per month contributed by the Government of India and ₹900 per month (10%) contributed by the partner company.', 7),
+  ('', false, 'One-time incidental grant', 'pmis', 'benefits', 'feature', '₹6,000 disbursed via DBT in two tranches: ₹3,000 within 15 days of joining and ₹3,000 upon completing 3 months.', 8),
+  ('', false, 'Insurance coverage', 'pmis', 'benefits', 'feature', 'Government-funded life and personal accident insurance coverage, equivalent to PMJJBY and PMSBY.', 9),
+  ('', false, 'Certification', 'pmis', 'benefits', 'feature', 'An official Certificate of Completion issued by the partner company upon successful completion of the internship.', 10),
+  ('', false, 'Age and nationality', 'pmis', 'eligibility', 'feature', '18 to 25 years (as on the date of application) and of Indian nationality.', 11),
+  ('', false, 'Employment status', 'pmis', 'eligibility', 'feature', 'Must not be engaged in full-time employment.', 12),
+  ('', false, 'Educational qualification', 'pmis', 'eligibility', 'feature', 'Passed 10th (High School), 12th (Higher Secondary), ITI Certificate, Polytechnic Diploma, or an undergraduate/postgraduate degree (BA, B.Sc., B.Com, BCA, BBA, B.Pharma, B.E./B.Tech, MA, M.Sc., M.Com, MCA, M.Tech, etc.).', 13),
+  ('', false, 'Academic status', 'pmis', 'eligibility', 'feature', 'Must not be in full-time education, except those enrolled in online/distance learning programmes or final-year full-time UG/PG students (subject to separate MCA guidelines).', 14),
+  ('', false, 'Graduates/postgraduates from IITs, IIMs, National Law Universities (NLUs), IISER, NIDs, IIITs and IISc.', 'pmis', 'not_eligible', 'item', '', 15),
+  ('', false, 'Holders of professional/advanced degrees such as CA, CMA, CS, MBBS, BDS, MD, MS, MBA (or equivalent), M.Phil. and Ph.D.', 'pmis', 'not_eligible', 'item', '', 16),
+  ('', false, 'Candidates currently undergoing any Central or State Government skill, apprenticeship or internship scheme, or who have completed training under NATS or NAPS.', 'pmis', 'not_eligible', 'item', '', 17),
+  ('', false, 'Candidates whose immediate family (self, parents or spouse) had an annual income above ₹12 lakh in the preceding financial year, or whose immediate family member is a permanent/regular Government employee (Central, State, UT, PSU, statutory body or local body).', 'pmis', 'not_eligible', 'item', '', 18),
+  ('', false, 'Register and complete e-KYC', 'pmis', 'apply', 'step', 'Visit the official portal at <a href="https://pminternship.mca.gov.in/" target="_blank" rel="noopener noreferrer">pminternship.mca.gov.in</a> and complete Aadhaar-based e-KYC authentication.', 19),
+  ('', false, 'Build your profile', 'pmis', 'apply', 'step', 'Enter personal, academic and certification details to auto-generate a portal resume, and submit the eligibility self-declaration.', 20),
+  ('', false, 'Browse and apply', 'pmis', 'apply', 'step', 'Filter opportunities by State, District, Sector and Functional Role, and submit applications on a rolling basis.', 21),
+  ('', false, 'Accept the offer and join', 'pmis', 'apply', 'step', 'Receive shortlisting and selection offers directly on the portal, convey acceptance within the stipulated timeline, and report to the host company.', 22),
+  ('', false, 'Eligible organisations', 'pmis', 'companies', 'feature', 'Companies with CSR expenditure over the last three financial years (the top 2,000 CSR spenders, companies with annual turnover above ₹1,000 crore or net worth above ₹500 crore, and firms in under-represented sectors), as well as MCA-approved Professional Associations, GCCs, SEZs, Statutory Authorities, selected MSMEs via Sectoral Associations, and State-nominated enterprises.', 23),
+  ('', false, 'Intake ceiling', 'pmis', 'companies', 'feature', 'Up to 15% of total payroll strength (regular and contractual staff), deployable within the organisation, group entities, or forward/backward supply-chain partners (subsidiaries, vendors, suppliers).', 24),
+  ('', false, 'Key compliance', 'pmis', 'companies', 'feature', 'Establish an internal PMIS Cell, assign workplace mentors, upload the company’s ₹900 per month share before the 5th of every month, submit Quarterly Performance Reports (QPRs), and issue completion certificates.', 25),
+  ('https://pminternship.mca.gov.in/', false, 'Official PMIS portal', 'pmis', 'portal', 'link', 'Register, browse internships and apply at the Ministry of Corporate Affairs portal.', 26);
 
 insert into public.stat_items (page, section, value, suffix, label, note, sort) values
   ('pmkvy', 'glance', 29685, '*', 'Candidates trained in Keralam', '*Admissions to PMKVY 4.0 are still in progress, so this number will change.', 1),

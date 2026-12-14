@@ -267,6 +267,15 @@
    "coming_soon": true,
    "soon_text": "Photos and videos from KASE events and programmes will be published here.",
    "sort": 15
+  },
+  {
+   "slug": "pmis",
+   "title": "Prime Minister Internship Scheme (PMIS)",
+   "parent": "",
+   "intro": "Paid, real-world internships at top Indian companies for youth aged 18 to 25 – a Government of India scheme coordinated in Keralam by KASE.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 16
   }
  ],
  "ticker_items": [
@@ -848,7 +857,7 @@
    "logo_url": "/assets/pm-internship-logo.png",
    "title": "Implementation of PMIS",
    "description": "The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.",
-   "url": "https://pminternship.mca.gov.in/",
+   "url": "/pmis",
    "sort": 6
   },
   {
@@ -1333,6 +1342,266 @@
    "kind": "item",
    "sort": 17,
    "body_html": ""
+  },
+  {
+   "page": "pmis",
+   "section": "glance",
+   "kind": "stat",
+   "title": "1.10 lakh",
+   "badge": "Pilot Project Extension, FY 2025–26 & 2026–27",
+   "body_html": "Internship opportunities",
+   "is_open": false,
+   "sort": 1
+  },
+  {
+   "page": "pmis",
+   "section": "glance",
+   "kind": "stat",
+   "title": "₹9,000",
+   "badge": "Paid every month via Direct Benefit Transfer",
+   "body_html": "Monthly financial assistance",
+   "is_open": false,
+   "sort": 2
+  },
+  {
+   "page": "pmis",
+   "section": "glance",
+   "kind": "stat",
+   "title": "₹6,000",
+   "badge": "Paid in two instalments of ₹3,000",
+   "body_html": "One-time incidental grant",
+   "is_open": false,
+   "sort": 3
+  },
+  {
+   "page": "pmis",
+   "section": "glance",
+   "kind": "stat",
+   "title": "6–9 months",
+   "badge": "At least half in a real working environment",
+   "body_html": "Internship duration",
+   "is_open": false,
+   "sort": 4
+  },
+  {
+   "page": "pmis",
+   "section": "overview",
+   "kind": "text",
+   "title": "Overview",
+   "badge": "",
+   "body_html": "<p>The Prime Minister Internship Scheme (PMIS) is a flagship initiative of the Ministry of Corporate Affairs (MCA), Government of India, aimed at bridging the gap between academic learning and industry requirements. Under the Pilot Project Extension (FY 2025–26 &amp; 2026–27, extended through December 2026), the scheme offers 1.10 lakh structured internship opportunities across top companies in India, enabling youth to gain practical workplace exposure and enhance their employability.</p>\n<p>In Keralam, the Kerala Academy for Skills Excellence (KASE) – the State Skill Development Mission – coordinates state-level outreach, industry alignment and facilitation alongside MCA and District Nodal Officers.</p>",
+   "is_open": false,
+   "sort": 5
+  },
+  {
+   "page": "pmis",
+   "section": "benefits",
+   "kind": "feature",
+   "title": "Internship duration",
+   "badge": "",
+   "body_html": "6 or 9 months, depending on sector and company requirements, with at least 50% of the tenure spent in an actual, real-life working environment rather than classroom instruction.",
+   "is_open": false,
+   "sort": 6
+  },
+  {
+   "page": "pmis",
+   "section": "benefits",
+   "kind": "feature",
+   "title": "Monthly financial assistance",
+   "badge": "",
+   "body_html": "₹9,000 per month via Direct Benefit Transfer (DBT): ₹8,100 per month contributed by the Government of India and ₹900 per month (10%) contributed by the partner company.",
+   "is_open": false,
+   "sort": 7
+  },
+  {
+   "page": "pmis",
+   "section": "benefits",
+   "kind": "feature",
+   "title": "One-time incidental grant",
+   "badge": "",
+   "body_html": "₹6,000 disbursed via DBT in two tranches: ₹3,000 within 15 days of joining and ₹3,000 upon completing 3 months.",
+   "is_open": false,
+   "sort": 8
+  },
+  {
+   "page": "pmis",
+   "section": "benefits",
+   "kind": "feature",
+   "title": "Insurance coverage",
+   "badge": "",
+   "body_html": "Government-funded life and personal accident insurance coverage, equivalent to PMJJBY and PMSBY.",
+   "is_open": false,
+   "sort": 9
+  },
+  {
+   "page": "pmis",
+   "section": "benefits",
+   "kind": "feature",
+   "title": "Certification",
+   "badge": "",
+   "body_html": "An official Certificate of Completion issued by the partner company upon successful completion of the internship.",
+   "is_open": false,
+   "sort": 10
+  },
+  {
+   "page": "pmis",
+   "section": "eligibility",
+   "kind": "feature",
+   "title": "Age and nationality",
+   "badge": "",
+   "body_html": "18 to 25 years (as on the date of application) and of Indian nationality.",
+   "is_open": false,
+   "sort": 11
+  },
+  {
+   "page": "pmis",
+   "section": "eligibility",
+   "kind": "feature",
+   "title": "Employment status",
+   "badge": "",
+   "body_html": "Must not be engaged in full-time employment.",
+   "is_open": false,
+   "sort": 12
+  },
+  {
+   "page": "pmis",
+   "section": "eligibility",
+   "kind": "feature",
+   "title": "Educational qualification",
+   "badge": "",
+   "body_html": "Passed 10th (High School), 12th (Higher Secondary), ITI Certificate, Polytechnic Diploma, or an undergraduate/postgraduate degree (BA, B.Sc., B.Com, BCA, BBA, B.Pharma, B.E./B.Tech, MA, M.Sc., M.Com, MCA, M.Tech, etc.).",
+   "is_open": false,
+   "sort": 13
+  },
+  {
+   "page": "pmis",
+   "section": "eligibility",
+   "kind": "feature",
+   "title": "Academic status",
+   "badge": "",
+   "body_html": "Must not be in full-time education, except those enrolled in online/distance learning programmes or final-year full-time UG/PG students (subject to separate MCA guidelines).",
+   "is_open": false,
+   "sort": 14
+  },
+  {
+   "page": "pmis",
+   "section": "not_eligible",
+   "kind": "item",
+   "title": "Graduates/postgraduates from IITs, IIMs, National Law Universities (NLUs), IISER, NIDs, IIITs and IISc.",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 15
+  },
+  {
+   "page": "pmis",
+   "section": "not_eligible",
+   "kind": "item",
+   "title": "Holders of professional/advanced degrees such as CA, CMA, CS, MBBS, BDS, MD, MS, MBA (or equivalent), M.Phil. and Ph.D.",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 16
+  },
+  {
+   "page": "pmis",
+   "section": "not_eligible",
+   "kind": "item",
+   "title": "Candidates currently undergoing any Central or State Government skill, apprenticeship or internship scheme, or who have completed training under NATS or NAPS.",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 17
+  },
+  {
+   "page": "pmis",
+   "section": "not_eligible",
+   "kind": "item",
+   "title": "Candidates whose immediate family (self, parents or spouse) had an annual income above ₹12 lakh in the preceding financial year, or whose immediate family member is a permanent/regular Government employee (Central, State, UT, PSU, statutory body or local body).",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 18
+  },
+  {
+   "page": "pmis",
+   "section": "apply",
+   "kind": "step",
+   "title": "Register and complete e-KYC",
+   "badge": "",
+   "body_html": "Visit the official portal at <a href=\"https://pminternship.mca.gov.in/\" target=\"_blank\" rel=\"noopener noreferrer\">pminternship.mca.gov.in</a> and complete Aadhaar-based e-KYC authentication.",
+   "is_open": false,
+   "sort": 19
+  },
+  {
+   "page": "pmis",
+   "section": "apply",
+   "kind": "step",
+   "title": "Build your profile",
+   "badge": "",
+   "body_html": "Enter personal, academic and certification details to auto-generate a portal resume, and submit the eligibility self-declaration.",
+   "is_open": false,
+   "sort": 20
+  },
+  {
+   "page": "pmis",
+   "section": "apply",
+   "kind": "step",
+   "title": "Browse and apply",
+   "badge": "",
+   "body_html": "Filter opportunities by State, District, Sector and Functional Role, and submit applications on a rolling basis.",
+   "is_open": false,
+   "sort": 21
+  },
+  {
+   "page": "pmis",
+   "section": "apply",
+   "kind": "step",
+   "title": "Accept the offer and join",
+   "badge": "",
+   "body_html": "Receive shortlisting and selection offers directly on the portal, convey acceptance within the stipulated timeline, and report to the host company.",
+   "is_open": false,
+   "sort": 22
+  },
+  {
+   "page": "pmis",
+   "section": "companies",
+   "kind": "feature",
+   "title": "Eligible organisations",
+   "badge": "",
+   "body_html": "Companies with CSR expenditure over the last three financial years (the top 2,000 CSR spenders, companies with annual turnover above ₹1,000 crore or net worth above ₹500 crore, and firms in under-represented sectors), as well as MCA-approved Professional Associations, GCCs, SEZs, Statutory Authorities, selected MSMEs via Sectoral Associations, and State-nominated enterprises.",
+   "is_open": false,
+   "sort": 23
+  },
+  {
+   "page": "pmis",
+   "section": "companies",
+   "kind": "feature",
+   "title": "Intake ceiling",
+   "badge": "",
+   "body_html": "Up to 15% of total payroll strength (regular and contractual staff), deployable within the organisation, group entities, or forward/backward supply-chain partners (subsidiaries, vendors, suppliers).",
+   "is_open": false,
+   "sort": 24
+  },
+  {
+   "page": "pmis",
+   "section": "companies",
+   "kind": "feature",
+   "title": "Key compliance",
+   "badge": "",
+   "body_html": "Establish an internal PMIS Cell, assign workplace mentors, upload the company’s ₹900 per month share before the 5th of every month, submit Quarterly Performance Reports (QPRs), and issue completion certificates.",
+   "is_open": false,
+   "sort": 25
+  },
+  {
+   "page": "pmis",
+   "section": "portal",
+   "kind": "link",
+   "title": "Official PMIS portal",
+   "badge": "https://pminternship.mca.gov.in/",
+   "body_html": "Register, browse internships and apply at the Ministry of Corporate Affairs portal.",
+   "is_open": false,
+   "sort": 26
   }
  ],
  "stat_items": [

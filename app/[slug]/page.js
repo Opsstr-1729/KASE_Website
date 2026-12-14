@@ -9,7 +9,7 @@ export const revalidate = 300;
 export const dynamicParams = true;
 
 // Addresses that have their own dedicated page – never handled here.
-const DEDICATED = new Set(['about', 'board', 'team', 'centres-of-excellence', 'pmkvy', 'notifications', 'newsletter', 'reports', 'partner', 'skill-india-international-centre']);
+const DEDICATED = new Set(['about', 'board', 'team', 'centres-of-excellence', 'pmkvy', 'notifications', 'newsletter', 'reports', 'partner', 'skill-india-international-centre', 'pmis']);
 
 export async function generateStaticParams() {
   const c = await getContent();

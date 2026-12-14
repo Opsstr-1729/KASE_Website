@@ -14,6 +14,7 @@ const NAV = [
   { href: '/centres-of-excellence', label: 'Our Centres of Excellence', cls: 'two' },
   { href: '/skill-india-international-centre', label: 'Skill India International Centre', cls: 'two' },
   { href: '/pmkvy', label: 'PMKVY' },
+  { href: '/pmis', label: 'PMIS' },
   { href: '/assessment-portal', label: 'Assessment Portal', cls: 'two' },
   { href: '/notifications', label: 'Notifications' },
   { label: 'Publications', id: 'pub', group: 'Newsletter & Reports', items: [
