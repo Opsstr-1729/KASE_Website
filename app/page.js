@@ -90,7 +90,7 @@ export default async function Home() {
           <div className="sec-head" data-reveal=""><div><h2 id="coe-h">Our Centres of Excellence</h2>{ledes.centres && <p>{ledes.centres}</p>}</div><Link className="link-arrow" href="/centres-of-excellence">View all Centres of Excellence <Arrow /></Link></div>
           <div className="coe-grid">
             {c.centres.map((ce, i) => (
-              <Link key={ce.id} className="card coe" href={`/centres-of-excellence?centre=${ce.slug}`} data-reveal="" style={{ '--i': i }}>
+              <Link key={ce.id} className="card coe" href={`/centres-of-excellence/${ce.slug}`} data-reveal="" style={{ '--i': i }}>
                 <div className="logo">{ce.logo_url && <img src={ce.logo_url} alt={`${ce.tab_label} logo`} />}</div>
                 <div className="body"><strong>{ce.name}</strong><small>{ce.card_summary}</small><span className="link-arrow" style={{ marginTop: 'auto', fontSize: 14.5 }}>Explore <Arrow /></span></div>
               </Link>

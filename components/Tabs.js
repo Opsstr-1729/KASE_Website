@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
  * Accessible tabs. items: [{ id, label, content }]. Content can be server-rendered.
  * queryParam: optional URL parameter (e.g. "centre") that selects a tab on load.
  */
-export default function Tabs({ items, initial, label, className = '', panelClassName = '', queryParam, children, ...rest }) {
+export default function Tabs({ items, initial, label, className = '', panelClassName = '', queryParam, basePath, children, ...rest }) {
   const [sel, setSel] = useState(initial || items[0]?.id);
   const [anim, setAnim] = useState(0);
   const refs = useRef({});
@@ -16,7 +16,10 @@ export default function Tabs({ items, initial, label, className = '', panelClass
     if (v && items.some((i) => i.id === v)) setSel(v);
   }, [queryParam, items]);
 
-  const select = (id, focus) => { setSel(id); setAnim((a) => a + 1); if (focus) refs.current[id]?.focus(); };
+  const select = (id, focus) => {
+    setSel(id); setAnim((a) => a + 1); if (focus) refs.current[id]?.focus();
+    if (basePath) window.history.replaceState(window.history.state, '', `${basePath}/${id}`);
+  };
   const onKey = (e, i) => {
     const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
     if (!d) return; e.preventDefault();

@@ -11,7 +11,7 @@ const NAV = [
     { href: '/about', label: 'About KASE' }, { href: '/board', label: 'Our Board of Directors' }, { href: '/team', label: 'Our Team' } ] },
   { label: 'Accredited Training Providers & Affiliated Courses', id: 'atp', cls: 'wide', items: [
     { href: '/accredited-providers', label: 'Accredited Training Providers' }, { href: '/affiliated-courses', label: 'Affiliated Courses' } ] },
-  { href: '/centres-of-excellence', label: 'Our Centres of Excellence', cls: 'two' },
+  { label: 'Our Centres of Excellence', id: 'coe', cls: 'two', centres: true }, // items filled from the database
   { href: '/skill-india-international-centre', label: 'Skill India International Centre', cls: 'two' },
   { href: '/pmkvy', label: 'PMKVY' },
   { href: '/pmis', label: 'PMIS' },
@@ -25,7 +25,7 @@ const NAV = [
   { href: '/partner', label: 'Partner Us', mobileOnly: true },
 ];
 
-export default function Header({ contact }) {
+export default function Header({ contact, centres = [] }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(null);         // open dropdown id
   const [menu, setMenu] = useState(false);        // mobile menu
@@ -94,7 +94,11 @@ export default function Header({ contact }) {
         <nav className={`mainnav${menu ? ' open' : ''}`} id="mainnav" aria-label="Main">
           <div className="wrap">
             <ul>
-              {NAV.map((n, i) => {
+              {NAV.map((n0, i) => {
+                const n = n0.centres ? { ...n0, items: [
+                  { href: '/centres-of-excellence', label: 'All Centres of Excellence', exact: true },
+                  ...centres.map((ce) => ({ href: `/centres-of-excellence/${ce.slug}`, label: ce.location ? `${ce.tab_label} – ${ce.location}` : ce.tab_label })),
+                ] } : n0;
                 if (!n.items) {
                   const cur = isCurrent(n.href);
                   return (
@@ -103,7 +107,8 @@ export default function Header({ contact }) {
                     </li>
                   );
                 }
-                const groupCur = n.items.some((x) => isCurrent(x.href));
+                const isCur = (x) => (x.exact ? pathname === x.href : isCurrent(x.href));
+                const groupCur = n.items.some(isCur);
                 const isOpen = open === n.id;
                 return (
                   <li key={n.id} style={{ '--n': i }}
@@ -116,7 +121,7 @@ export default function Header({ contact }) {
                     <div className={`dropdown${isOpen ? ' open' : ''}`} id={`dd-${n.id}`}>
                       {n.group && <div className="group">{n.group}</div>}
                       {n.items.map((x) => {
-                        const cur = isCurrent(x.href);
+                        const cur = isCur(x);
                         return <Link key={x.href} href={x.href} className={cur ? 'current' : undefined} aria-current={cur ? 'page' : undefined}>{x.label}</Link>;
                       })}
                     </div>

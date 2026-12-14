@@ -51,7 +51,7 @@ export default async function RootLayout({ children }) {
         <script dangerouslySetInnerHTML={{ __html: SPLASH }} />
         <SiteBackground />
         <a className="skip" href="#main">Skip to content</a>
-        <Header contact={c.settings.contact} />
+        <Header contact={c.settings.contact} centres={c.centres.map(({ slug, tab_label, location }) => ({ slug, tab_label, location }))} />
         <Ticker items={c.ticker} />
         <main id="main" tabIndex={-1}>{children}</main>
         <Footer contact={c.settings.contact} rti={c.rti} rtiLink={c.settings.rti_link} social={c.social} />
