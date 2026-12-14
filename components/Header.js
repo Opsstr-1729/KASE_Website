@@ -14,6 +14,7 @@ const NAV = [
   { label: 'Our Centres of Excellence', id: 'coe', cls: 'two coe', centres: true }, // items filled from the database
   { href: '/skill-india-international-centre', label: 'Skill India International Centre', cls: 'two' },
   { href: '/ksid', label: 'KSID' },
+  { href: '/indiaskills', label: 'IndiaSkills' },
   { href: '/pmkvy', label: 'PMKVY' },
   { href: '/pmis', label: 'PMIS' },
   { href: '/assessment-portal', label: 'Assessment Portal', cls: 'two' },

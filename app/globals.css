@@ -716,3 +716,50 @@ body{background:#F7FAFC}
 .social a:hover .soc-arrow,.social a:focus-visible .soc-arrow{opacity:.85;transform:translate(0,0)}
 .social a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.social a .badge,.social .badge svg,.social .soc-arrow{transition:none}}
+
+/* IndiaSkills page */
+.is-hero{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.is-logo{background:#fff;border-radius:18px;padding:16px 22px;box-shadow:0 14px 36px rgba(0,0,0,.22);animation:logoIn 1s var(--ease) both}
+.is-logo img{display:block;height:clamp(96px,11vw,150px);width:auto}
+.is-glance .stat b{font-size:clamp(26px,2.8vw,38px)}
+.is-cycle{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);background:var(--tint);border-radius:999px;padding:5px 12px;margin-bottom:10px}
+#v-indiaskills .panel-box h2{margin:0 0 16px;font-size:clamp(24px,2.5vw,32px)}
+#v-indiaskills .panel-box h3{margin:22px 0 8px;font-size:20px;color:var(--brand-dark)}
+.medal-groups{display:grid;gap:22px;margin-top:20px}
+.medal-group h4{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:15px;font-family:inherit;color:var(--ink,#0F2730)}
+.medal-dot{width:18px;height:18px;border-radius:50%;flex-shrink:0;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.tier-gold{--tier:#C9971C;--tier-bg:#FDF6E3}.tier-silver{--tier:#8A97A2;--tier-bg:#F2F5F7}.tier-bronze{--tier:#B26B2E;--tier-bg:#FBF0E7}.tier-medallion{--tier:var(--brand);--tier-bg:var(--tint2)}
+.medal-dot{background:var(--tier)}
+.medal-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.medal-card{background:var(--tier-bg);border:1px solid var(--line);border-left:4px solid var(--tier);border-radius:12px;padding:14px 16px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.medal-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(14,87,116,.1)}
+.medal-card strong{display:block;font-size:15.5px;color:var(--brand-dark)}
+.medal-card span{display:block;color:#33454C;font-size:14.5px;margin-top:2px}
+.tier-medallion .chips{margin-top:2px}
+.tier-medallion .chips li{background:var(--tint2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
+.is-national{margin-top:28px;padding-top:6px;border-top:1px solid var(--line)}
+.is-results{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.is-result{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:14px;border:1px solid var(--line);background:var(--tint2)}
+.is-result .ico{flex-shrink:0;width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#EEF1F4;color:#5E6B75}
+.is-result.world{background:var(--brand);border-color:var(--brand);color:#fff}
+.is-result.world .ico{background:rgba(255,255,255,.15);color:#fff}
+.is-result strong{display:block;font-size:16px}
+.is-result p{margin:4px 0 0;line-height:1.55}
+.is-result.world p{color:#E2EEF2}
+.is-stages{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.is-stages li{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--tint2);position:relative}
+.is-stages .num{width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:4px}
+.is-stages strong{font-size:16px;color:var(--brand-dark)}
+.is-stages small{color:var(--muted);font-size:13px}
+.is-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.is-fact{display:flex;gap:16px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:12px}
+.is-fact b{font-family:var(--serif);font-size:42px;line-height:1;color:var(--brand);min-width:56px}
+.is-fact p{margin:0;line-height:1.6;color:#33454C}
+@media (max-width:1000px){.is-stages{grid-template-columns:1fr 1fr}.is-results,.is-facts{grid-template-columns:1fr}}
+@media (max-width:700px){.is-hero{grid-template-columns:1fr}.is-logo{justify-self:start;padding:12px 16px}.is-logo img{height:90px}}
+@media (max-width:480px){.is-stages{grid-template-columns:1fr}}
+
+/* Menu with IndiaSkills added: the language button shows just "മലയാളം" on laptops/desktops ("Coming soon" stays for screen readers and in the tap message) */
+@media (min-width:1241px){.mainnav .lang small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.mainnav .lang{padding-left:12px;padding-right:12px}}
+.is-result strong{display:inline}.is-result > div > strong{display:block}
+.medal-groups + .tier-medallion{margin-top:22px}

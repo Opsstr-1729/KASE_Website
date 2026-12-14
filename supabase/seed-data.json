@@ -285,6 +285,15 @@
       "coming_soon": false,
       "soon_text": "",
       "sort": 17
+    },
+    {
+      "slug": "indiaskills",
+      "title": "IndiaSkills Kerala",
+      "parent": "",
+      "intro": "India's premier skill competition and the pathway to WorldSkills – led in Keralam by KASE as the State Skill Development Mission and State Skill Secretariat.",
+      "coming_soon": false,
+      "soon_text": "",
+      "sort": 18
     }
   ],
   "ticker_items": [
@@ -834,7 +843,7 @@
       "logo_url": "/assets/indiaskills-logo.png",
       "title": "IndiaSkills Kerala",
       "description": "IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.",
-      "url": "",
+      "url": "/indiaskills",
       "sort": 4
     },
     {
@@ -1933,6 +1942,346 @@
       "body_html": "Administrative Officer & SPIO",
       "is_open": false,
       "sort": 33
+    },
+    {
+      "page": "indiaskills",
+      "section": "media",
+      "kind": "logo",
+      "title": "IndiaSkills logo",
+      "badge": "",
+      "body_html": "/assets/indiaskills-logo.png",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "glance",
+      "kind": "stat",
+      "title": "3 · 2 · 1",
+      "badge": "South Zone 2025–26",
+      "body_html": "Gold, silver and bronze medals",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "glance",
+      "kind": "stat",
+      "title": "Silver",
+      "badge": "IndiaSkills 2025–26",
+      "body_html": "National medal in Cyber Security",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "indiaskills",
+      "section": "glance",
+      "kind": "stat",
+      "title": "WorldSkills 2026",
+      "badge": "Qualified 2026",
+      "body_html": "Harisankar R.S. selected to represent India",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "indiaskills",
+      "section": "glance",
+      "kind": "stat",
+      "title": "12",
+      "badge": "IndiaSkills 2023–24",
+      "body_html": "National medal winners from Keralam",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "indiaskills",
+      "section": "overview",
+      "kind": "text",
+      "title": "Overview",
+      "badge": "",
+      "body_html": "<p>Organized nationally by the National Skill Development Corporation (NSDC) under the Ministry of Skill Development and Entrepreneurship (MSDE), IndiaSkills is India's premier skill competition and a pathway to the international WorldSkills competition.</p><p>In Keralam, the Kerala Academy for Skills Excellence (KASE) – functioning as the State Skill Development Mission and State Skill Secretariat – leads the state-level competition in coordination with the Industrial Training Department, State Employment &amp; Skills Department, Government of Keralam, Sector Skill Councils (SSCs), educational institutions, and industry partners.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "text",
+      "title": "South Zone Regional Competition",
+      "badge": "",
+      "body_html": "<p>The Keralam contingent achieved a strong medal tally across technical, creative, and service trades at the South Zone Regional Competition.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medal",
+      "title": "Cyber Security",
+      "badge": "gold",
+      "body_html": "Harisankar R.S. &amp; Aswin B.",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medal",
+      "title": "Floristry",
+      "badge": "gold",
+      "body_html": "Harinanda S.K.",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medal",
+      "title": "Web Technology",
+      "badge": "gold",
+      "body_html": "Avneeth Hareesh",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medal",
+      "title": "Joinery",
+      "badge": "silver",
+      "body_html": "Siddarth R.",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medal",
+      "title": "Web Technology",
+      "badge": "silver",
+      "body_html": "Jishith M.P.",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medal",
+      "title": "Jewellery",
+      "badge": "bronze",
+      "body_html": "Fathima Saja",
+      "is_open": false,
+      "sort": 7
+    },
+    {
+      "page": "indiaskills",
+      "section": "sz25",
+      "kind": "medallions",
+      "title": "Medallions of Excellence",
+      "badge": "",
+      "body_html": "Electronics|Painting and Decorating|Landscape Gardening|IT Network Systems|Graphic Design Technology|Health and Social Care|Logistics",
+      "is_open": false,
+      "sort": 8
+    },
+    {
+      "page": "indiaskills",
+      "section": "nat25",
+      "kind": "text",
+      "title": "National Competition &amp; WorldSkills qualification",
+      "badge": "",
+      "body_html": "<p>The National Competition took place in Greater Noida, Uttar Pradesh, from 29 March to 2 April 2026. The Keralam contingent was accompanied by State Official Mr. Subin Das S. (Manager, Operations &amp; Strategy, KASE) and Team Leader Mrs. Linimol KK (Women ITI Kozhikode).</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "nat25",
+      "kind": "result",
+      "title": "National medal",
+      "badge": "silver",
+      "body_html": "Aswin B. and Harisankar R.S. won the <strong>Silver Medal in Cyber Security</strong>.",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "indiaskills",
+      "section": "nat25",
+      "kind": "result",
+      "title": "WorldSkills 2026 qualification",
+      "badge": "world",
+      "body_html": "Following this performance, <strong>Harisankar R.S.</strong> earned selection to represent India at the WorldSkills 2026 international competition.",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "text",
+      "title": "Keralam State Competition &amp; national delegation",
+      "badge": "",
+      "body_html": "<p>The 2023–24 state competition was organized across Screening, Zonal, and State levels under KASE's leadership across Government ITIs, colleges, and partner venues.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "stage",
+      "title": "Pre-screening",
+      "badge": "",
+      "body_html": "580 contestants · 38 trades",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "stage",
+      "title": "Screening",
+      "badge": "4 May 2024",
+      "body_html": "123 contestants · 6 trades",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "stage",
+      "title": "Zonal rounds",
+      "badge": "7 May 2024",
+      "body_html": "232 contestants · 20 trades",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "stage",
+      "title": "State rounds",
+      "badge": "9–10 May 2024",
+      "body_html": "155 contestants · 37 trades",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "fact",
+      "title": "31",
+      "badge": "",
+      "body_html": "State winners advanced to the National Competition, hosted across locations including Delhi and Bangalore from 14 May 2024, following the inaugural ceremony at Yashobhoomi, Dwarka, New Delhi.",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "indiaskills",
+      "section": "recap23",
+      "kind": "fact",
+      "title": "12",
+      "badge": "",
+      "body_html": "Contestants from Keralam (including 3 representing via SSCs) won 1 Gold, 5 Bronze and 6 Medallions of Excellence at the national level, with national winners advancing toward WorldSkills Lyon 2024.",
+      "is_open": false,
+      "sort": 7
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Digital Construction",
+      "badge": "gold",
+      "body_html": "Anagha Pradeep",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Car Painting",
+      "badge": "bronze",
+      "body_html": "Athul IS",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Shoe-Making",
+      "badge": "bronze",
+      "body_html": "Mihal Shaduli &amp; Hridunanda",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Autonomous Mobile Robotics (Team)",
+      "badge": "bronze",
+      "body_html": "Angelo Antu &amp; Afnan Yusuf",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Health and Social Care",
+      "badge": "medallion",
+      "body_html": "Jitin J",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Electrical Installations",
+      "badge": "medallion",
+      "body_html": "Abhinav P",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Graphic Design Technology",
+      "badge": "medallion",
+      "body_html": "Abdul CK",
+      "is_open": false,
+      "sort": 7
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Automobile Technology",
+      "badge": "medallion",
+      "body_html": "Philip NP",
+      "is_open": false,
+      "sort": 8
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Painting and Decorating",
+      "badge": "medallion",
+      "body_html": "Nived K",
+      "is_open": false,
+      "sort": 9
+    },
+    {
+      "page": "indiaskills",
+      "section": "med23",
+      "kind": "medal",
+      "title": "Industrial Design Technology",
+      "badge": "medallion",
+      "body_html": "Cyril Mathew",
+      "is_open": false,
+      "sort": 10
     }
   ],
   "stat_items": [
