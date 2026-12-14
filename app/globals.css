@@ -664,3 +664,41 @@ body{background:#F7FAFC}
   .mainnav .top.wide{max-width:178px}
   .lang{padding-left:10px}.lang small{padding:2px 6px}
 }
+
+/* KSID page: photo hero with logo */
+.ksid-hero{position:relative;overflow:hidden;min-height:clamp(420px,58vh,600px);display:flex;align-items:flex-end;background:var(--brand-deep);color:#fff}
+.ksid-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;animation:kenburns 14s ease-out both}
+.ksid-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,47,64,.92) 0%,rgba(6,47,64,.72) 45%,rgba(6,47,64,.25) 100%),linear-gradient(0deg,rgba(6,47,64,.55),transparent 55%)}
+.ksid-hero-inner{position:relative;z-index:1;width:100%;padding-top:48px;padding-bottom:clamp(36px,5vw,60px);animation:viewIn .7s var(--ease)}
+.ksid-hero .crumbs{color:#CFE2EA;font-size:13.5px;margin-bottom:16px}.ksid-hero .crumbs a{color:#fff}
+.ksid-logo{display:inline-flex;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:0 10px 30px rgba(0,0,0,.25);margin-bottom:18px}
+.ksid-logo img{height:56px;width:auto;display:block}
+.ksid-hero h1{color:#fff;margin:0;font-size:clamp(30px,4vw,52px);line-height:1.08;max-width:22ch}
+.ksid-hero p{margin:14px 0 0;max-width:62ch;color:#E2EEF2;font-size:17px}
+.btn.ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.btn.ghost-light:hover{background:rgba(255,255,255,.12);box-shadow:none}
+.ksid-facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.ksid-facts .siic-fact strong{font-size:15.5px}
+#v-ksid .panel-box h2,#v-ksid .ksid-vm h2{margin:0 0 14px;font-size:clamp(22px,2.3vw,30px)}
+.ksid-vm{display:grid;grid-template-columns:1fr 1.35fr;gap:24px;align-items:stretch}
+.ksid-vision{display:flex;flex-direction:column;justify-content:center}
+.ksid-vision p{font-size:18px!important;line-height:1.7}
+.ksid-features{margin-top:18px!important;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))!important}
+.ksid-features span{display:block;color:#33454C}
+.ksid-awards{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ksid-awards li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--tint2);font-weight:500;line-height:1.5}
+.ksid-awards .ico{flex-shrink:0;width:42px;height:42px;border-radius:12px;background:#FEF3C7;color:#B45309;display:flex;align-items:center;justify-content:center}
+.ksid-contact{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.ksid-lines,.ksid-officials{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ksid-lines li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.ksid-lines svg{flex-shrink:0;margin-top:3px;color:var(--brand)}
+.ksid-officials li{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--tint2)}
+.ksid-officials strong{display:block;font-size:16px}.ksid-officials span{color:var(--muted);font-size:14.5px}
+@media (max-width:1100px){.ksid-facts{grid-template-columns:repeat(3,minmax(0,1fr))}.ksid-vm,.ksid-contact{grid-template-columns:1fr}}
+@media (max-width:600px){.ksid-facts{grid-template-columns:1fr}.ksid-awards{grid-template-columns:1fr}.ksid-logo img{height:44px}.ksid-hero{min-height:480px}.hero-actions .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){.ksid-hero-img{animation:none}}
+
+/* Menu with KSID added: keep "Our Centres of Excellence" on two lines and everything on one row */
+.mainnav .top.two.coe{max-width:150px}
+@media (min-width:1440px){.mainnav .top{padding:0 9px}.mainnav .wrap{gap:10px}}
+@media (min-width:1241px) and (max-width:1439px){.mainnav .top.two.coe{max-width:138px}.mainnav .top{padding:0 6px}.mainnav .top.wide{max-width:168px}}
+@media (max-width:700px){.ksid-hero-shade{background:linear-gradient(180deg,rgba(6,47,64,.55) 0%,rgba(6,47,64,.88) 55%,rgba(6,47,64,.94) 100%)}}

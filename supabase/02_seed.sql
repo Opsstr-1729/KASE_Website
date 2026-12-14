@@ -44,7 +44,8 @@ insert into public.pages (slug, title, parent, intro, coming_soon, soon_text, so
   ('assessment-portal', 'Assessment Portal', '', '', true, 'The KASE Assessment Portal will be linked here.', 13),
   ('blog', 'Our Blog', '', '', true, 'Stories and updates from KASE will be published here.', 14),
   ('gallery', 'Gallery', '', '', true, 'Photos and videos from KASE events and programmes will be published here.', 15),
-  ('pmis', 'Prime Minister Internship Scheme (PMIS)', '', 'Paid, real-world internships at top Indian companies for youth aged 18 to 25 – a Government of India scheme coordinated in Keralam by KASE.', false, '', 16);
+  ('pmis', 'Prime Minister Internship Scheme (PMIS)', '', 'Paid, real-world internships at top Indian companies for youth aged 18 to 25 – a Government of India scheme coordinated in Keralam by KASE.', false, '', 16),
+  ('ksid', 'Kerala State Institute of Design (KSID)', '', 'A design education, research and innovation institution in Kollam – a unit of KASE under the Department of Labour and Skills, Government of Keralam.', false, '', 17);
 
 insert into public.ticker_items (text, url, sort) values
   ('Admissions open for PMKVY 4.0 batches at IIIC, ESPOiR and in the caregiving sector.', '/pmkvy', 1),
@@ -312,7 +313,41 @@ insert into public.content_blocks (badge, is_open, title, page, section, kind, b
   ('', false, 'Eligible organisations', 'pmis', 'companies', 'feature', 'Companies with CSR expenditure over the last three financial years (the top 2,000 CSR spenders, companies with annual turnover above ₹1,000 crore or net worth above ₹500 crore, and firms in under-represented sectors), as well as MCA-approved Professional Associations, GCCs, SEZs, Statutory Authorities, selected MSMEs via Sectoral Associations, and State-nominated enterprises.', 23),
   ('', false, 'Intake ceiling', 'pmis', 'companies', 'feature', 'Up to 15% of total payroll strength (regular and contractual staff), deployable within the organisation, group entities, or forward/backward supply-chain partners (subsidiaries, vendors, suppliers).', 24),
   ('', false, 'Key compliance', 'pmis', 'companies', 'feature', 'Establish an internal PMIS Cell, assign workplace mentors, upload the company’s ₹900 per month share before the 5th of every month, submit Quarterly Performance Reports (QPRs), and issue completion certificates.', 25),
-  ('https://pminternship.mca.gov.in/', false, 'Official PMIS portal', 'pmis', 'portal', 'link', 'Register, browse internships and apply at the Ministry of Corporate Affairs portal.', 26);
+  ('https://pminternship.mca.gov.in/', false, 'Official PMIS portal', 'pmis', 'portal', 'link', 'Register, browse internships and apply at the Ministry of Corporate Affairs portal.', 26),
+  ('', false, 'The KSID campus at Chandanathope, Kollam', 'ksid', 'media', 'hero_image', '/assets/ksid/ksid-campus.jpg', 1),
+  ('', false, 'Kerala State Institute of Design logo', 'ksid', 'media', 'logo', '/assets/ksid/ksid-logo.png', 2),
+  ('https://ksid.ac.in/', false, 'Visit the official KSID website', 'ksid', 'media', 'link', '', 3),
+  ('', false, 'Established', 'ksid', 'facts', 'fact', '2008, by the Government of Keralam', 4),
+  ('', false, 'Academic guidance', 'ksid', 'facts', 'fact', 'National Institute of Design (NID), Ahmedabad', 5),
+  ('', false, 'Approval & affiliation', 'ksid', 'facts', 'fact', 'AICTE-approved · affiliated to APJ Abdul Kalam Technological University (KTU)', 6),
+  ('', false, 'Programme', 'ksid', 'facts', 'fact', 'Bachelor of Design (B.Des.) – admissions via KS-DAT / LBS Centre for Science and Technology', 7),
+  ('', false, 'Campus', 'ksid', 'facts', 'fact', '4.5-acre green campus, Chandanathope, Kollam', 8),
+  ('', false, 'Overview and history', 'ksid', 'overview', 'text', '<p>The Kerala State Institute of Design (KSID) is a premier design education, research and innovation institution established by the Government of Keralam in 2008 with academic and technical guidance from the National Institute of Design (NID), Ahmedabad.</p>
+<p>Operating as a unit of KASE under the Department of Labour and Skills, Government of Keralam, KSID is AICTE-approved and affiliated with APJ Abdul Kalam Technological University (KTU), offering undergraduate Bachelor of Design (B.Des.) programmes, with admissions coordinated via KS-DAT / LBS Centre for Science and Technology.</p>', 9),
+  ('', false, 'Vision', 'ksid', 'vision', 'text', 'To be a globally recognized centre of excellence in design education, fostering innovation, creativity, and sustainable design practices that shape the future of Indian design and contribute to the nation’s cultural and economic development.', 10),
+  ('', false, 'Providing world-class design education that blends traditional Indian aesthetics with contemporary global design practices', 'ksid', 'mission', 'item', '', 11),
+  ('', false, 'Nurturing creative talent through a rigorous, industry-aligned curriculum emphasizing critical thinking, problem-solving, and innovation', 'ksid', 'mission', 'item', '', 12),
+  ('', false, 'Fostering sustainable and socially responsible design practices that address real-world challenges', 'ksid', 'mission', 'item', '', 13),
+  ('', false, 'Creating partnerships with industry, academia, and communities to promote design thinking and innovation', 'ksid', 'mission', 'item', '', 14),
+  ('', false, 'Developing culturally rooted, globally aware designers equipped to lead in an evolving design landscape', 'ksid', 'mission', 'item', '', 15),
+  ('', false, 'Promoting research, experimentation, and interdisciplinary collaboration in design education', 'ksid', 'mission', 'item', '', 16),
+  ('', false, 'Campus and facilities', 'ksid', 'campus', 'text', '<p>Situated on a 4.5-acre green campus at Chandanathope, Kollam, Keralam, KSID combines studio-based learning, hands-on workshops, and a collaborative campus environment.</p>', 17),
+  ('', false, 'Design studios', 'ksid', 'facilities', 'feature', 'Dedicated spaces for product, textile, apparel, and communication design', 18),
+  ('', false, 'Specialised workshops', 'ksid', 'facilities', 'feature', 'Facilities for wood, metal, clay, material exploration, and product prototyping', 19),
+  ('', false, 'Digital infrastructure', 'ksid', 'facilities', 'feature', 'Computer laboratories with high-performance workstations and design software', 20),
+  ('', false, 'Photography & media facilities', 'ksid', 'facilities', 'feature', 'Spaces for photography, video production, digital editing, and visual communication', 21),
+  ('', false, 'Library & learning resources', 'ksid', 'facilities', 'feature', 'Academic collections supporting design research and creative exploration', 22),
+  ('', false, 'Seminar & collaborative spaces', 'ksid', 'facilities', 'feature', 'Venues for lectures, workshops, exhibitions, discussions, and industry interactions', 23),
+  ('', false, 'Student activities', 'ksid', 'facilities', 'feature', 'Platforms for cultural events, sports, film screenings, design talks, and student-led initiatives', 24),
+  ('', false, 'Highlights and achievements', 'ksid', 'highlights', 'text', '<p>KSID actively engages in national and state design ecosystems – including Huddle Global, DISHA, and campus placements.</p>', 25),
+  ('', false, 'Medallion for Excellence in Graphic Design Technology at the IndiaSkills 2025–26 Regional Competition (Southern Region), Hyderabad', 'ksid', 'highlights', 'item', '', 26),
+  ('', false, 'Third Place at the Dakar 2026 Youth Olympic Games Medal Design Competition', 'ksid', 'highlights', 'item', '', 27),
+  ('', false, 'Address', 'ksid', 'contact', 'address', 'KSID Rd, Chandanathope, Kollam, Keralam – 691014, India', 28),
+  ('', false, 'Website', 'ksid', 'contact', 'website', 'https://ksid.ac.in/', 29),
+  ('', false, 'Phone', 'ksid', 'contact', 'phone', '0474 271 9193', 30),
+  ('', false, 'Email', 'ksid', 'contact', 'email', 'info@ksid.ac.in', 31),
+  ('', false, 'Dr. Manoj Kumar K', 'ksid', 'contact', 'official', 'Principal & Appellate Authority', 32),
+  ('', false, 'Sri. Ajayakumar G', 'ksid', 'contact', 'official', 'Administrative Officer & SPIO', 33);
 
 insert into public.stat_items (page, section, value, suffix, label, note, sort) values
   ('pmkvy', 'glance', 29685, '*', 'Candidates trained in Keralam', '*Admissions to PMKVY 4.0 are still in progress, so this number will change.', 1),

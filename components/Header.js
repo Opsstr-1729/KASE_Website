@@ -11,8 +11,9 @@ const NAV = [
     { href: '/about', label: 'About KASE' }, { href: '/board', label: 'Our Board of Directors' }, { href: '/team', label: 'Our Team' } ] },
   { label: 'Accredited Training Providers & Affiliated Courses', id: 'atp', cls: 'wide', items: [
     { href: '/accredited-providers', label: 'Accredited Training Providers' }, { href: '/affiliated-courses', label: 'Affiliated Courses' } ] },
-  { label: 'Our Centres of Excellence', id: 'coe', cls: 'two', centres: true }, // items filled from the database
+  { label: 'Our Centres of Excellence', id: 'coe', cls: 'two coe', centres: true }, // items filled from the database
   { href: '/skill-india-international-centre', label: 'Skill India International Centre', cls: 'two' },
+  { href: '/ksid', label: 'KSID' },
   { href: '/pmkvy', label: 'PMKVY' },
   { href: '/pmis', label: 'PMIS' },
   { href: '/assessment-portal', label: 'Assessment Portal', cls: 'two' },

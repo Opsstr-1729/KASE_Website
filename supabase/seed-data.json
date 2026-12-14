@@ -276,6 +276,15 @@
    "coming_soon": false,
    "soon_text": "",
    "sort": 16
+  },
+  {
+   "slug": "ksid",
+   "title": "Kerala State Institute of Design (KSID)",
+   "parent": "",
+   "intro": "A design education, research and innovation institution in Kollam – a unit of KASE under the Department of Labour and Skills, Government of Keralam.",
+   "coming_soon": false,
+   "soon_text": "",
+   "sort": 17
   }
  ],
  "ticker_items": [
@@ -1602,6 +1611,336 @@
    "body_html": "Register, browse internships and apply at the Ministry of Corporate Affairs portal.",
    "is_open": false,
    "sort": 26
+  },
+  {
+   "page": "ksid",
+   "section": "media",
+   "kind": "hero_image",
+   "title": "The KSID campus at Chandanathope, Kollam",
+   "badge": "",
+   "body_html": "/assets/ksid/ksid-campus.jpg",
+   "is_open": false,
+   "sort": 1
+  },
+  {
+   "page": "ksid",
+   "section": "media",
+   "kind": "logo",
+   "title": "Kerala State Institute of Design logo",
+   "badge": "",
+   "body_html": "/assets/ksid/ksid-logo.png",
+   "is_open": false,
+   "sort": 2
+  },
+  {
+   "page": "ksid",
+   "section": "media",
+   "kind": "link",
+   "title": "Visit the official KSID website",
+   "badge": "https://ksid.ac.in/",
+   "body_html": "",
+   "is_open": false,
+   "sort": 3
+  },
+  {
+   "page": "ksid",
+   "section": "facts",
+   "kind": "fact",
+   "title": "Established",
+   "badge": "",
+   "body_html": "2008, by the Government of Keralam",
+   "is_open": false,
+   "sort": 4
+  },
+  {
+   "page": "ksid",
+   "section": "facts",
+   "kind": "fact",
+   "title": "Academic guidance",
+   "badge": "",
+   "body_html": "National Institute of Design (NID), Ahmedabad",
+   "is_open": false,
+   "sort": 5
+  },
+  {
+   "page": "ksid",
+   "section": "facts",
+   "kind": "fact",
+   "title": "Approval & affiliation",
+   "badge": "",
+   "body_html": "AICTE-approved · affiliated to APJ Abdul Kalam Technological University (KTU)",
+   "is_open": false,
+   "sort": 6
+  },
+  {
+   "page": "ksid",
+   "section": "facts",
+   "kind": "fact",
+   "title": "Programme",
+   "badge": "",
+   "body_html": "Bachelor of Design (B.Des.) – admissions via KS-DAT / LBS Centre for Science and Technology",
+   "is_open": false,
+   "sort": 7
+  },
+  {
+   "page": "ksid",
+   "section": "facts",
+   "kind": "fact",
+   "title": "Campus",
+   "badge": "",
+   "body_html": "4.5-acre green campus, Chandanathope, Kollam",
+   "is_open": false,
+   "sort": 8
+  },
+  {
+   "page": "ksid",
+   "section": "overview",
+   "kind": "text",
+   "title": "Overview and history",
+   "badge": "",
+   "body_html": "<p>The Kerala State Institute of Design (KSID) is a premier design education, research and innovation institution established by the Government of Keralam in 2008 with academic and technical guidance from the National Institute of Design (NID), Ahmedabad.</p>\n<p>Operating as a unit of KASE under the Department of Labour and Skills, Government of Keralam, KSID is AICTE-approved and affiliated with APJ Abdul Kalam Technological University (KTU), offering undergraduate Bachelor of Design (B.Des.) programmes, with admissions coordinated via KS-DAT / LBS Centre for Science and Technology.</p>",
+   "is_open": false,
+   "sort": 9
+  },
+  {
+   "page": "ksid",
+   "section": "vision",
+   "kind": "text",
+   "title": "Vision",
+   "badge": "",
+   "body_html": "To be a globally recognized centre of excellence in design education, fostering innovation, creativity, and sustainable design practices that shape the future of Indian design and contribute to the nation’s cultural and economic development.",
+   "is_open": false,
+   "sort": 10
+  },
+  {
+   "page": "ksid",
+   "section": "mission",
+   "kind": "item",
+   "title": "Providing world-class design education that blends traditional Indian aesthetics with contemporary global design practices",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 11
+  },
+  {
+   "page": "ksid",
+   "section": "mission",
+   "kind": "item",
+   "title": "Nurturing creative talent through a rigorous, industry-aligned curriculum emphasizing critical thinking, problem-solving, and innovation",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 12
+  },
+  {
+   "page": "ksid",
+   "section": "mission",
+   "kind": "item",
+   "title": "Fostering sustainable and socially responsible design practices that address real-world challenges",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 13
+  },
+  {
+   "page": "ksid",
+   "section": "mission",
+   "kind": "item",
+   "title": "Creating partnerships with industry, academia, and communities to promote design thinking and innovation",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 14
+  },
+  {
+   "page": "ksid",
+   "section": "mission",
+   "kind": "item",
+   "title": "Developing culturally rooted, globally aware designers equipped to lead in an evolving design landscape",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 15
+  },
+  {
+   "page": "ksid",
+   "section": "mission",
+   "kind": "item",
+   "title": "Promoting research, experimentation, and interdisciplinary collaboration in design education",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 16
+  },
+  {
+   "page": "ksid",
+   "section": "campus",
+   "kind": "text",
+   "title": "Campus and facilities",
+   "badge": "",
+   "body_html": "<p>Situated on a 4.5-acre green campus at Chandanathope, Kollam, Keralam, KSID combines studio-based learning, hands-on workshops, and a collaborative campus environment.</p>",
+   "is_open": false,
+   "sort": 17
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Design studios",
+   "badge": "",
+   "body_html": "Dedicated spaces for product, textile, apparel, and communication design",
+   "is_open": false,
+   "sort": 18
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Specialised workshops",
+   "badge": "",
+   "body_html": "Facilities for wood, metal, clay, material exploration, and product prototyping",
+   "is_open": false,
+   "sort": 19
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Digital infrastructure",
+   "badge": "",
+   "body_html": "Computer laboratories with high-performance workstations and design software",
+   "is_open": false,
+   "sort": 20
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Photography & media facilities",
+   "badge": "",
+   "body_html": "Spaces for photography, video production, digital editing, and visual communication",
+   "is_open": false,
+   "sort": 21
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Library & learning resources",
+   "badge": "",
+   "body_html": "Academic collections supporting design research and creative exploration",
+   "is_open": false,
+   "sort": 22
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Seminar & collaborative spaces",
+   "badge": "",
+   "body_html": "Venues for lectures, workshops, exhibitions, discussions, and industry interactions",
+   "is_open": false,
+   "sort": 23
+  },
+  {
+   "page": "ksid",
+   "section": "facilities",
+   "kind": "feature",
+   "title": "Student activities",
+   "badge": "",
+   "body_html": "Platforms for cultural events, sports, film screenings, design talks, and student-led initiatives",
+   "is_open": false,
+   "sort": 24
+  },
+  {
+   "page": "ksid",
+   "section": "highlights",
+   "kind": "text",
+   "title": "Highlights and achievements",
+   "badge": "",
+   "body_html": "<p>KSID actively engages in national and state design ecosystems – including Huddle Global, DISHA, and campus placements.</p>",
+   "is_open": false,
+   "sort": 25
+  },
+  {
+   "page": "ksid",
+   "section": "highlights",
+   "kind": "item",
+   "title": "Medallion for Excellence in Graphic Design Technology at the IndiaSkills 2025–26 Regional Competition (Southern Region), Hyderabad",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 26
+  },
+  {
+   "page": "ksid",
+   "section": "highlights",
+   "kind": "item",
+   "title": "Third Place at the Dakar 2026 Youth Olympic Games Medal Design Competition",
+   "badge": "",
+   "body_html": "",
+   "is_open": false,
+   "sort": 27
+  },
+  {
+   "page": "ksid",
+   "section": "contact",
+   "kind": "address",
+   "title": "Address",
+   "badge": "",
+   "body_html": "KSID Rd, Chandanathope, Kollam, Keralam – 691014, India",
+   "is_open": false,
+   "sort": 28
+  },
+  {
+   "page": "ksid",
+   "section": "contact",
+   "kind": "website",
+   "title": "Website",
+   "badge": "",
+   "body_html": "https://ksid.ac.in/",
+   "is_open": false,
+   "sort": 29
+  },
+  {
+   "page": "ksid",
+   "section": "contact",
+   "kind": "phone",
+   "title": "Phone",
+   "badge": "",
+   "body_html": "0474 271 9193",
+   "is_open": false,
+   "sort": 30
+  },
+  {
+   "page": "ksid",
+   "section": "contact",
+   "kind": "email",
+   "title": "Email",
+   "badge": "",
+   "body_html": "info@ksid.ac.in",
+   "is_open": false,
+   "sort": 31
+  },
+  {
+   "page": "ksid",
+   "section": "contact",
+   "kind": "official",
+   "title": "Dr. Manoj Kumar K",
+   "badge": "",
+   "body_html": "Principal & Appellate Authority",
+   "is_open": false,
+   "sort": 32
+  },
+  {
+   "page": "ksid",
+   "section": "contact",
+   "kind": "official",
+   "title": "Sri. Ajayakumar G",
+   "badge": "",
+   "body_html": "Administrative Officer & SPIO",
+   "is_open": false,
+   "sort": 33
   }
  ],
  "stat_items": [
