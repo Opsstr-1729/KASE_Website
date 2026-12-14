@@ -79,8 +79,8 @@ export default function Header({ contact, centres = [] }) {
         <header className="site-header" ref={header}>
           <div className="wrap">
             <Link className="brand" href="/" aria-label="Kerala Academy for Skills Excellence – Government of Keralam, home">
-              <img src="/assets/kase-gok-logo.png" width={575} height={190}
-                alt="Government of Keralam emblem and KASE logo – Kerala Academy for Skills Excellence, Skill Development Mission of Government of Keralam" />
+              <img src="/assets/kase-gok-keralam70-header.png" width={1458} height={264}
+                alt="Government of Keralam emblem, KASE logo – Kerala Academy for Skills Excellence, Skill Development Mission of Government of Keralam – and Keralam 70 logo" />
             </Link>
             <div className="head-actions">
               {contact && (
