@@ -35,7 +35,7 @@ insert into public.pages (slug, title, parent, intro, coming_soon, soon_text, so
   ('centres-of-excellence', 'Our Centres of Excellence', '', 'KASE provides the basic shell infrastructure; training, certification and placement – including overseas placement – are delivered by the industrial partner to KASE’s standards, with curriculum and certification supervised by an independent academic council.', false, '', 4),
   ('pmkvy', 'Pradhan Mantri Kaushal Vikas Yojana (PMKVY)', '', 'PMKVY is the flagship skill development scheme of the Ministry of Skill Development and Entrepreneurship, Government of India. In Keralam, KASE facilitates implementation through a network of eligible training institutions, with a focus on quality training, emerging skill requirements, industry engagement and digital monitoring.', false, '', 5),
   ('notifications', 'Notifications', '', 'Tenders, circulars, recruitment and other announcements from KASE.', false, '', 6),
-  ('newsletter', 'Newsletter', 'Publications', 'KASE newsletters, newest first.', false, '', 7),
+  ('newsletter', 'Newsletter', 'Publications', '', false, '', 7),
   ('reports', 'Reports', 'Publications', 'Annual reports and other publications of KASE.', false, '', 8),
   ('partner', 'Partner with KASE', '', 'Industry, academic institutions, training providers, NGOs, government bodies and candidates can associate with KASE. Tell us about yourself and what you are looking for, and our team will get in touch.', false, '', 9),
   ('accredited-providers', 'Accredited Training Providers', 'Accredited Training Providers & Affiliated Courses', '', true, 'The list of KASE-accredited training providers will be published here.', 10),
