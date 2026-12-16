@@ -56,7 +56,8 @@ insert into public.leaders (name, role, photo_url, message, url, sort) values
   ('Shri. V. D. Satheesan', 'Hon’ble Chief Minister of Keralam', '/assets/leaders/v-d-satheesan.jpg', '', '', 1),
   ('Shri. Shibu Baby John', 'Hon’ble Minister for Skill Development', '/assets/leaders/shibu-baby-john.jpg', '', '', 2),
   ('Shri. K. Biju IAS', 'Secretary (Skill Development) · Chairman, KASE', '/assets/leaders/k-biju-ias.jpg', '', '', 3),
-  ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', '', '', 4);
+  ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', '', '', 4),
+  ('Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', '/assets/leaders/g-dinesh-kumar-ifs.jpg', '', '', 5);
 
 insert into public.highlights (image_url, alt, caption, description, url, sort) values
   ('/assets/highlights/kase-deutsche-bahn-loi-signing.jpg', 'KASE and Deutsche Bahn AG representatives exchanging the signed Letter of Intent, with delegates from both sides', 'Letter of Intent (LoI) Exchanged Between KASE and Deutsche Bahn AG', 'KASE and Deutsche Bahn AG formalized their collaboration through the exchange of a Letter of Intent (LoI) to strengthen international skill development initiatives.', '', 1);
@@ -78,9 +79,9 @@ insert into public.board_members (name, detail, position, grp, photo_url, sort) 
   ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', 'Director', 'lead', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', 5),
   ('Director', 'Industrial Training Department', 'Director', 'office', '', 6),
   ('Director', 'Industries & Commerce', 'Director', 'office', '', 7),
-  ('Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', 'Director', 'lead', '', 8),
+  ('Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', 'Director', 'lead', '/assets/leaders/g-dinesh-kumar-ifs.jpg', 8),
   ('Shri. Dilip Chenoy', '20 Sunder Nagar, New Delhi – 110 003', 'Director', 'member', '/assets/leaders/dilip-chenoy.jpg', 9),
-  ('Chief Executive Officer (CEO)', 'Kerala Startup Mission', 'Director', 'office', '', 10);
+  ('Chief Executive Officer (CEO)', 'Kerala Startup Mission', 'Director', 'office', '/assets/leaders/ceo-kerala-startup-mission.jpg', 10);
 
 insert into public.team_groups (id, name, sort) values
   (1, 'Leadership', 1),
@@ -92,7 +93,7 @@ insert into public.team_groups (id, name, sort) values
 
 insert into public.team_members (group_id, name, role, photo_url, sort) values
   (1, 'Dr. Sriram Venkitaraman IAS', 'Managing Director', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', 1),
-  (1, 'Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer', '', 2),
+  (1, 'Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer', '/assets/leaders/g-dinesh-kumar-ifs.jpg', 2),
   (2, 'Smt. Sreeja G R', 'Finance Officer & Nodal Officer (i/c)', '', 3),
   (2, 'Dr. Vinutha H M', 'Senior Consultant (Documentation & Knowledge Sharing) & Manager (Curriculum Development)', '', 4),
   (2, 'Shri. Subin Das S', 'Manager (Operations, Strategy, IT & Administration)', '', 5),

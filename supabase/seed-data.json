@@ -340,6 +340,14 @@
       "message": "",
       "url": "",
       "sort": 4
+    },
+    {
+      "name": "Shri. G. Dinesh Kumar IFS",
+      "role": "Chief Operating Officer, KASE",
+      "photo_url": "/assets/leaders/g-dinesh-kumar-ifs.jpg",
+      "message": "",
+      "url": "",
+      "sort": 5
     }
   ],
   "highlights": [
@@ -465,7 +473,7 @@
       "detail": "Chief Operating Officer, KASE",
       "position": "Director",
       "grp": "lead",
-      "photo_url": "",
+      "photo_url": "/assets/leaders/g-dinesh-kumar-ifs.jpg",
       "sort": 8
     },
     {
@@ -481,7 +489,7 @@
       "detail": "Kerala Startup Mission",
       "position": "Director",
       "grp": "office",
-      "photo_url": "",
+      "photo_url": "/assets/leaders/ceo-kerala-startup-mission.jpg",
       "sort": 10
     }
   ],
@@ -529,7 +537,7 @@
       "group_id": 1,
       "name": "Shri. G. Dinesh Kumar IFS",
       "role": "Chief Operating Officer",
-      "photo_url": "",
+      "photo_url": "/assets/leaders/g-dinesh-kumar-ifs.jpg",
       "sort": 2
     },
     {
