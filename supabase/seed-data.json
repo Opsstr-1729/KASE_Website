@@ -426,7 +426,7 @@
       "position": "Director",
       "grp": "member",
       "photo_url": "/assets/leaders/v-t-balram.jpg",
-      "sort": 2
+      "sort": 9
     },
     {
       "name": "Secretary (Finance Expenditure)",
@@ -450,7 +450,7 @@
       "position": "Director",
       "grp": "lead",
       "photo_url": "/assets/leaders/dr-sriram-venkitaraman-ias.jpg",
-      "sort": 5
+      "sort": 2
     },
     {
       "name": "Director",
@@ -466,7 +466,7 @@
       "position": "Director",
       "grp": "office",
       "photo_url": "",
-      "sort": 7
+      "sort": 5
     },
     {
       "name": "Shri. G. Dinesh Kumar IFS",
@@ -482,7 +482,7 @@
       "position": "Director",
       "grp": "member",
       "photo_url": "/assets/leaders/dilip-chenoy.jpg",
-      "sort": 9
+      "sort": 10
     },
     {
       "name": "Chief Executive Officer (CEO)",
@@ -490,7 +490,7 @@
       "position": "Director",
       "grp": "office",
       "photo_url": "/assets/leaders/ceo-kerala-startup-mission.jpg",
-      "sort": 10
+      "sort": 7
     }
   ],
   "team_groups": [
@@ -814,7 +814,7 @@
       "title": "State Skill Development Mission & State Skill Secretariat",
       "description": "Nodal body for the convergence of all skill initiatives of the state.",
       "url": "/about",
-      "sort": 1
+      "sort": 2
     },
     {
       "icon": "shield",
@@ -822,7 +822,7 @@
       "title": "Accreditation of Training Providers",
       "description": "Courses of reputed institutions accredited through a high-level expert committee.",
       "url": "/accredited-providers",
-      "sort": 2
+      "sort": 5
     },
     {
       "icon": "star",
@@ -838,7 +838,7 @@
       "title": "IndiaSkills Kerala",
       "description": "IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.",
       "url": "/indiaskills",
-      "sort": 4
+      "sort": 6
     },
     {
       "icon": "book",
@@ -846,7 +846,7 @@
       "title": "Implementation of PMKVY",
       "description": "Facilitating the national flagship skilling scheme across Keralam.",
       "url": "/pmkvy",
-      "sort": 5
+      "sort": 7
     },
     {
       "icon": "case",
@@ -854,7 +854,7 @@
       "title": "Implementation of PMIS",
       "description": "The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.",
       "url": "/pmis",
-      "sort": 6
+      "sort": 8
     },
     {
       "icon": "globe",
@@ -862,7 +862,7 @@
       "title": "Skill India International Centre",
       "description": "Established by KASE and MSDE in Angamaly, the Skill India International Centre (SIIC) equips Keralam’s youth with industry and language skills for ethical overseas employment, initially focusing on Germany and the Gulf.",
       "url": "/skill-india-international-centre",
-      "sort": 7
+      "sort": 4
     },
     {
       "icon": "image",
@@ -870,7 +870,7 @@
       "title": "Kerala State Institute of Design (KSID)",
       "description": "Established in 2008 in Kollam with guidance from NID Ahmedabad, the Kerala State Institute of Design (KSID) is an AICTE-approved, KTU-affiliated premier design institute under KASE, Government of Keralam.",
       "url": "/ksid",
-      "sort": 8
+      "sort": 1
     }
   ],
   "centres": [
@@ -929,22 +929,6 @@
       "logo_framed": false,
       "url": "",
       "sort": 2
-    },
-    {
-      "name": "Erfurt Chamber of Crafts",
-      "note": "Germany",
-      "logo_url": "/assets/ihk-erfurt-logo.png",
-      "logo_framed": false,
-      "url": "",
-      "sort": 3
-    },
-    {
-      "name": "Hessen State",
-      "note": "Germany",
-      "logo_url": "/assets/hesse-flag.png",
-      "logo_framed": true,
-      "url": "",
-      "sort": 4
     }
   ],
   "providers": [],

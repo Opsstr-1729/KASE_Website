@@ -87,6 +87,9 @@ export default function Header({ contact, centres = [] }) {
               {contact && (
                 <div className="head-contact"><span>{contact.phone}</span><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
               )}
+              <button className="lang lang-top" type="button" aria-describedby="langNote" onClick={() => toast('Malayalam version coming soon · മലയാളം പതിപ്പ് ഉടൻ')}>
+                <span className="ml" lang="ml">മലയാളം</span><small id="langNote">Coming soon</small>
+              </button>
               <Link className={`btn${isCurrent('/partner') ? ' is-current' : ''}`} href="/partner" aria-current={isCurrent('/partner') ? 'page' : undefined}>Partner with us <Arrow size={16} className="arr" /></Link>
             </div>
             <button ref={toggle} className="menu-toggle" type="button" aria-label={menu ? 'Close menu' : 'Open menu'}
@@ -130,8 +133,8 @@ export default function Header({ contact, centres = [] }) {
                 );
               })}
             </ul>
-            <button className="lang" type="button" aria-describedby="langNote" onClick={() => toast('Malayalam version coming soon · മലയാളം പതിപ്പ് ഉടൻ')}>
-              <span className="ml" lang="ml">മലയാളം</span><small id="langNote">Coming soon</small>
+            <button className="lang lang-menu" type="button" aria-describedby="langNoteM" onClick={() => toast('Malayalam version coming soon · മലയാളം പതിപ്പ് ഉടൻ')}>
+              <span className="ml" lang="ml">മലയാളം</span><small id="langNoteM">Coming soon</small>
             </button>
           </div>
         </nav>

@@ -73,15 +73,15 @@ insert into public.login_links (icon, title, note, url, sort) values
 
 insert into public.board_members (name, detail, position, grp, photo_url, sort) values
   ('Shri. K. Biju IAS', 'Secretary (Skill Development), Government of Keralam', 'Chairman & Director', 'lead', '/assets/leaders/k-biju-ias.jpg', 1),
-  ('Shri. V. T. Balram', 'MLA, Thrithala', 'Director', 'member', '/assets/leaders/v-t-balram.jpg', 2),
+  ('Shri. V. T. Balram', 'MLA, Thrithala', 'Director', 'member', '/assets/leaders/v-t-balram.jpg', 9),
   ('Secretary (Finance Expenditure)', 'Finance Department', 'Director', 'office', '', 3),
   ('Special Secretary', 'Sports & Youth Affairs Department', 'Director', 'office', '', 4),
-  ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', 'Director', 'lead', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', 5),
+  ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', 'Director', 'lead', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', 2),
   ('Director', 'Industrial Training Department', 'Director', 'office', '', 6),
-  ('Director', 'Industries & Commerce', 'Director', 'office', '', 7),
+  ('Director', 'Industries & Commerce', 'Director', 'office', '', 5),
   ('Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', 'Director', 'lead', '/assets/leaders/g-dinesh-kumar-ifs.jpg', 8),
-  ('Shri. Dilip Chenoy', '20 Sunder Nagar, New Delhi – 110 003', 'Director', 'member', '/assets/leaders/dilip-chenoy.jpg', 9),
-  ('Chief Executive Officer (CEO)', 'Kerala Startup Mission', 'Director', 'office', '/assets/leaders/ceo-kerala-startup-mission.jpg', 10);
+  ('Shri. Dilip Chenoy', '20 Sunder Nagar, New Delhi – 110 003', 'Director', 'member', '/assets/leaders/dilip-chenoy.jpg', 10),
+  ('Chief Executive Officer (CEO)', 'Kerala Startup Mission', 'Director', 'office', '/assets/leaders/ceo-kerala-startup-mission.jpg', 7);
 
 insert into public.team_groups (id, name, sort) values
   (1, 'Leadership', 1),
@@ -134,14 +134,14 @@ insert into public.team_members (group_id, name, role, photo_url, sort) values
   (6, 'Shri. Ratheesh Kumar V', 'Driver', '', 42);
 
 insert into public.activities (icon, logo_url, title, description, url, sort) values
-  ('bank', '/assets/kase-logo.png', 'State Skill Development Mission & State Skill Secretariat', 'Nodal body for the convergence of all skill initiatives of the state.', '/about', 1),
-  ('shield', '', 'Accreditation of Training Providers', 'Courses of reputed institutions accredited through a high-level expert committee.', '/accredited-providers', 2),
+  ('bank', '/assets/kase-logo.png', 'State Skill Development Mission & State Skill Secretariat', 'Nodal body for the convergence of all skill initiatives of the state.', '/about', 2),
+  ('shield', '', 'Accreditation of Training Providers', 'Courses of reputed institutions accredited through a high-level expert committee.', '/accredited-providers', 5),
   ('star', '/assets/coe-logo.png', 'Establishment of Centres of Excellence', 'KASE builds the infrastructure; industry partners train, certify and place.', '/centres-of-excellence', 3),
-  ('trophy', '/assets/indiaskills-logo.png', 'IndiaSkills Kerala', 'IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.', '/indiaskills', 4),
-  ('book', '/assets/pmkvy-logo.png', 'Implementation of PMKVY', 'Facilitating the national flagship skilling scheme across Keralam.', '/pmkvy', 5),
-  ('case', '/assets/pm-internship-logo.png', 'Implementation of PMIS', 'The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.', '/pmis', 6),
-  ('globe', '', 'Skill India International Centre', 'Established by KASE and MSDE in Angamaly, the Skill India International Centre (SIIC) equips Keralam’s youth with industry and language skills for ethical overseas employment, initially focusing on Germany and the Gulf.', '/skill-india-international-centre', 7),
-  ('image', '/assets/ksid/ksid-logo.png', 'Kerala State Institute of Design (KSID)', 'Established in 2008 in Kollam with guidance from NID Ahmedabad, the Kerala State Institute of Design (KSID) is an AICTE-approved, KTU-affiliated premier design institute under KASE, Government of Keralam.', '/ksid', 8);
+  ('trophy', '/assets/indiaskills-logo.png', 'IndiaSkills Kerala', 'IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.', '/indiaskills', 6),
+  ('book', '/assets/pmkvy-logo.png', 'Implementation of PMKVY', 'Facilitating the national flagship skilling scheme across Keralam.', '/pmkvy', 7),
+  ('case', '/assets/pm-internship-logo.png', 'Implementation of PMIS', 'The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.', '/pmis', 8),
+  ('globe', '', 'Skill India International Centre', 'Established by KASE and MSDE in Angamaly, the Skill India International Centre (SIIC) equips Keralam’s youth with industry and language skills for ethical overseas employment, initially focusing on Germany and the Gulf.', '/skill-india-international-centre', 4),
+  ('image', '/assets/ksid/ksid-logo.png', 'Kerala State Institute of Design (KSID)', 'Established in 2008 in Kollam with guidance from NID Ahmedabad, the Kerala State Institute of Design (KSID) is an AICTE-approved, KTU-affiliated premier design institute under KASE, Government of Keralam.', '/ksid', 1);
 
 insert into public.centres (slug, name, tab_label, logo_url, location, card_summary, facts, body_html, cta_label, cta_url, sort, hero_url) values
   ('iiic', 'Indian Institute of Infrastructure and Construction (IIIC), Chavara', 'IIIC', '/assets/iiic-logo.png', 'Chavara, Kollam', 'Infrastructure & construction and tourism & hospitality training · Chavara, Kollam · In collaboration with ULCCS', array['Centre of Excellence of KASE','In collaboration with ULCCS','Infrastructure & Construction','Tourism & Hospitality']::text[], '<p>The Indian Institute of Infrastructure and Construction (IIIC), Chavara, is a Centre of Excellence established by Kerala Academy for Skills Excellence (KASE) in collaboration with the Uralungal Labour Contract Co-operative Society Ltd. (ULCCS), with the objective of developing a skilled and industry-ready workforce through specialised, industry-oriented skill development programmes.</p>
@@ -156,9 +156,7 @@ insert into public.centres (slug, name, tab_label, logo_url, location, card_summ
 
 insert into public.partners (name, note, logo_url, logo_framed, url, sort) values
   ('ULCCS Ltd.', 'Partner behind the Indian Institute of Infrastructure and Construction (IIIC), a KASE Centre of Excellence', '/assets/ulccs-logo.png', false, '', 1),
-  ('Eram Holdings', 'Group behind ESPOiR, a KASE Centre of Excellence at Angamaly', '/assets/eram-holdings-logo.png', false, '', 2),
-  ('Erfurt Chamber of Crafts', 'Germany', '/assets/ihk-erfurt-logo.png', false, '', 3),
-  ('Hessen State', 'Germany', '/assets/hesse-flag.png', true, '', 4);
+  ('Eram Holdings', 'Group behind ESPOiR, a KASE Centre of Excellence at Angamaly', '/assets/eram-holdings-logo.png', false, '', 2);
 
 insert into public.notifications (title, category, published_on, url, sort) values
   ('KASE invites sealed tenders for hiring of A/C cars', 'Tenders', null, '', 1);
