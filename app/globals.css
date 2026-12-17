@@ -819,3 +819,4 @@ body.scrolled .head-actions .lang small{display:none}
 .ksid-hero .hero-actions{margin-top:16px}
 .ksid-hero .crumbs{margin-bottom:12px}
 .coe-photo-hero.has-photo{min-height:clamp(240px,24vw,320px)}
+.head-actions .lang,.lang{padding-left:14px;padding-right:14px}
