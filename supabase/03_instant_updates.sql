@@ -36,7 +36,7 @@ declare t text;
 begin
   foreach t in array array['settings','pages','ticker_items','leaders','highlights','login_links','board_members',
     'team_groups','team_members','activities','centres','partners','providers','notifications','publications',
-    'content_blocks','stat_items','sector_stats','rti_officers','social_links']
+    'content_blocks','stat_items','sector_stats','rti_officers','social_links','gallery_items','blog_posts']
   loop
     execute format('drop trigger if exists refresh_site on public.%I', t);
     execute format('create trigger refresh_site after insert or update or delete on public.%I

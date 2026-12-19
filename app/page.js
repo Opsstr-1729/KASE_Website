@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { getContent } from '@/lib/content';
 import Icon, { Arrow } from '@/components/Icon';
 import SmartLink from '@/components/SmartLink';
-import Vmg from '@/components/Vmg';
 import Marquee from '@/components/Marquee';
 import { LeaderSlides } from '@/components/Slideshows';
 import { HomeBoard, AboutMore } from '@/components/Board';
@@ -33,8 +32,11 @@ export default async function Home() {
         </section>
       </div>
 
-      <section className="band tint vmg-band" aria-label="Vision, mission and goals">
-        <div className="wrap"><Vmg vmg={c.settings.vmg} prefix="home" /></div>
+      <section className="band tint" aria-labelledby="board-h">
+        <div className="wrap">
+          <div className="sec-head" data-reveal=""><div><h2 id="board-h">Board of Directors</h2>{ledes.board && <p>{ledes.board}</p>}</div><Link className="link-arrow" href="/board">Board page <Arrow /></Link></div>
+          <HomeBoard board={c.board} />
+        </div>
       </section>
 
       <section className="band" aria-labelledby="coe-h">
@@ -74,21 +76,14 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="band" aria-labelledby="board-h">
+      <section className="band" aria-labelledby="atp-h">
         <div className="wrap">
-          <div className="sec-head" data-reveal=""><div><h2 id="board-h">Board of Directors</h2>{ledes.board && <p>{ledes.board}</p>}</div><Link className="link-arrow" href="/board">Board page <Arrow /></Link></div>
-          <HomeBoard board={c.board} />
-        </div>
-      </section>
-
-      <section className="band tint" aria-labelledby="atp-h">
-        <div className="wrap">
-          <div className="sec-head" data-reveal=""><div><h2 id="atp-h">Our Accredited Training Providers</h2></div><Link className="link-arrow" href="/accredited-providers">View all training providers <Arrow /></Link></div>
+          <div className="sec-head" data-reveal=""><div><h2 id="atp-h">Our Accredited Partners</h2></div><Link className="link-arrow" href="/accredited-providers">View all training providers <Arrow /></Link></div>
           <div data-reveal="">
             {c.providers.length ? (
               <div className="logo-wall">
                 {c.providers.map((p) => (
-                  <SmartLink key={p.id} className="card" href={p.url || '/accredited-providers'} title={p.name}><img src={p.logo_url} alt={p.name} loading="lazy" /></SmartLink>
+                  <SmartLink key={p.id} className={`card${p.logo_url ? '' : ' name-tile'}`} href={p.url || '/accredited-providers'} title={p.name}>{p.logo_url ? <img src={p.logo_url} alt={p.name} loading="lazy" /> : <span>{p.name}</span>}</SmartLink>
                 ))}
               </div>
             ) : <div className="empty"><Icon name="shield" size={36} /><strong>Accredited training providers will be listed here soon.</strong></div>}
@@ -96,12 +91,31 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="band" aria-labelledby="mou-h">
+      <section className="band tint" aria-labelledby="mou-h">
         <div className="wrap">
           <div className="sec-head" data-reveal=""><div><h2 id="mou-h">Our MoU Partners</h2></div></div>
-          <Marquee partners={c.partners} />
+          <Marquee partners={c.partners.filter((p) => (p.kind || 'mou') === 'mou')} />
         </div>
       </section>
+      {c.partners.some((p) => p.kind === 'consulting') && (
+        <section className="band" aria-labelledby="cons-h">
+          <div className="wrap">
+            <div className="sec-head" data-reveal=""><div><h2 id="cons-h">Our Consulting Partners</h2></div></div>
+            <div className="consult-grid" data-reveal="">
+              {c.partners.filter((p) => p.kind === 'consulting').map((p) => {
+                const inner = (
+                  <>
+                    <span className="consult-logo">{p.logo_url ? <img src={p.logo_url} alt="" loading="lazy" /> : <span className="consult-ph">{p.name}</span>}</span>
+                    <strong>{p.name}</strong>
+                    {p.note && <small>{p.note}</small>}
+                  </>
+                );
+                return p.url ? <a key={p.id} className="card consult" href={p.url} {...extProps(p.url)}>{inner}</a> : <div key={p.id} className="card consult">{inner}</div>;
+              })}
+            </div>
+          </div>
+        </section>
+      )}
     </section>
   );
 }

@@ -217,7 +217,7 @@
     {
       "slug": "accredited-providers",
       "title": "Accredited Training Providers",
-      "parent": "Accredited Training Providers & Affiliated Courses",
+      "parent": "Training Providers & Affiliated Courses",
       "intro": "",
       "coming_soon": true,
       "soon_text": "The list of KASE-accredited training providers will be published here.",
@@ -226,7 +226,7 @@
     {
       "slug": "affiliated-courses",
       "title": "Affiliated Courses",
-      "parent": "Accredited Training Providers & Affiliated Courses",
+      "parent": "Training Providers & Affiliated Courses",
       "intro": "",
       "coming_soon": true,
       "soon_text": "Details of courses affiliated with KASE will be published here.",
@@ -254,18 +254,18 @@
       "slug": "blog",
       "title": "Our Blog",
       "parent": "",
-      "intro": "",
-      "coming_soon": true,
-      "soon_text": "Stories and updates from KASE will be published here.",
+      "intro": "Selected articles from KASE Chronicle, the newsletter of the State Skill Development Mission.",
+      "coming_soon": false,
+      "soon_text": "",
       "sort": 14
     },
     {
       "slug": "gallery",
       "title": "Gallery",
       "parent": "",
-      "intro": "",
-      "coming_soon": true,
-      "soon_text": "Photos and videos from KASE events and programmes will be published here.",
+      "intro": "Photos and videos from KASE events and programmes, most recent first.",
+      "coming_soon": false,
+      "soon_text": "",
       "sort": 15
     },
     {
@@ -294,6 +294,42 @@
       "coming_soon": false,
       "soon_text": "",
       "sort": 18
+    },
+    {
+      "slug": "dsdc",
+      "title": "District Skill Development Centres (DSDCs)",
+      "parent": "",
+      "intro": "District-level hubs of KASE that connect students, job seekers, training institutions, Government departments and industries.",
+      "coming_soon": false,
+      "soon_text": "",
+      "sort": 19
+    },
+    {
+      "slug": "jobs",
+      "title": "Jobs & vacancies",
+      "parent": "",
+      "intro": "Official portals for jobs, apprenticeships and overseas employment.",
+      "coming_soon": false,
+      "soon_text": "",
+      "sort": 20
+    },
+    {
+      "slug": "e-learning",
+      "title": "E-Learning",
+      "parent": "",
+      "intro": "Free and open online learning through KASE's partner portals.",
+      "coming_soon": false,
+      "soon_text": "",
+      "sort": 21
+    },
+    {
+      "slug": "rti",
+      "title": "RTI & statutory disclosures",
+      "parent": "",
+      "intro": "Right to Information Act, 2005 – officers, disclosures and statutory documents of KASE.",
+      "coming_soon": false,
+      "soon_text": "",
+      "sort": 22
     }
   ],
   "ticker_items": [
@@ -809,20 +845,20 @@
   ],
   "activities": [
     {
+      "icon": "image",
+      "logo_url": "/assets/ksid/ksid-logo.png",
+      "title": "Kerala State Institute of Design (KSID)",
+      "description": "Established in 2008 in Kollam with guidance from NID Ahmedabad, the Kerala State Institute of Design (KSID) is an AICTE-approved, KTU-affiliated premier design institute under KASE, Government of Keralam.",
+      "url": "/ksid",
+      "sort": 1
+    },
+    {
       "icon": "bank",
       "logo_url": "/assets/kase-logo.png",
       "title": "State Skill Development Mission & State Skill Secretariat",
       "description": "Nodal body for the convergence of all skill initiatives of the state.",
       "url": "/about",
       "sort": 2
-    },
-    {
-      "icon": "shield",
-      "logo_url": "",
-      "title": "Accreditation of Training Providers",
-      "description": "Courses of reputed institutions accredited through a high-level expert committee.",
-      "url": "/accredited-providers",
-      "sort": 5
     },
     {
       "icon": "star",
@@ -833,28 +869,12 @@
       "sort": 3
     },
     {
-      "icon": "trophy",
-      "logo_url": "/assets/indiaskills-logo.png",
-      "title": "IndiaSkills Kerala",
-      "description": "IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.",
-      "url": "/indiaskills",
-      "sort": 6
-    },
-    {
-      "icon": "book",
-      "logo_url": "/assets/pmkvy-logo.png",
-      "title": "Implementation of PMKVY",
-      "description": "Facilitating the national flagship skilling scheme across Keralam.",
-      "url": "/pmkvy",
-      "sort": 7
-    },
-    {
-      "icon": "case",
-      "logo_url": "/assets/pm-internship-logo.png",
-      "title": "Implementation of PMIS",
-      "description": "The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.",
-      "url": "/pmis",
-      "sort": 8
+      "title": "District Skill Development Centres (DSDCs)",
+      "icon": "pin",
+      "logo_url": "",
+      "url": "/dsdc",
+      "description": "Six district-level hubs connecting students, job seekers, training institutions, departments and industry.",
+      "sort": 4
     },
     {
       "icon": "globe",
@@ -862,15 +882,47 @@
       "title": "Skill India International Centre",
       "description": "Established by KASE and MSDE in Angamaly, the Skill India International Centre (SIIC) equips Keralam’s youth with industry and language skills for ethical overseas employment, initially focusing on Germany and the Gulf.",
       "url": "/skill-india-international-centre",
-      "sort": 4
+      "sort": 5
     },
     {
-      "icon": "image",
-      "logo_url": "/assets/ksid/ksid-logo.png",
-      "title": "Kerala State Institute of Design (KSID)",
-      "description": "Established in 2008 in Kollam with guidance from NID Ahmedabad, the Kerala State Institute of Design (KSID) is an AICTE-approved, KTU-affiliated premier design institute under KASE, Government of Keralam.",
-      "url": "/ksid",
-      "sort": 1
+      "icon": "shield",
+      "logo_url": "",
+      "title": "Accreditation of Training Providers",
+      "description": "Courses of reputed institutions accredited through a high-level expert committee.",
+      "url": "/accredited-providers",
+      "sort": 6
+    },
+    {
+      "icon": "trophy",
+      "logo_url": "/assets/indiaskills-logo.png",
+      "title": "IndiaSkills Kerala",
+      "description": "IndiaSkills is India’s national skill competition that identifies, nurtures and showcases skilled talent through competitive skill assessments, promoting excellence and preparing youth for national and international skill championships.",
+      "url": "/indiaskills",
+      "sort": 7
+    },
+    {
+      "icon": "book",
+      "logo_url": "/assets/pmkvy-logo.png",
+      "title": "Implementation of PMKVY",
+      "description": "Facilitating the national flagship skilling scheme across Keralam.",
+      "url": "/pmkvy",
+      "sort": 8
+    },
+    {
+      "icon": "case",
+      "logo_url": "/assets/pm-internship-logo.png",
+      "title": "Implementation of PMIS",
+      "description": "The Prime Minister Internship Scheme (PMIS) is a Government of India program that provides paid, real-world internships at top Indian companies to help youth gain practical work experience and improve employability.",
+      "url": "/pmis",
+      "sort": 9
+    },
+    {
+      "title": "NAPS – Apprenticeship training",
+      "icon": "case",
+      "logo_url": "",
+      "url": "https://www.apprenticeshipindia.gov.in",
+      "description": "Promoting apprenticeship training under the National Apprenticeship Promotion Scheme (NAPS-2), with partial stipend support for apprentices.",
+      "sort": 10
     }
   ],
   "centres": [
@@ -920,7 +972,8 @@
       "logo_url": "/assets/ulccs-logo.png",
       "logo_framed": false,
       "url": "",
-      "sort": 1
+      "sort": 1,
+      "kind": "mou"
     },
     {
       "name": "Eram Holdings",
@@ -928,10 +981,27 @@
       "logo_url": "/assets/eram-holdings-logo.png",
       "logo_framed": false,
       "url": "",
-      "sort": 2
+      "sort": 2,
+      "kind": "mou"
+    },
+    {
+      "name": "CA & CA Gulf",
+      "note": "",
+      "logo_url": "",
+      "logo_framed": false,
+      "url": "",
+      "sort": 10,
+      "kind": "consulting"
     }
   ],
-  "providers": [],
+  "providers": [
+    {
+      "name": "Tally Education",
+      "logo_url": "",
+      "url": "",
+      "sort": 1
+    }
+  ],
   "notifications": [
     {
       "title": "KASE invites sealed tenders for hiring of A/C cars",
@@ -946,42 +1016,12 @@
     {
       "badge": "",
       "is_open": false,
-      "title": "Why KASE",
+      "title": "",
       "page": "about",
       "section": "why",
       "kind": "text",
       "body_html": "<p>With the objective of skilling the young workforce of Keralam and elevating their skills to global standards for employment in India and abroad, the Government of Keralam has set up Kerala Academy for Skills Excellence (KASE), a non-profit company, as the nodal agency for facilitating and coordinating various skill development initiatives of the state.</p>\n<p>It is incorporated to pursue its main objectives to promote, establish, set up, monitor, govern and regulate institutions and academies for skills excellence for the development of core employability skills, competency standards, and for promoting technology that meets the demands of various industries globally. KASE is designated as the State Skill Development Mission as per G.O.(Rt) No.1501/16/LBR dated 02.12.2016, to function as the nodal body for the convergence of all skill initiatives of the state.</p>\n<p>Considering the peculiar demographic characteristics of the state of Keralam, unique skilling models have been adopted by KASE with industry tie-ups and placement linkages, and various such skill development programmes initiated by KASE are under implementation. These programmes stand out from the skill development initiatives in other states in India.</p>\n<p>Kerala Academy for Skills Excellence (KASE), the State Skill Development Mission of Government of Keralam, under the Department of Labour and Skills, is implementing various skill development initiatives in Keralam to help develop an industry-ready workforce.</p>",
       "sort": 1
-    },
-    {
-      "badge": "",
-      "is_open": true,
-      "title": "Skills excellence and accreditation",
-      "page": "about",
-      "section": "what",
-      "kind": "accordion",
-      "body_html": "<p>We promote, establish, set up, monitor, govern and regulate institutions and academies for skills excellence for the development of core employability skills, competency standards and for promoting technology that meets the demands of various industries, globally. KASE also provides accreditation to the courses conducted by various skill training institutions, subject to adherence to accreditation conditions, through a high-level committee of experts constituted for the purpose.</p>",
-      "sort": 2
-    },
-    {
-      "badge": "",
-      "is_open": false,
-      "title": "Centres of Excellence (CoE)",
-      "page": "about",
-      "section": "what",
-      "kind": "accordion",
-      "body_html": "<p>KASE sets up Centres of Excellence in various sectors. In all such models, KASE provides the basic shell infrastructure, whereas the training, certification and placement – including overseas placement – is the mandate of the industrial partner, as per the standards laid out by KASE. The course curriculum and certification is supervised by an independent academic council. Other skill development initiatives from KASE include Kaushal Kendras, Employability Centres, Career Development Centres, Pradhan Mantri Kaushal Vikas Yojana, etc.</p><p><a class=\"link-arrow\" href=\"/centres-of-excellence\">See our Centres of Excellence <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
-      "sort": 3
-    },
-    {
-      "badge": "",
-      "is_open": false,
-      "title": "Accreditation for training institutions",
-      "page": "about",
-      "section": "what",
-      "kind": "accordion",
-      "body_html": "<p>Reputed skill training institutions can associate with KASE in getting their specific courses accredited, so as to enhance reach and acceptance in gaining the finest candidates. The public gains more confidence in the services of accredited institutions when they know standards are monitored and enforced. The KASE symbol is a means of identifying institutions that uphold and sustain high standards.</p><p><a class=\"link-arrow\" href=\"/partner\">Enquire about accreditation <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
-      "sort": 4
     },
     {
       "badge": "",
@@ -2262,6 +2302,446 @@
       "body_html": "Cyril Mathew",
       "is_open": false,
       "sort": 10
+    },
+    {
+      "page": "about",
+      "section": "what",
+      "kind": "accordion",
+      "title": "State Skill Development Mission and convergence",
+      "badge": "",
+      "body_html": "<p>As the State Skill Development Mission and State Skill Secretariat, KASE brings the skill initiatives of different departments under one umbrella and coordinates their delivery across the state. At district level, this work is carried out through KASE's District Skill Development Centres (DSDCs).</p><p><a class=\"link-arrow\" href=\"/dsdc\">About our DSDCs <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "about",
+      "section": "what",
+      "kind": "accordion",
+      "title": "Accreditation of training providers and courses",
+      "badge": "",
+      "body_html": "<p>KASE accredits courses run by reputed skill training institutions, subject to adherence to accreditation conditions, through a high-level committee of experts. Accreditation helps institutions reach more learners, and the KASE mark tells the public that an institution upholds and sustains high standards.</p><p><a class=\"link-arrow\" href=\"/partner\">Enquire about accreditation <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "about",
+      "section": "what",
+      "kind": "accordion",
+      "title": "Centres of Excellence",
+      "badge": "",
+      "body_html": "<p>KASE sets up Centres of Excellence in various sectors. KASE provides the basic shell infrastructure, while training, certification and placement – including overseas placement – are delivered by the industrial partner to the standards laid down by KASE, with the curriculum and certification supervised by an independent academic council.</p><p><a class=\"link-arrow\" href=\"/centres-of-excellence\">See our Centres of Excellence <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "about",
+      "section": "what",
+      "kind": "accordion",
+      "title": "National schemes: PMKVY, PMIS and apprenticeships",
+      "badge": "",
+      "body_html": "<p>KASE implements national skilling and employability schemes in Keralam: the Pradhan Mantri Kaushal Vikas Yojana (PMKVY), the flagship short-term skilling scheme; the Prime Minister Internship Scheme (PMIS), which offers paid internships at leading companies; and apprenticeship training under the National Apprenticeship Promotion Scheme (NAPS).</p><p><a class=\"link-arrow\" href=\"/pmkvy\">PMKVY <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a> &nbsp; <a class=\"link-arrow\" href=\"/pmis\">PMIS <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "about",
+      "section": "what",
+      "kind": "accordion",
+      "title": "International skilling and competitions",
+      "badge": "",
+      "body_html": "<p>The Skill India International Centre (SIIC) at Angamaly, set up by KASE and MSDE, prepares youth with industry and language skills for ethical overseas employment. KASE also leads IndiaSkills competitions in Keralam, the pathway to WorldSkills.</p><p><a class=\"link-arrow\" href=\"/skill-india-international-centre\">Skill India International Centre <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a> &nbsp; <a class=\"link-arrow\" href=\"/indiaskills\">IndiaSkills <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "about",
+      "section": "what",
+      "kind": "accordion",
+      "title": "Design education",
+      "badge": "",
+      "body_html": "<p>The Kerala State Institute of Design (KSID), Kollam – established in 2008 with guidance from NID Ahmedabad – is a unit of KASE offering AICTE-approved, KTU-affiliated design education.</p><p><a class=\"link-arrow\" href=\"/ksid\">About KSID <svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 8h10M9 4l4 4-4 4\"/></svg></a></p>",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "dsdc",
+      "section": "about",
+      "kind": "text",
+      "title": "About DSDCs",
+      "badge": "",
+      "body_html": "<p>District Skill Development Centres (DSDCs), functioning under the Kerala Academy for Skills Excellence (KASE), the State Skill Development Mission under the Department of Labour and Skills, Government of Keralam, serve as district-level hubs for coordinating and facilitating skill development activities.</p><p>Initially established as Kaushal Kendras in 2015, the centres were envisioned to extend quality skill training, career guidance and employment-related services to the public, particularly in rural areas. They have since evolved into decentralised implementation and coordination centres of KASE, functioning as one-stop platforms connecting students, job seekers, training institutions, Government departments and industries.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "dsdc",
+      "section": "glance",
+      "kind": "stat",
+      "title": "6",
+      "badge": "",
+      "body_html": "District Skill Development Centres across Keralam",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "dsdc",
+      "section": "glance",
+      "kind": "stat",
+      "title": "2015",
+      "badge": "",
+      "body_html": "First centres set up, as Kaushal Kendras",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "dsdc",
+      "section": "glance",
+      "kind": "stat",
+      "title": "5",
+      "badge": "",
+      "body_html": "Key industry and institutional collaborations",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "dsdc",
+      "section": "activities",
+      "kind": "item",
+      "title": "Facilitating skill training programmes based on local industry requirements and emerging employment opportunities.",
+      "badge": "",
+      "body_html": "",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "dsdc",
+      "section": "activities",
+      "kind": "item",
+      "title": "Mobilising youth and job seekers for various State and Central Government skill development schemes.",
+      "badge": "",
+      "body_html": "",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "dsdc",
+      "section": "activities",
+      "kind": "item",
+      "title": "Coordinating with industries, training partners and educational institutions to facilitate industry-oriented training and placements.",
+      "badge": "",
+      "body_html": "",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "dsdc",
+      "section": "activities",
+      "kind": "item",
+      "title": "Supporting district-level skill gap identification and preparation of District Skill Development Plans (DSDPs).",
+      "badge": "",
+      "body_html": "",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "dsdc",
+      "section": "activities",
+      "kind": "item",
+      "title": "Organising awareness programmes, workshops and other skill development initiatives.",
+      "badge": "",
+      "body_html": "",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "dsdc",
+      "section": "partners",
+      "kind": "text",
+      "title": "Industry partnerships",
+      "badge": "",
+      "body_html": "<p>KASE facilitates industry partnerships and institutional collaborations through DSDCs to ensure that training programmes remain relevant to industry requirements and emerging employment opportunities. Some of the key collaborations include:</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "dsdc",
+      "section": "partners",
+      "kind": "partner",
+      "title": "Adani Skill Development Centre",
+      "badge": "",
+      "body_html": "Port and logistics-related training, including Lasher and Warehouse Management programmes, through DSDC Thiruvananthapuram.",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "dsdc",
+      "section": "partners",
+      "kind": "partner",
+      "title": "Ernst &amp; Young – Edunet Foundation",
+      "badge": "",
+      "body_html": "Industry-oriented Full Stack Development training under the Next Generation Employability Programme for candidates with a Computer Science/IT background.",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "dsdc",
+      "section": "partners",
+      "kind": "partner",
+      "title": "Schwing Stetter India",
+      "badge": "",
+      "body_html": "Skill development in infrastructure equipment operations, through an MoU signed in July 2025.",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "dsdc",
+      "section": "partners",
+      "kind": "partner",
+      "title": "NIELIT Calicut",
+      "badge": "",
+      "body_html": "Digital literacy and computer education programmes through DSDCs.",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "dsdc",
+      "section": "partners",
+      "kind": "partner",
+      "title": "SGBS Unnati Foundation",
+      "badge": "",
+      "body_html": "The UNXT programme to improve English communication skills and employability.",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "dsdc",
+      "section": "network",
+      "kind": "centre",
+      "title": "Kollam",
+      "badge": "2015",
+      "body_html": "Chavara",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "dsdc",
+      "section": "network",
+      "kind": "centre",
+      "title": "Palakkad",
+      "badge": "2015",
+      "body_html": "Koottanad",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "dsdc",
+      "section": "network",
+      "kind": "centre",
+      "title": "Kozhikode",
+      "badge": "2015",
+      "body_html": "Palayam",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "dsdc",
+      "section": "network",
+      "kind": "centre",
+      "title": "Kasaragod",
+      "badge": "2022",
+      "body_html": "Kundamkuzhi",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "dsdc",
+      "section": "network",
+      "kind": "centre",
+      "title": "Thiruvananthapuram",
+      "badge": "2024",
+      "body_html": "Pappanamcode",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "dsdc",
+      "section": "network",
+      "kind": "centre",
+      "title": "Pathanamthitta",
+      "badge": "2024",
+      "body_html": "Konni",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "jobs",
+      "section": "intro",
+      "kind": "text",
+      "title": "",
+      "badge": "",
+      "body_html": "<p>Looking for a job, apprenticeship or overseas opportunity? Use the official portals below to search and apply. KASE does not collect job applications or registrations on this website – each link opens the portal of the department or agency concerned.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "jobs",
+      "section": "portals",
+      "kind": "portal",
+      "title": "e-Employment Exchange, Keralam",
+      "badge": "https://www.eemployment.kerala.gov.in",
+      "body_html": "Employment Department, Government of Keralam – register, renew and find vacancies notified through employment exchanges.",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "jobs",
+      "section": "portals",
+      "kind": "portal",
+      "title": "National Career Service (NCS)",
+      "badge": "https://www.ncs.gov.in",
+      "body_html": "Ministry of Labour &amp; Employment, Government of India – national portal for jobs, job fairs and career counselling.",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "jobs",
+      "section": "portals",
+      "kind": "portal",
+      "title": "Kerala Public Service Commission",
+      "badge": "https://www.keralapsc.gov.in",
+      "body_html": "Apply for Government of Keralam posts notified by the Kerala PSC.",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "jobs",
+      "section": "portals",
+      "kind": "portal",
+      "title": "ODEPC – overseas jobs",
+      "badge": "https://odepc.kerala.gov.in",
+      "body_html": "Overseas Development and Employment Promotion Consultants, the Government of Keralam's overseas recruitment agency.",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "jobs",
+      "section": "portals",
+      "kind": "portal",
+      "title": "Apprenticeship India",
+      "badge": "https://www.apprenticeshipindia.gov.in",
+      "body_html": "Find and apply for apprenticeships with stipend under the National Apprenticeship Promotion Scheme (NAPS).",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "e-learning",
+      "section": "intro",
+      "kind": "text",
+      "title": "",
+      "badge": "",
+      "body_html": "<p>Learn online, at your own pace, through KASE's e-learning partners. Each link takes you straight to the partner's own learning portal – you do not need to register on the KASE website.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "e-learning",
+      "section": "portals",
+      "kind": "portal",
+      "title": "Oracle MyLearn",
+      "badge": "https://mylearn.oracle.com",
+      "body_html": "Oracle University's digital learning platform, with courses and learning paths in cloud infrastructure, AI, data and other Oracle technologies.",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "e-learning",
+      "section": "portals",
+      "kind": "portal",
+      "title": "Geeta Mittal Foundation",
+      "badge": "",
+      "body_html": "Online learning programmes offered through the Geeta Mittal Foundation.",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "rti",
+      "section": "intro",
+      "kind": "text",
+      "title": "",
+      "badge": "",
+      "body_html": "<p>KASE publishes the information below under the Right to Information Act, 2005. To request information, write to the Public Information Officer; appeals go to the Appellate Authority.</p>",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Right to Information Act, 2005",
+      "badge": "https://rti.gov.in/rti-act.pdf",
+      "body_html": "Full text of the Act.",
+      "is_open": false,
+      "sort": 1
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Proactive disclosures – Section 4(1)(b)",
+      "badge": "",
+      "body_html": "Particulars of organisation, functions and duties, powers of officers, norms, rules and records held.",
+      "is_open": false,
+      "sort": 2
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Memorandum of Association (MoA)",
+      "badge": "",
+      "body_html": "KASE's Memorandum of Association.",
+      "is_open": false,
+      "sort": 3
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Articles of Association (AoA)",
+      "badge": "",
+      "body_html": "KASE's Articles of Association.",
+      "is_open": false,
+      "sort": 4
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Annual reports",
+      "badge": "/reports",
+      "body_html": "KASE annual reports.",
+      "is_open": false,
+      "sort": 5
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Board of Directors",
+      "badge": "/board",
+      "body_html": "Composition of the Board.",
+      "is_open": false,
+      "sort": 6
+    },
+    {
+      "page": "rti",
+      "section": "docs",
+      "kind": "doc",
+      "title": "Officers and staff",
+      "badge": "/team",
+      "body_html": "Directory of KASE officers and staff.",
+      "is_open": false,
+      "sort": 7
     }
   ],
   "stat_items": [
@@ -2532,5 +3012,18 @@
       "url": "https://www.linkedin.com/company/kerala-academy-for-skills-excellence-kase/",
       "sort": 5
     }
-  ]
+  ],
+  "gallery_items": [
+    {
+      "title": "Letter of Intent (LoI) Exchanged Between KASE and Deutsche Bahn AG",
+      "description": "KASE and Deutsche Bahn AG formalized their collaboration through the exchange of a Letter of Intent (LoI) to strengthen international skill development initiatives.",
+      "event_date": null,
+      "kind": "photo",
+      "media_url": "/assets/highlights/kase-deutsche-bahn-loi-signing.jpg",
+      "thumb_url": "",
+      "alt": "KASE and Deutsche Bahn AG representatives exchanging the signed Letter of Intent, with delegates from both sides",
+      "sort": 1
+    }
+  ],
+  "blog_posts": []
 }

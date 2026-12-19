@@ -21,9 +21,7 @@ export default function Footer({ contact, rti = [], rtiLink, social = [] }) {
                 ) : <div className="name tbd">Details to be added</div>}
               </div>
             ))}
-            {rtiLink
-              ? <SmartLink href={rtiLink}>RTI Act 2005 – disclosures and forms</SmartLink>
-              : <span className="tbd">RTI Act 2005 – disclosures and forms (link to be added)</span>}
+            <SmartLink href={rtiLink || '/rti'}>RTI Act 2005 – disclosures and statutory documents</SmartLink>
           </div>
         </section>
         <section className="foot-col" aria-labelledby="loc-h">

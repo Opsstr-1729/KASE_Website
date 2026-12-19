@@ -11,9 +11,10 @@ const NAV = [
     { href: '/about', label: 'About KASE' }, { href: '/board', label: 'Our Board of Directors' }, { href: '/team', label: 'Our Team' } ] },
   { label: 'Our Centres of Excellence', id: 'coe', cls: 'two coe', centres: true }, // items filled from the database
   { href: '/skill-india-international-centre', label: 'Skill India International Centre', cls: 'two' },
-  { label: 'Accredited Training Providers & Affiliated Courses', id: 'atp', cls: 'wide', items: [
+  { label: 'Training Providers & Affiliated Courses', id: 'atp', cls: 'wide', items: [
     { href: '/accredited-providers', label: 'Accredited Training Providers' }, { href: '/affiliated-courses', label: 'Affiliated Courses' } ] },
   { href: '/ksid', label: 'KSID' },
+  { href: '/dsdc', label: 'DSDCs' },
   { href: '/indiaskills', label: 'IndiaSkills' },
   { href: '/pmkvy', label: 'PMKVY' },
   { href: '/pmis', label: 'PMIS' },
@@ -23,8 +24,11 @@ const NAV = [
     { href: '/newsletter', label: 'Newsletter' }, { href: '/reports', label: 'Reports' } ] },
   { href: '/blog', label: 'Our Blog' },
   { href: '/gallery', label: 'Gallery' },
-  // Shown only in the phone/tablet menu – on larger screens the "Partner with us" button covers it.
+  // Shown only in the phone/tablet menu – on larger screens the top bar links and buttons cover them.
   { href: '/partner', label: 'Partner Us', mobileOnly: true },
+  { href: '/e-learning', label: 'E-Learning', mobileOnly: true },
+  { href: '/jobs', label: 'Jobs', mobileOnly: true },
+  { href: '/rti', label: 'RTI', mobileOnly: true },
 ];
 
 export default function Header({ contact, centres = [] }) {
@@ -87,9 +91,14 @@ export default function Header({ contact, centres = [] }) {
               {contact && (
                 <div className="head-contact"><span>{contact.phone}</span><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
               )}
+              <nav className="util-links" aria-label="Quick links">
+                <Link href="/jobs" className={isCurrent('/jobs') ? 'current' : undefined} aria-current={isCurrent('/jobs') ? 'page' : undefined}>Jobs</Link>
+                <Link href="/rti" className={isCurrent('/rti') ? 'current' : undefined} aria-current={isCurrent('/rti') ? 'page' : undefined}>RTI</Link>
+              </nav>
               <button className="lang lang-top" type="button" onClick={() => toast('Malayalam version coming soon · മലയാളം പതിപ്പ് ഉടൻ')}>
                 <span className="ml" lang="ml">മലയാളം</span>
               </button>
+              <Link className={`btn ghost${isCurrent('/e-learning') ? ' is-current' : ''}`} href="/e-learning" aria-current={isCurrent('/e-learning') ? 'page' : undefined}>E-Learning</Link>
               <Link className={`btn${isCurrent('/partner') ? ' is-current' : ''}`} href="/partner" aria-current={isCurrent('/partner') ? 'page' : undefined}>Partner with us <Arrow size={16} className="arr" /></Link>
             </div>
             <button ref={toggle} className="menu-toggle" type="button" aria-label={menu ? 'Close menu' : 'Open menu'}

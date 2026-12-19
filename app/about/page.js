@@ -1,7 +1,6 @@
 import { getContent, blocksFor, pageMeta } from '@/lib/content';
 import PageHero, { Html } from '@/components/PageHero';
 import { Chevron } from '@/components/Icon';
-import Vmg from '@/components/Vmg';
 
 export const revalidate = 300;
 export async function generateMetadata() {
@@ -36,7 +35,6 @@ export default async function AboutPage() {
             ))}
           </section>
         )}
-        <Vmg vmg={c.settings.vmg} prefix="about" aria-label="Vision, mission and goal" />
       </div>
     </section>
   );

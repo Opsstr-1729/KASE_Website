@@ -14,7 +14,7 @@ def lit(v):
 
 order = ['settings','pages','ticker_items','leaders','highlights','login_links','board_members','team_groups',
          'team_members','activities','centres','partners','providers','notifications','publications',
-         'content_blocks','stat_items','sector_stats','rti_officers','social_links']
+         'content_blocks','stat_items','sector_stats','rti_officers','social_links','gallery_items','blog_posts']
 out = ["-- KASE website – starting content (generated from seed-data.json).",
        "-- Run ONCE after 01_schema.sql. Re-running REPLACES all website content (enquiries are kept).",
        "begin;",
