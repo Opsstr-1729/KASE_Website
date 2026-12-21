@@ -2699,8 +2699,8 @@
       "section": "docs",
       "kind": "doc",
       "title": "Memorandum of Association (MoA)",
-      "badge": "",
-      "body_html": "KASE's Memorandum of Association.",
+      "badge": "/assets/docs/kase-moa.pdf",
+      "body_html": "Memorandum of Association of Kerala Academy for Skills Excellence – scanned copy (PDF, 8 pages, 3.3 MB).",
       "is_open": false,
       "sort": 3
     },
@@ -2709,8 +2709,8 @@
       "section": "docs",
       "kind": "doc",
       "title": "Articles of Association (AoA)",
-      "badge": "",
-      "body_html": "KASE's Articles of Association.",
+      "badge": "/assets/docs/kase-aoa.pdf",
+      "body_html": "Articles of Association of Kerala Academy for Skills Excellence, as amended at the Extraordinary General Meeting of 22 June 2016 – scanned copy (PDF, 13 pages, 5.4 MB).",
       "is_open": false,
       "sort": 4
     },

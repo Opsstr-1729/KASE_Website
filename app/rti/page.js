@@ -38,12 +38,12 @@ export default async function RtiPage() {
           <h2 id="rti-docs-h">Disclosures and statutory documents</h2>
           <ul className="doc-rows">
             {docs.map((d) => {
-              const ext = /^https?:/.test(d.badge || '');
+              const ext = /^https?:|\.pdf$/i.test(d.badge || ''); const pdf = /\.pdf$/i.test(d.badge || '');
               const body = <><Icon name="doc" size={22} /><span><strong>{d.title}</strong><small>{d.body_html}</small></span></>;
               return (
                 <li key={d.id}>
                   {!d.badge ? <div className="doc-row pending">{body}<em>To be published</em></div>
-                    : ext ? <a className="doc-row" href={d.badge} target="_blank" rel="noopener noreferrer">{body}<em>Open ↗<span className="sr-only"> (opens in a new tab)</span></em></a>
+                    : ext ? <a className="doc-row" href={d.badge} target="_blank" rel="noopener noreferrer">{body}<em>{pdf ? 'Open PDF' : 'Open'} ↗<span className="sr-only"> (opens in a new tab)</span></em></a>
                       : <Link className="doc-row" href={d.badge}>{body}<em>View →</em></Link>}
                 </li>
               );

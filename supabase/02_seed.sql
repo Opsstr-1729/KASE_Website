@@ -425,8 +425,8 @@ insert into public.content_blocks (badge, is_open, title, page, section, kind, b
   ('', false, '', 'rti', 'intro', 'text', '<p>KASE publishes the information below under the Right to Information Act, 2005. To request information, write to the Public Information Officer; appeals go to the Appellate Authority.</p>', 1),
   ('https://rti.gov.in/rti-act.pdf', false, 'Right to Information Act, 2005', 'rti', 'docs', 'doc', 'Full text of the Act.', 1),
   ('', false, 'Proactive disclosures – Section 4(1)(b)', 'rti', 'docs', 'doc', 'Particulars of organisation, functions and duties, powers of officers, norms, rules and records held.', 2),
-  ('', false, 'Memorandum of Association (MoA)', 'rti', 'docs', 'doc', 'KASE''s Memorandum of Association.', 3),
-  ('', false, 'Articles of Association (AoA)', 'rti', 'docs', 'doc', 'KASE''s Articles of Association.', 4),
+  ('/assets/docs/kase-moa.pdf', false, 'Memorandum of Association (MoA)', 'rti', 'docs', 'doc', 'Memorandum of Association of Kerala Academy for Skills Excellence – scanned copy (PDF, 8 pages, 3.3 MB).', 3),
+  ('/assets/docs/kase-aoa.pdf', false, 'Articles of Association (AoA)', 'rti', 'docs', 'doc', 'Articles of Association of Kerala Academy for Skills Excellence, as amended at the Extraordinary General Meeting of 22 June 2016 – scanned copy (PDF, 13 pages, 5.4 MB).', 4),
   ('/reports', false, 'Annual reports', 'rti', 'docs', 'doc', 'KASE annual reports.', 5),
   ('/board', false, 'Board of Directors', 'rti', 'docs', 'doc', 'Composition of the Board.', 6),
   ('/team', false, 'Officers and staff', 'rti', 'docs', 'doc', 'Directory of KASE officers and staff.', 7);
