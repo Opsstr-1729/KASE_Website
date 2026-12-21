@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { getContent } from '@/lib/content';
 import Icon, { Arrow } from '@/components/Icon';
 import SmartLink from '@/components/SmartLink';
-import Marquee from '@/components/Marquee';
+import PartnerGrid from '@/components/PartnerGrid';
 import { LeaderSlides } from '@/components/Slideshows';
 import { HomeBoard, AboutMore } from '@/components/Board';
 import { extProps } from '@/lib/util';
@@ -94,25 +94,14 @@ export default async function Home() {
       <section className="band tint" aria-labelledby="mou-h">
         <div className="wrap">
           <div className="sec-head" data-reveal=""><div><h2 id="mou-h">Our MoU Partners</h2></div></div>
-          <Marquee partners={c.partners.filter((p) => (p.kind || 'mou') === 'mou')} />
+          <PartnerGrid label="MoU partners" partners={c.partners.filter((p) => (p.kind || 'mou') === 'mou')} />
         </div>
       </section>
       {c.partners.some((p) => p.kind === 'consulting') && (
         <section className="band" aria-labelledby="cons-h">
           <div className="wrap">
             <div className="sec-head" data-reveal=""><div><h2 id="cons-h">Our Consulting Partners</h2></div></div>
-            <div className="consult-grid" data-reveal="">
-              {c.partners.filter((p) => p.kind === 'consulting').map((p) => {
-                const inner = (
-                  <>
-                    <span className="consult-logo">{p.logo_url ? <img src={p.logo_url} alt="" loading="lazy" /> : <span className="consult-ph">{p.name}</span>}</span>
-                    <strong>{p.name}</strong>
-                    {p.note && <small>{p.note}</small>}
-                  </>
-                );
-                return p.url ? <a key={p.id} className="card consult" href={p.url} {...extProps(p.url)}>{inner}</a> : <div key={p.id} className="card consult">{inner}</div>;
-              })}
-            </div>
+            <PartnerGrid label="Consulting partners" partners={c.partners.filter((p) => p.kind === 'consulting')} />
           </div>
         </section>
       )}

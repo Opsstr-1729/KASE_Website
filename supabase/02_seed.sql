@@ -60,8 +60,7 @@ insert into public.leaders (name, role, photo_url, message, url, sort) values
   ('Shri. V. D. Satheesan', 'Hon’ble Chief Minister of Keralam', '/assets/leaders/v-d-satheesan.jpg', '', '', 1),
   ('Shri. Shibu Baby John', 'Hon’ble Minister for Skill Development', '/assets/leaders/shibu-baby-john.jpg', '', '', 2),
   ('Shri. K. Biju IAS', 'Secretary (Skill Development) · Chairman, KASE', '/assets/leaders/k-biju-ias.jpg', '', '', 3),
-  ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', '', '', 4),
-  ('Shri. G. Dinesh Kumar IFS', 'Chief Operating Officer, KASE', '/assets/leaders/g-dinesh-kumar-ifs.jpg', '', '', 5);
+  ('Dr. Sriram Venkitaraman IAS', 'Managing Director, KASE', '/assets/leaders/dr-sriram-venkitaraman-ias.jpg', '', '', 4);
 
 insert into public.highlights (image_url, alt, caption, description, url, sort) values
   ('/assets/highlights/kase-deutsche-bahn-loi-signing.jpg', 'KASE and Deutsche Bahn AG representatives exchanging the signed Letter of Intent, with delegates from both sides', 'Letter of Intent (LoI) Exchanged Between KASE and Deutsche Bahn AG', 'KASE and Deutsche Bahn AG formalized their collaboration through the exchange of a Letter of Intent (LoI) to strengthen international skill development initiatives.', '', 1);
@@ -163,10 +162,11 @@ insert into public.centres (slug, name, tab_label, logo_url, location, card_summ
 insert into public.partners (name, note, logo_url, logo_framed, url, sort, kind) values
   ('ULCCS Ltd.', 'Partner behind the Indian Institute of Infrastructure and Construction (IIIC), a KASE Centre of Excellence', '/assets/ulccs-logo.png', false, '', 1, 'mou'),
   ('Eram Holdings', 'Group behind ESPOiR, a KASE Centre of Excellence at Angamaly', '/assets/eram-holdings-logo.png', false, '', 2, 'mou'),
-  ('CA & CA Gulf', '', '', false, '', 10, 'consulting');
+  ('CII', '', '/assets/cii-logo.png', false, '', 10, 'consulting'),
+  ('CII Gulf', '', '/assets/cii-logo.png', false, '', 11, 'consulting');
 
 insert into public.providers (name, logo_url, url, sort) values
-  ('Tally Education', '', '', 1);
+  ('Tally Education Pvt. Ltd. (TEPL)', '/assets/tepl-tally-education-logo.png', '', 1);
 
 insert into public.notifications (title, category, published_on, url, sort) values
   ('KASE invites sealed tenders for hiring of A/C cars', 'Tenders', null, '', 1);
